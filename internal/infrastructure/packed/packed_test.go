@@ -143,6 +143,7 @@ func TestBadDataIsRefused(t *testing.T) {
 		"a food of no nut":             {EatenFile: `[{"ID": "a", "Nut": "nut/none"}]`},
 		"a kernel of no nut":           {KernelsFile: `[{"Name": "a", "Nut": "nut/none"}]`},
 		"a cut of no nut":              {CutsFile: `[{"Name": "a", "Nut": "nut/none"}]`},
+		"a share of no nut":            {SharesFile: `[{"Name": "a", "Nut": "nut/none"}]`},
 		"a force of no nut":            {MeasuredFile: `{"Cracked": [{"Nut": "nut/none"}]}`},
 		"a law of no nut":              {LawsFile: `{"Nuts": [{"Nut": "nut/none"}]}`},
 		"a name too few":               {LawsFile: `{"Lists": [{"Where": "a"}], "Nuts": [{"Name": "b"}]}`},

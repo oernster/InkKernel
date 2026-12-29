@@ -43,10 +43,12 @@ type Form struct {
 	Grams float64
 }
 
-// Shelled is the share of kernel in a hundred of a nut in its shell, as a table prints it.
+// Shelled is the share of kernel in a hundred of a nut in its shell, as a table prints it. Nut is empty for a row that
+// names no kind of the list and for a second one of a nut in one table.
 type Shelled struct {
 	Name, Table string
 	Percent     float64
+	Nut         told.Ref
 }
 
 // Larder is all of it.
@@ -99,6 +101,16 @@ func (l *Larder) Shelled(table string) (out []Shelled) {
 		}
 	}
 	slices.SortStableFunc(out, func(a, b Shelled) int { return cmp.Compare(a.Percent, b.Percent) })
+	return out
+}
+
+// Without are the shares that the tables print of a nut, in their order; none for no nut.
+func (l *Larder) Without(nut told.Ref) (out []Shelled) {
+	for _, s := range l.Shares {
+		if nut != "" && s.Nut == nut {
+			out = append(out, s)
+		}
+	}
 	return out
 }
 

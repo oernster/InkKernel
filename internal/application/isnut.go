@@ -102,28 +102,30 @@ func (b *Book) fiveOfThem() leaves.Leaf {
 	return out
 }
 
-// contents are the twelve subjects in three groups, each with what is in it (FR-001).
+// contents are the thirteen subjects in four groups, each with what is in it (FR-001).
 func (b *Book) contents() leaves.Leaf {
 	in := []string{
 		"cut across; class by class; walnuts", "each with its words, figures and Kew's name", "force, walls, nutcrackers, shaken nuts", "drying, water, fats, rancid oil, roasting", "from harvest to butter, flour, oil and sweets",
 		"places, harvests, protected names, customs", "flowers, mast years, helpers, pests", "soups to sweets, sorted by nut", "fat, protein, water; two foods side by side", "allergy by country, look-alikes, mould",
 		fmt.Sprintf("six regions, %d people", len(b.Almanac.People.All())), "each says when it cannot answer",
+		"tastings, crackings with their shares, recipes",
 	}
 	many := []string{
 		b.many(kind, "classes"), figure(len(b.all(nut))), count(len(b.Sets.Cracked), "nuts"), count(len(sciencePages), "pages"), b.many(product, "products"), b.many(place, "places"), b.many(orchard, "pages"), figure(len(b.Almanac.Recipes.All())),
-		figure(len(b.Almanac.Foods.All())), count(len(b.Laws.Lists), "lists"), figure(len(b.Almanac.Moments.All())), count(len(toolCards), "tools"),
+		figure(len(b.Almanac.Foods.All())), count(len(b.Laws.Lists), "lists"), figure(len(b.Almanac.Moments.All())), count(len(toolCards), "tools"), "",
 	}
 	group := func(title string, from, to leaves.Subject) []leaves.Block {
 		rows := leaves.Items{Low: 92, Most: 125}
 		for s := from; s <= to; s++ {
 			rows.Rows = append(rows.Rows, row(subjects[s-1], in[s-1], many[s-1], opened(s)))
 		}
-		return these(bar(title, count(len(rows.Rows), "subjects")), rows)
+		return these(bar(title, some(len(rows.Rows), "subject")), rows)
 	}
 	first, second, third := group("The nut itself", IsNut, Science), group("From tree to table", Making, Inside), group("Care, time and tools", Care, Laboratory)
+	yours := group("Yours to write", Mine, Mine)
 	return leaves.Leaf{
 		Title: "Contents", Kind: compendium.Sourced, Credit: "Words: " + wiki + ", papers under CC BY 4.0, public bodies. Each page names its own.",
-		Wide: []leaves.Column{{Share: 1, Blocks: flat(first, third)}, {Share: 1, Blocks: second}}, Tall: flat(first, second, third),
+		Wide: []leaves.Column{{Share: 1, Blocks: flat(first, third)}, {Share: 1, Blocks: flat(second, yours)}}, Tall: flat(first, second, third, yours),
 	}
 }
 

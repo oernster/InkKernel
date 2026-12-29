@@ -100,6 +100,8 @@ which hands it over through the `QTFB_KEY` variable. On the tablet it keeps:
 | The bookmarks | `/home/root/.config/inkkernel/state.json` |
 | The settings of the tools | `/home/root/.config/inkkernel/experiments.json` |
 | The notes, one file for each thing written about | `/home/root/.config/inkkernel/notes/` |
+| My nuts: tastings, crackings and recipes | `/home/root/.config/inkkernel/journal.json` |
+| The copies the reader makes, a folder for each day | `/home/root/inkkernel-journal/` |
 
 ```powershell
 ssh root@<tablet address> "tail -n 40 /home/root/.cache/inkkernel/inkkernel.log"
@@ -112,6 +114,7 @@ go run ./cmd/screenshot -out build
 ```
 
 With `-day 2026-12-28` they are drawn as on that day, so the nut of the day stays the same from one drawing to the next.
+`-only front,mine-shares` draws those screens alone. The entries in My nuts are made up in `internal/ui/shot/samples.go`.
 
 ## Changing the data
 
@@ -134,8 +137,8 @@ go run ./cmd/packkernel -only photographs
 
 ## Removing it
 
-These delete the app, then everything it kept: bookmarks and notes included. They cannot
-be undone.
+These delete the app, then everything it kept: bookmarks, notes and My nuts included. They cannot
+be undone. The copies in `/home/root/inkkernel-journal` stay.
 
 ```powershell
 ssh root@<tablet address> "rm -r /home/root/xovi/exthome/appload/inkkernel"

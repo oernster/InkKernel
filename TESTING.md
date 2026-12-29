@@ -46,14 +46,15 @@ passed.
 ## What each suite proves
 
 `internal/domain/tools`: the worked examples of REQUIREMENTS.md and what each tool refuses. `allergens`: what a reading found and what it only
-suspects stay apart. `crops`: who harvests how much in a year. `foods`: which food is of which nut and how far
+suspects stay apart. `cracked`: the share of two weights, none where one is missing or they are the wrong way round. `crops`: who harvests how much in a year. `foods`: which food is of which nut and how far
 the tables spread. `measured`: the sets as their papers print them.
 
 `internal/application`: every page that a tap leads to is there; every sentence has its source; Find finds a nut by each of its names; the
 103 nuts are each in one class; every caution stands on its nut; the look-alikes stand behind no page of food; rancid oil and mould
 stay on two pages; each country's list for allergy is its own; an application is never shown as a protected name; every recipe
 goes through the tool that makes it larger; every count is taken from the data; the nut of the day, each of them once before any
-comes again.
+comes again. For My nuts it taps, writes and types as a reader would: a tasting with its words, a cracking with its share, that share beside the tables, a recipe begun or copied with its statement on
+allergens, entries side by side, a deletion and a copy out and in.
 
 `internal/infrastructure/packed`: what is built in reads back whole and as many of each as there should be; every
 photograph is there in both sizes; every recipe is in the settled list of the two readings and every allergen of it is told; damaged data is
@@ -61,7 +62,9 @@ refused, each kind of damage by a planted fault.
 
 `tests/fit` starts at the front page of every day and goes everywhere a tap leads, in both layouts: nothing may be cut or
 lie on anything else, the fonts must hold every letter, every button must be large enough for a finger and must lead
-somewhere, no two ways on a page may go by one name and Back must be there. What the loop does for every such app is
+somewhere, no two ways on a page may go by one name and Back must be there. The pages of My nuts are walked with nothing written, with one of each, with some weeks made up, with very long names, with one unbroken
+word and with handwriting alone; every recipe held here is copied and looked at; each page is drawn twice at one time as well. The gate runs without the race detector; `go test -race -run AtOnce ./tests/fit`
+finds what two drawings would share. What the loop does for every such app is
 tested in reMarkablePro-common.
 
 `cmd/screenshot` compares the screens in both layouts with their golden images. Plain

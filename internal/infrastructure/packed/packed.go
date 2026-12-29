@@ -115,6 +115,9 @@ func faults(h application.Held) error {
 		has(k.Nut, "kernels")
 		c.unless(h.Almanac.Foods.One(k.Food) != nil, "%s: no food %q", k.Name, k.Food)
 	}
+	for _, s := range h.Larder.Shares {
+		may(s.Nut, "shares")
+	}
 	for _, u := range h.Larder.Cuts {
 		has(u.Nut, "cuts")
 	}

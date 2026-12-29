@@ -2,42 +2,50 @@
  {
   "Name": "Brazil nuts",
   "Table": "Norway 2026",
-  "Percent": 51.0
+  "Percent": 51.0,
+  "Nut": "nut/brazil-nut"
  },
  {
   "Name": "Chestnuts, roasted",
   "Table": "Norway 2026",
-  "Percent": 63.0
+  "Percent": 63.0,
+  "Nut": "nut/sweet-chestnut"
  },
  {
   "Name": "Coconut, raw",
   "Table": "Norway 2026",
-  "Percent": 52.0
+  "Percent": 52.0,
+  "Nut": "nut/coconut"
  },
  {
   "Name": "Hazelnuts",
   "Table": "Norway 2026",
-  "Percent": 41.0
+  "Percent": 41.0,
+  "Nut": "nut/hazelnut"
  },
  {
   "Name": "Macadamia nuts, raw",
   "Table": "Norway 2026",
-  "Percent": 31.0
+  "Percent": 31.0,
+  "Nut": "nut/macadamia"
  },
  {
   "Name": "Peanuts, raw",
   "Table": "Norway 2026",
-  "Percent": 69.0
+  "Percent": 69.0,
+  "Nut": "nut/peanut"
  },
  {
   "Name": "Pecan nuts",
   "Table": "Norway 2026",
-  "Percent": 53.0
+  "Percent": 53.0,
+  "Nut": "nut/pecan"
  },
  {
   "Name": "Pistachio nuts",
   "Table": "Norway 2026",
-  "Percent": 53.0
+  "Percent": 53.0,
+  "Nut": "nut/pistachio"
  },
  {
   "Name": "Pistachio nuts, roasted, with salt",
@@ -47,12 +55,14 @@
  {
   "Name": "Walnuts",
   "Table": "Norway 2026",
-  "Percent": 45.0
+  "Percent": 45.0,
+  "Nut": "nut/persian-walnut"
  },
  {
   "Name": "Water chestnut, raw",
   "Table": "Norway 2026",
-  "Percent": 73.0
+  "Percent": 73.0,
+  "Nut": "nut/water-chestnut"
  },
  {
   "Name": "Water chestnuts, chinese, canned, drained",
@@ -62,7 +72,8 @@
  {
   "Name": "Almonds, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 37.0
+  "Percent": 37.0,
+  "Nut": "nut/almond"
  },
  {
   "Name": "Barcelona nuts, kernel only, weighed with shells",
@@ -72,86 +83,103 @@
  {
   "Name": "Brazil nuts, kernel only, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 46.0
+  "Percent": 46.0,
+  "Nut": "nut/brazil-nut"
  },
  {
   "Name": "Chestnuts, kernel only, raw, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 83.0
+  "Percent": 83.0,
+  "Nut": "nut/sweet-chestnut"
  },
  {
   "Name": "Coconut, flesh only, fresh",
   "Table": "UK CoFID 2021",
-  "Percent": 70.0
+  "Percent": 70.0,
+  "Nut": "nut/coconut"
  },
  {
   "Name": "Hazelnuts, kernel only, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 38.0
+  "Percent": 38.0,
+  "Nut": "nut/hazelnut"
  },
  {
   "Name": "Peanuts, kernel only, plain, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 69.0
+  "Percent": 69.0,
+  "Nut": "nut/peanut"
  },
  {
   "Name": "Pecan nuts, kernel only, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 49.0
+  "Percent": 49.0,
+  "Nut": "nut/pecan"
  },
  {
   "Name": "Pistachio nuts, kernel only, roasted and salted, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 55.0
+  "Percent": 55.0,
+  "Nut": "nut/pistachio"
  },
  {
   "Name": "Walnuts, kernel only, weighed with shells",
   "Table": "UK CoFID 2021",
-  "Percent": 43.0
+  "Percent": 43.0,
+  "Nut": "nut/persian-walnut"
  },
  {
   "Name": "Water chestnuts, raw",
   "Table": "UK CoFID 2021",
-  "Percent": 73.0
+  "Percent": 73.0,
+  "Nut": "nut/water-chestnut"
  },
  {
   "Name": "Almonds, whole",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 39.6
+  "Percent": 39.6,
+  "Nut": "nut/almond"
  },
  {
   "Name": "Brazil nuts, whole",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 47.9
+  "Percent": 47.9,
+  "Nut": "nut/brazil-nut"
  },
  {
   "Name": "Coconut, shredded",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 52.1
+  "Percent": 52.1,
+  "Nut": "nut/coconut"
  },
  {
   "Name": "Filberts, whole",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 45.8
+  "Percent": 45.8,
+  "Nut": "nut/hazelnut"
  },
  {
   "Name": "Peanuts, roasted",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 72.9
+  "Percent": 72.9,
+  "Nut": "nut/peanut"
  },
  {
   "Name": "Pecans, halves",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 53.1
+  "Percent": 53.1,
+  "Nut": "nut/pecan"
  },
  {
   "Name": "Walnuts, English, halves",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 45.3
+  "Percent": 45.3,
+  "Nut": "nut/persian-walnut"
  },
  {
   "Name": "Walnuts, black, chopped",
   "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
-  "Percent": 21.9
+  "Percent": 21.9,
+  "Nut": "nut/black-walnut"
  }
 ]

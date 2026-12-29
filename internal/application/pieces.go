@@ -51,7 +51,7 @@ func figure(n int) string { return strconv.Itoa(n) }
 
 func count(n int, what string) string { return figure(n) + " " + what }
 
-func capital(s string) string { return strings.ToUpper(s[:1]) + s[1:] }
+func capital(s string) string { return leaves.Capital(s) }
 
 // factOf is a fact of a thing by its name; empty where it has none.
 func factOf(t *almanac.Thing, name string) string {

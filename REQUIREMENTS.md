@@ -40,7 +40,7 @@ Out of scope (decided, not deferred):
 - A dose, an amount to eat, advice on health, a diet or a tally of what was eaten.
 - How long nuts keep, unless a food safety authority says it. The trials and the old bulletin that give days are not used.
 - Saying that anything is free of an allergen or that a nut off a list is safe.
-- What force a hand needs, what tool to buy, what nuts cost.
+- What force a hand needs, what tool to buy, what nuts cost in a shop. The reader may write down prices of their own (FR-092).
 - Verdicts on a brand, a farm or a way of growing.
 - Text written or summarised by AI, animation, sound, accounts and telemetry.
 - Choosing the layout by hand: it follows the way the tablet is held (FR-008).
@@ -56,7 +56,7 @@ Out of scope (decided, not deferred):
 | Kernel | The part inside the shell that is eaten |
 | Shell | The hard wall. In some nuts the fruit made it, in others the seed did |
 | Look-alike | One of ten plants with a nut-like seed that is not food in this app |
-| Label | What stands behind a page: Sources, Measured, Worked out (the app's own arithmetic) or Schematic (a drawing that explains, not to scale) |
+| Label | What stands behind a page: Sources, Measured, Worked out (the app's own arithmetic), Schematic (a drawing that explains, not to scale) or Yours (what the reader wrote down) |
 | Kew's name | The name Kew's checklist accepts. Papers, cooks and laws may use another |
 | Cultigen | A plant Kew knows only in cultivation, with no wild home |
 | Measurement | One value a study or a table printed, with its unit, its method and its spread |
@@ -149,10 +149,10 @@ Priorities use MoSCoW: Must, Should, Could, Won't. Within a phase every Must is 
 
 **FR-001 Front page** (Must, phase 1)
 InkKernel shall show a front page with the nut of the day and one tile for each subject of the release; a tap on a tile opens its subject.
-Acceptance: 1.0.0 shows twelve tiles; 1.1.0 shows thirteen, My nuts among them.
+Acceptance: 1.0.0 shows twelve tiles; 1.1.0 shows thirteen, My nuts among them, which says "yours to write".
 
 **FR-002 Label of a page** (Must, phase 1)
-InkKernel shall show on every page of a subject the word Sources, Measured, Worked out or Schematic for what is showing.
+InkKernel shall show on every page of a subject the word Sources, Measured, Worked out, Schematic or Yours for what is showing.
 Acceptance: inspection of the golden images in both layouts.
 
 **FR-003 Credit** (Must, phase 1)
@@ -163,7 +163,7 @@ Acceptance: a test finds the maker and the licence of every photograph on a page
 **FR-004 About these figures** (Must, phase 1)
 When the reader taps About these figures in the corner menu, InkKernel shall show the subject's sources with their licences and what the
 subject leaves out. The page of a study, a law or a warning says itself which version it is of or on which day it was read.
-Acceptance: each of the twelve subjects names whose words and figures it is told by.
+Acceptance: each subject names whose words and figures it is told by.
 
 **FR-005 Missing value** (Must, phase 1)
 If a source has no value for a figure, then InkKernel shall write "not known" in its place.
@@ -523,17 +523,21 @@ California walnut, Chinese hickory, castanopsis, matebashii, Siberian pine, Afri
 
 Each page is drawn in both layouts for the user's approval before it is built.
 
+**FR-089 What My nuts opens on** (Must, phase 2)
+When the reader opens My nuts, InkKernel shall show the latest entries of each sort with the ways to all else; while nothing is written, it shall show what can be. The nuts offered for an entry are those that a food table held here has; the reader may write another.
+Acceptance: no way leads to a page with nothing on it; no look-alike is among the nuts offered.
+
 **FR-090 A tasting** (Must, phase 2)
-When the reader writes down a tasting, InkKernel shall keep it by hand first, by keys where wanted: nut, form, source, date, look, crunch, taste; stars if wanted. The words offered are the app's own.
+When the reader writes down a tasting, InkKernel shall keep it by hand first, by keys where wanted: nut, form, source, date, look, crunch, taste; a rating if wanted. The 24 words offered are the app's own and the page says that they are no standard.
 Acceptance: an entry is there after a restart and after an update.
 
 **FR-091 What I cracked** (Must, phase 2)
-When the reader keeps a result of Edible share, InkKernel shall store the weights, the nut and the day and chart the reader's own shares beside a table's.
-Acceptance: two entries of one nut show two marks, never a mean alone.
+When the reader keeps a result of Edible share or writes down a cracking, InkKernel shall store the weights, the nut and the day and chart the reader's own shares beside those of the tables. The weight of the shell on the tool is not kept.
+Acceptance: 112 g of kernels out of 250 g are 44.8%; two entries of one nut show two marks and never a mean; kernels that weigh more than their nuts give no share and the page says why.
 
 **FR-092 My recipes** (Must, phase 2)
-When the reader takes a copy of a recipe or starts one, InkKernel shall keep it apart from those built in and make no statement on its allergens.
-Acceptance: the copy says that nobody has read it for allergens.
+When the reader takes a copy of a recipe or starts one, InkKernel shall keep it apart from those built in and make no statement on its allergens. It shall make the recipe larger or smaller and show what it cost by the reader's own prices, with what has none named.
+Acceptance: the copy says that nobody has read it for allergens, on its own page and on every page about it; nine things at 2.00 a kg and 100 g each cost 1.80; the recipe it was copied from stays as it was.
 
 **FR-093 Side by side** (Must, phase 2)
 When the reader chooses two or three entries, InkKernel shall show them side by side; what one lacks reads "not written down".
@@ -550,6 +554,19 @@ Acceptance: a file cut short leaves the entries as they were.
 **FR-096 Taking an entry away** (Must, phase 2)
 When the reader asks to delete an entry, InkKernel shall ask first, naming it and what goes with it.
 Acceptance: "No" leaves the file as it was.
+
+The tests behind them:
+
+| Requirement | The test that fails when it breaks |
+|---|---|
+| FR-089 | `application`: `TestThePageMyNutsOpensOn`, `TestWhichNutsAreOffered`, `TestEveryPageOfMineLeadsSomewhere` |
+| FR-090 | `application`: `TestATastingIsWrittenDown`, `TestTheListsOfEntries`, `TestTasteWords`; `TestEntriesAfterARestart` in the shared `infrastructure/records` |
+| FR-091 | `domain/cracked`: `TestTheShareOfTwoWeights`, `TestMarksThatWouldLieOnOneAnother`; `application`: `TestACrackingHasItsShare`, `TestKeepThisMakesACracking`, `TestMySharesBesideTheTables` |
+| FR-092 | `application`: `TestARecipeOfOnesOwn`, `TestALongRecipe`, `TestNoPromiseInMyNuts`; `tests/fit`: `TestEveryCopyOfAHeldRecipeFits` |
+| FR-093 | `application`: `TestSideBySide` |
+| FR-094 | `application`: `TestACopyOutAndIn`; `TestCopies` in the shared `infrastructure/records` |
+| FR-095 | `application`: `TestWhatCouldNotBeRead`; `tests/fit`: `TestThePagesUnderWayFit`; `TestCopiesThatAreBroken` and `TestASaveThatFails` in the shared module |
+| FR-096 | `application`: `TestDeletingACracking`; `TestDeleting` in the shared `application/diary` |
 
 ### 3.17 Non-functional requirements
 
@@ -641,7 +658,7 @@ FR-063. Then hot sugar, hot fat and raw egg: FR-061. Then a study's figure taken
 | Pairing guide, flavour vocabulary | Left out | No free source; not to be written by AI |
 | Production, water and emissions compared | Harvests alone | No comparable free figures were found |
 | Storage and shelf life | What rancid oil and mould are | No keeping time without an authority |
-| Discover, Botany, Reference as sections | Twelve tiles named for what they hold | As the other apps |
+| Discover, Botany, Reference as sections | Twelve tiles, thirteen with My nuts, named for what they hold | As the other apps |
 | My Notes as a section of the first release | Notes on every page now, My nuts as 1.1.0 | The book need not wait for the journal |
 | Shell browns, parchment, olive | Pure colours on white | Muted shades read as grey on this panel |
 | Original editorial prose | Sentences of the sources, unchanged | No text written by AI |
@@ -724,5 +741,14 @@ Every page is drawn in both layouts. FR-002, FR-003, FR-008, FR-010, FR-011 and 
 | Another number | SCALE | FR-081 to FR-083 |
 | Oven temperature | TEMPS | FR-081 to FR-084 |
 | Harvest from land | LAND | FR-081 to FR-083 |
+| My nuts, at a glance and while nothing is written | MINE | FR-089 |
+| All tastings, all crackings | LISTS | FR-090, FR-091 |
+| A tasting; its taste words | TASTING, WORDS | FR-090 |
+| A cracking; one kept from the tool | CRACKED | FR-091 |
+| My shares and the tables | MYSHARES | FR-091 |
+| My recipes; one; one of its ingredients; made larger or smaller; what it cost | MYRECIPES, MYRECIPE | FR-092 |
+| Choosing entries; two or three side by side | PICK, BESIDE | FR-093 |
+| A copy out; a copy in | COPY, COMING | FR-094, FR-095 |
+| Asking before an entry goes | DELETE | FR-096 |
 | Find | FIND | FR-014, FR-015 |
 | About InkKernel | ABOUT | FR-004, FR-087 |

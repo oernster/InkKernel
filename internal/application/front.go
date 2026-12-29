@@ -19,7 +19,7 @@ const (
 	shotHistory  = "two-walnuts-adriaen-coorte-1702"
 )
 
-// Front is the nut of the day over the twelve subjects (FR-001, FR-018).
+// Front is the nut of the day over the thirteen subjects (FR-001, FR-018).
 func (b *Book) Front() leaves.Front {
 	ref, of := b.pages.Daily(b.today(), nut)
 	f := leaves.Front{Heading: "Nut of the day", Note: noNetwork}
@@ -35,6 +35,7 @@ func (b *Book) Front() leaves.Front {
 		{b.many(kind, "classes of shell"), face(shotIsNut)}, {b.many(nut, "kinds"), face(shotNuts)}, {"six nuts measured", face(shotCracking)}, {"oil, water, roasting", b.signCurve},
 		{b.many(product, "products"), face(shotMaking)}, {b.many(place, "places"), b.signMap}, {"blossom to blight", face(shotOrchard)}, {count(len(b.Almanac.Recipes.All()), "recipes"), face(shotKitchen)},
 		{count(len(b.Almanac.Foods.All()), "foods"), b.signBars}, {"lists and warnings", face(shotCare)}, {count(len(b.Almanac.Moments.All()), "moments"), face(shotHistory)}, {count(len(toolCards), "tools"), signLever},
+		{"yours to write", leaves.Slip("cracked today", "seam first, then", "it came out whole")},
 	} {
 		f.Tiles = append(f.Tiles, leaves.Tile{Name: subjects[i], Count: d.count, Draw: d.draw})
 	}

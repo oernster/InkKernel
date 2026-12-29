@@ -20,7 +20,7 @@ func TestTheScreensMatchTheirGoldens(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	shots, err := shot.Draw(testkit.Held(), testkit.Now, about, atlas.Pictures{Read: commonkit.Picture, Log: &commonkit.Log{}}, &commonkit.Log{})
+	shots, err := shot.Draw(testkit.Held(), testkit.Now, about, atlas.Pictures{Read: commonkit.Picture, Log: &commonkit.Log{}}, &commonkit.Log{}, nil)
 	if err != nil {
 		t.Fatal(err)
 	}

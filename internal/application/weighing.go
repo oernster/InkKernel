@@ -31,13 +31,16 @@ func (b *Book) share(w *worked) {
 	of, _ := tools.Edible(in, kernels, shell)
 	w.results = these(leaves.Big{Label: "Kernels are", Value: asPercent(of.Share)}, leaves.Big{Label: "Not weighed", Value: asGrams(of.Rest), Fill: leaves.Cyan})
 	w.head, w.draw = "Where the weight went", went(in, kernels, shell, of.Rest)
-	w.below = these(says("The rest is skin, dust, water and loss: it is never called shell. Weigh both from the same nuts at one moment."))
-	w.foot = []leaves.Button{way("How much to crack", Laboratory, buyView, ""), way("Shares in food tables", Laboratory, sharesView, "")}
+	w.below = these(says("The rest is skin, dust, water and loss: it is never called shell. Weigh both from the same nuts at one moment. 'Keep this' puts the two weights into a cracking of yours."))
+	w.foot = []leaves.Button{way("Nuts needed", Laboratory, buyView, ""), way("Shares in tables", Laboratory, sharesView, "")}
+	if !tried[shareView].try(w.d.In).Is() { // what is refused cannot be kept
+		w.foot = append([]leaves.Button{b.keeping(in, kernels)}, w.foot...)
+	}
 }
 
 // went is one bar cut into kernels, shell and what was not weighed.
 func went(in, kernels, shell, rest float64) leaves.Drawing {
-	const px, least = 44, 190
+	const px, least, boxed, air = 44, 190, 172, 8
 	return func(r leaves.Room) (out []leaves.Mark) {
 		top, deep, x := r.H*.2, r.H*.42, 0.0
 		out = append(out, word(asGrams(in)+" of nuts in the shell", 0, top-24, 40, leaves.Bold, leaves.Start, r.W))
@@ -53,8 +56,9 @@ func went(in, kernels, shell, rest float64) leaves.Drawing {
 			}
 			mid := x + long/2
 			out = append(out, leaves.Box(x, top, long, deep, p.fill, inner))
-			if long > least {
-				out = append(out, leaves.Box(mid-86, top+deep/2-34, 172, 62, white, 0), word(asGrams(p.of), mid, top+deep/2+15, px, leaves.Bold, leaves.Middle, 164), word(p.name, mid, top+deep+48, 38, leaves.Plain, leaves.Middle, long))
+			wide := max(boxed, r.Width(asGrams(p.of), px, leaves.Bold)+air)
+			if long > max(least, wide) {
+				out = append(out, leaves.Box(mid-wide/2, top+deep/2-34, wide, 62, white, 0), word(asGrams(p.of), mid, top+deep/2+15, px, leaves.Bold, leaves.Middle, wide-air), word(p.name, mid, top+deep+48, 38, leaves.Plain, leaves.Middle, long))
 			} else {
 				foot += 50
 				out = append(out, leaves.Line(mid, top+deep, mid, foot-10, 4, leaves.Black))

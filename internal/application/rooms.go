@@ -57,4 +57,5 @@ var behind = [][]string{
 	{"Regulation 1169/2011 and Regulation 1881/2006, OGL v3.0 and EUR-Lex", "US Food and Drug Administration, public domain", "Food Standards Australia New Zealand, names only", "NHS website and Food Standards Agency, Open Government Licence v3.0"},
 	{wiki, "Papers under CC BY 4.0"},
 	{"Figures that you set", cofid},
+	{"You: what you wrote, weighed and chose", "Shares of kernel beside yours: UK CoFID 2021; Norway 2026; US Department of Agriculture"},
 }

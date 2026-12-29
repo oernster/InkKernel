@@ -2,14 +2,14 @@
 
 From shell to seed: a companion to nuts for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: the nut of the day beside the twelve subjects](docs/inkkernel-front-landscape.png)
+![The front page in landscape: the nut of the day beside the thirteen subjects](docs/inkkernel-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
 tablet shows the [portrait page](docs/inkkernel-front-portrait.png).*
 
 It starts with a question: is it a nut? From there it opens the shells class by class, shows what it took to crack six of them, follows a
 pecan while it dries, then goes to the orchard, the harvests, the kitchen, the lists that laws keep for allergy and the people who grew and grafted the
-trees. What is built in needs no network; a full Wikipedia article is fetched only when you ask for one.
+trees. My nuts is for what you tasted, cracked and cooked yourself. What is built in needs no network; a full Wikipedia article is fetched only when you ask for one.
 
 > **Commercial licences available.** InkKernel is free and open source under
 > GPL-3.0. If those terms do not suit what you are building, such as a
@@ -23,7 +23,11 @@ trees. What is built in needs no network; a full Wikipedia article is fetched on
 Anyone with a reMarkable Paper Pro in developer mode, with xovi and AppLoad, who
 cracks nuts, cooks with them, grows them or wonders what they are. A bag from the corner shop is as welcome as a tree in the garden.
 
-![The portrait front page: the nut of the day over the twelve subjects](docs/inkkernel-front-portrait.png)
+![The portrait front page: the nut of the day over the thirteen subjects](docs/inkkernel-front-portrait.png)
+
+![My shares and the tables in landscape: five nuts in rows, each cracking a yellow disc of its own beside the marks of the food tables](docs/screens/inkkernel-mine-shares-landscape.png)
+
+*My nuts, with entries made up for the picture. Each cracking is a mark of its own, never a mean.*
 
 ## Who it is not for
 
@@ -31,7 +35,7 @@ cracks nuts, cooks with them, grows them or wonders what they are. A bag from th
 - Anyone who wants advice on health, a diet or how many nuts to eat: the app gives none.
 - Anyone who has to avoid an allergen and needs a promise: no recipe is called free of anything and no nut off a list is called safe.
 - Anyone who wants to gather wild nuts, tell an edible one by its looks or make a poisonous one safe: it says nothing on any of them.
-- Anyone who wants to know how long nuts keep, what they cost, which brand to buy or which nutcracker is strong enough.
+- Anyone who wants to know how long nuts keep, what they cost in a shop, which brand to buy or which nutcracker is strong enough. The only prices are those you write down yourself.
 
 ## What it does
 
@@ -49,6 +53,9 @@ cracks nuts, cooks with them, grows them or wonders what they are. A bag from th
   ten look-alikes that are not food, shown as warnings.
 - **History:** 88 dated moments, 23 of them contested, with 24 people. Slavery, dispossession and eugenics are told plainly.
 - **Laboratory:** eight tools: edible share, how much to crack, a lever, a point and a plate, weight after drying, a recipe for another number, oven temperature, harvest from land.
+- **My nuts:** your own, by hand or by keys. Tastings with look, crunch and taste, a rating and 24 taste words of the app's own list; crackings with their two weights, the share of kernel
+  worked out and that share beside the food tables; recipes of your own or copied from one held here, made larger or smaller, with what they cost by your own prices. Set two or three tastings
+  or crackings side by side. One button writes a copy of it all on the tablet; it can be brought in again.
 - **Nut of the day** on the front page.
 - **Find** any of them by name, accents or not.
 - **Notes by hand** about any one of them.
@@ -57,14 +64,19 @@ cracks nuts, cooks with them, grows them or wonders what they are. A bag from th
 - **Bookmarks** keep a page to come back to.
 - **Turns with the tablet** between a landscape and a portrait layout.
 
-Every page says what stands behind it: Sources, Measured, Worked out or Schematic. What no source gives is
+Every page says what stands behind it: Sources, Measured, Worked out, Schematic or Yours. What no source gives is
 written "not known". A study's figures are those of its own nuts, not of yours. InkKernel
 does not hold every nut, recipe, custom or protected name.
+
+What you write in My nuts is kept until you delete it. InkKernel does not check it. It does not run while it is closed, so it reminds you of nothing. Its 24 taste words are no standard and a stale
+word is no test of a nut. A share of yours beside that of a table proves little: the nuts were not the same. A copy holds no page of Notes.
 
 ### Allergens
 
 Each recipe shows the allergens found in it, line by line, with what it may hold and why. The recipes were read twice, line by line, from what goes in; neither reading was
 made by a person. Ready-made ingredients differ: read their labels. What is not named is not promised.
+
+Nobody has read a recipe of your own, not even one copied from a recipe held here: its page says so at the top and InkKernel tells you nothing of the allergens in it.
 
 ### What leaves the tablet
 
@@ -137,9 +149,16 @@ After a reMarkable software update, AppLoad has to be
 ./test.sh
 ```
 
+## More screens
+
+- [A cracking of your own](docs/screens/inkkernel-mine-cracking-landscape.png)
+- [A tasting](docs/screens/inkkernel-mine-tasting-portrait.png)
+- [A recipe of your own](docs/screens/inkkernel-mine-recipe-portrait.png)
+- [Three tastings side by side](docs/screens/inkkernel-mine-side-landscape.png)
+
 ## Documents
 
-- [REQUIREMENTS.md](REQUIREMENTS.md): what it does and the test behind each rule
+- [REQUIREMENTS.md](REQUIREMENTS.md): what it does, with how each rule is checked
 - [ARCHITECTURE.md](ARCHITECTURE.md): the layers and the decisions
 - [DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md): what was chosen, what it costs and why
 - [TESTING.md](TESTING.md): the gate and what each suite proves
@@ -151,7 +170,7 @@ InkKernel takes about 61 MB. InkFoundry keeps the old copy until an update is in
 
 Each Wikipedia article you open is kept with its pictures and is not in that figure. The few measured across these apps took 0.5 to 4 MB each. Nothing kept is removed by itself, so it grows as you read. The app does not watch the room left. On a full tablet a new article does not open; nor can what you write be saved. If you mean to read a lot, about 500 MB free is a sensible amount: room for more than a hundred at the larger size.
 
-To clear only the saved articles, open InkFoundry 1.13.0 or later, press More beside the app, then Clear what it saved; the button shows once there is enough to be worth it. Your handwritten notes, bookmarks and settings stay. Reading an article again then needs Wi-Fi, since it is fetched afresh.
+To clear only the saved articles, open InkFoundry 1.13.0 or later, press More beside the app, then Clear what it saved; the button shows once there is enough to be worth it. Your handwritten notes, My nuts, bookmarks and settings stay. Reading an article again then needs Wi-Fi, since it is fetched afresh.
 
 ## Supporting the project
 

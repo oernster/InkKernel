@@ -19,7 +19,7 @@ are missing from it.
 **No advice on health, no dose and no amount.** Figures are given as measurements of the samples of one study. The question many
 readers bring to them is left unanswered.
 
-**No price and no keeping time.** No food safety authority's words on how long nuts keep were held. The trials that name days are
+**No shop's price and no keeping time.** The only prices are the reader's own. No food safety authority's words on how long nuts keep were held. The trials that name days are
 not used, though a cook would like to have them.
 
 ## Seeds that are not food
@@ -106,6 +106,27 @@ or how brown a roast will be.
 **A tool refuses a setting that cannot be and says why.** It keeps the last answer that made sense. A reader who sets things in an odd
 order meets the refusal on the way.
 
+## What the reader writes
+
+**A section marked as the reader's own.** What is written there is not checked and never mixed with what the app holds. The app points out no slip but one: two weights that cannot both be right.
+
+**Every cracking is a mark of its own.** No mean is made of the reader's shares nor of the tables'. The one figure a reader may hope for is not there; two lots of nuts were never one measurement.
+
+**Weights that do not agree give no share.** The page says why and keeps both as they were written. It does not guess which of the two is wrong.
+
+**A share from a table proves nothing about one's own nuts.** The two stand beside each other all the same, because the comparison is what a reader cracks for. The page has to say what it does not show.
+
+**A recipe of the reader's carries no allergens, a copy of one held here included.** What was read of the first may be wrong after a single change. Every such recipe opens with a red statement that nobody has
+read it, which takes room that its method could use.
+
+**Words for taste of the app's own.** They are few and no standard; the pen is there for the rest. Two readers will not mean the same by one of them. One that says stale is no test of a nut.
+
+**What a recipe cost waits for no price.** The sum of what is known is shown beside the names of what is missing. The figure is then too low; the page says that as well.
+
+**Side by side without a verdict.** Words and shares stand next to one another and the reader decides.
+
+**A copy brought in adds only what is new.** Nothing on the tablet is replaced; an entry that has changed since comes in beside the one here. The reader is left with two to sort out. Pages of notes are not part of a copy.
+
 ## Size and the network
 
 **Everything but the full articles is built in.** Every subject, picture and tool opens without Wi-Fi. The app
@@ -114,4 +135,4 @@ takes tens of megabytes on the tablet; an article has to be fetched once before 
 **New figures come with a new version of the app, not by download.** The app asks for nothing but articles and the
 code stays small. A harvest or a law published after a version was made is not in it.
 
-**A diary of one's own nuts waits.** The first version is a book to read and a laboratory. Notes by hand serve until then.
+**The app does not run while it is closed.** It can remind nobody of anything; a diary that cannot nag is also one that is easily forgotten.

@@ -9,7 +9,7 @@ func TestTheLarder(t *testing.T) {
 	t.Parallel()
 	l := Larder{
 		Eaten:  []Eaten{{ID: "a", Nut: "nut/almond"}, {ID: "b", Nut: "nut/pecan"}, {ID: "c", Nut: "nut/almond"}, {ID: "d"}},
-		Shares: []Shelled{{Name: "Walnuts", Table: "One", Percent: 43}, {Name: "Almonds", Table: "One", Percent: 37}, {Name: "Almonds", Table: "Two", Percent: 39.6}},
+		Shares: []Shelled{{Name: "Walnuts", Table: "One", Percent: 43}, {Name: "Almonds", Table: "One", Percent: 37, Nut: "nut/almond"}, {Name: "Almonds", Table: "Two", Percent: 39.6, Nut: "nut/almond"}},
 	}.Open()
 	if l.One("b").Nut != "nut/pecan" || l.One("none") != nil {
 		t.Error("a food is not found by its ID")
@@ -22,6 +22,9 @@ func TestTheLarder(t *testing.T) {
 	}
 	if of := l.Shelled("One"); len(of) != 2 || of[0].Name != "Almonds" {
 		t.Errorf("one table has %v", of)
+	}
+	if of := l.Without("nut/almond"); len(of) != 2 || of[1].Percent != 39.6 || l.Without("") != nil {
+		t.Errorf("without its shell an almond is %v", of)
 	}
 }
 

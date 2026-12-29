@@ -4,6 +4,8 @@
 package shot
 
 import (
+	"slices"
+
 	"remarkablepro-common/application/compendium"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/application/logging"
@@ -19,18 +21,21 @@ import (
 	"inkkernel/internal/ui/look"
 )
 
-// Screen is a page by the name of its drawing.
+// Screen is a page by the name of its drawing. Over is what the reader has written by then; Taps are the buttons at the
+// foot that are tapped there, one after another.
 type Screen struct {
 	Name string
 	At   leaves.Link
+	Over Written
+	Taps []string
 }
 
 // All are the screens that were drawn before the app was written.
 func All() []Screen {
 	at := func(name string, s leaves.Subject, view, id string) Screen {
-		return Screen{name, leaves.At(s, view, id)}
+		return Screen{Name: name, At: leaves.At(s, view, id)}
 	}
-	return []Screen{
+	return append([]Screen{
 		{Name: "front"}, at("contents", application.IsNut, "contents", ""),
 		at("isnut", application.IsNut, "", ""), at("shellcut", application.IsNut, "shells", ""), at("class", application.IsNut, "class", "nut"), at("quarrel", application.IsNut, "quarrel", ""),
 		at("nuts", application.Nuts, "", ""), at("nut", application.Nuts, "nut", "almond"), at("names", application.Nuts, "names", ""), at("compare", application.Nuts, "compare", ""),
@@ -46,7 +51,7 @@ func All() []Screen {
 		at("history", application.History, "", ""), at("moment", application.History, compendium.MomentView, "antoine-grafts-the-paper-shell-pecan"), at("people", application.History, compendium.PeopleView, ""),
 		at("laboratory", application.Laboratory, "", ""), at("share", application.Laboratory, "share", ""), at("buy", application.Laboratory, "buy", ""), at("lever", application.Laboratory, "lever", ""), at("point", application.Laboratory, "point", ""),
 		at("drying", application.Laboratory, "drying", ""), at("scale", application.Laboratory, "scale", ""), at("temperature", application.Laboratory, "temperature", ""), at("land", application.Laboratory, "land", ""),
-	}
+	}, Mine()...)
 }
 
 // Fresh are the experiments as they first start.
@@ -55,8 +60,9 @@ type Fresh struct{}
 func (Fresh) Read() (application.Settings, error) { return nil, nil }
 func (Fresh) Write(application.Settings) error    { return nil }
 
-// Draw draws every screen over what is built in.
-func Draw(held application.Held, today func() dates.Date, about screens.About, pictures atlas.Pictures, log logging.Logger) ([]shots.Shot, error) {
+// Draw draws the screens that are wanted over what is built in, all of them where wants is nil. What a picture had
+// no room for is logged.
+func Draw(held application.Held, today func() dates.Date, about screens.About, pictures atlas.Pictures, log logging.Logger, wants func(name string) bool) ([]shots.Shot, error) {
 	fonts, err := canvas.NewFonts()
 	if err != nil {
 		return nil, err
@@ -65,17 +71,33 @@ func Draw(held application.Held, today func() dates.Date, about screens.About, p
 	painters := look.Painters(fonts, about, pictures)
 	for l, p := range map[surface.Layout]*leaf.Painter{surface.Landscape: painters.Landscape, surface.Portrait: painters.Portrait} {
 		for _, s := range All() {
-			out = append(out, shots.Of("inkkernel", s.Name, l, leaf.Shown(s.Desk(application.New(held, today), log), p, "").Frame))
+			if wants != nil && !wants(s.Name) {
+				continue
+			}
+			of := leaf.Shown(s.Desk(held, today, log), p, "")
+			if len(of.Cut) > 0 {
+				log.Printf("%s, %s: no room for %q", s.Name, l, of.Cut)
+			}
+			out = append(out, shots.Of("inkkernel", s.Name, l, of.Frame))
 		}
 	}
 	return out, nil
 }
 
-// Desk is a desk with the screen's page open.
-func (s Screen) Desk(book *application.Book, log logging.Logger) *leaves.Desk {
-	d := leaves.Open(book, Fresh{}, shots.Nowhere[leaves.Page]{}, &shots.Notebooks{}, log)
+// Desk is a desk with the screen's page open and its buttons tapped. A picture of a button that is not there would be
+// of another page, so that it panics.
+func (s Screen) Desk(held application.Held, today func() dates.Date, log logging.Logger) *leaves.Desk {
+	d := leaves.Open(application.New(held, Keeps(s.Over, today, log)), Fresh{}, shots.Nowhere[leaves.Page]{}, &shots.Notebooks{}, log)
 	if s.At.Subject != 0 {
 		d.Do(leaves.To(s.At))
+	}
+	for _, label := range s.Taps {
+		of, _ := d.Leaf()
+		i := slices.IndexFunc(of.Foot, func(b leaves.Button) bool { return b.Label == label })
+		if i < 0 {
+			panic("no " + label + " on " + of.Title)
+		}
+		d.Do(of.Foot[i].Act)
 	}
 	return d
 }

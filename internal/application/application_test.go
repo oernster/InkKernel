@@ -112,13 +112,13 @@ func TestEveryPageIsThere(t *testing.T) {
 	leafkit.Walk{Book: testkit.Book(), Least: leastPages}.Everywhere(t)
 }
 
-// FR-001, FR-018, FR-019: twelve subjects under the nut of the day, which is another one every day until each has
+// FR-001, FR-018, FR-019: thirteen subjects under the nut of the day, which is another one every day until each has
 // come once.
 func TestTheFrontPage(t *testing.T) {
 	t.Parallel()
 	b := testkit.Book()
 	front := b.Front()
-	if len(front.Tiles) != 12 || len(b.Subjects()) != 12 {
+	if len(front.Tiles) != 13 || len(b.Subjects()) != 13 {
 		t.Errorf("%d tiles", len(front.Tiles))
 	}
 	for i, tile := range front.Tiles {
@@ -126,7 +126,7 @@ func TestTheFrontPage(t *testing.T) {
 			t.Errorf("the tile %d is %q, %q", i, tile.Name, tile.Count)
 		}
 	}
-	holds(t, leafkit.Of(front), "10 classes of shell", "103 kinds", "64 places", "116 recipes", "510 foods", "88 moments", "8 tools")
+	holds(t, leafkit.Of(front), "10 classes of shell", "103 kinds", "64 places", "116 recipes", "510 foods", "88 moments", "8 tools", "yours to write")
 	if again := b.Front(); again.Name != front.Name {
 		t.Errorf("one day has %q and %q", front.Name, again.Name)
 	}

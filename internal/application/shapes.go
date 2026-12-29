@@ -102,6 +102,13 @@ func word(words string, x, y float64, px int, looks leaves.Looks, anchor leaves.
 	return leaves.Text{Words: words, X: x, Y: y, Px: px, Least: smallest, Looks: looks, Anchor: anchor, Room: room}
 }
 
+// theirs is a name of the reader's in a drawing, which may be of any length: made shorter for show where it does not go.
+func theirs(name string, x, y float64, px int, room float64) leaves.Text {
+	out := word(name, x, y, px, leaves.Bold, leaves.Start, room)
+	out.Cut = true
+	return out
+}
+
 // across is a value as a bar that lies, with its name before it and its figure behind it. Spread, where there is one,
 // is a line through the end of the bar.
 type across struct {

@@ -1,9 +1,10 @@
 // Package application is what InkKernel tells: a book of twelve subjects over what is built in, each subject in
-// files of its own.
+// files of its own, with a thirteenth that is the reader's.
 package application
 
 import (
 	"remarkablepro-common/application/compendium"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/cited"
@@ -40,6 +41,7 @@ const (
 	Care
 	History
 	Laboratory
+	Mine // My nuts, the reader's own
 )
 
 // The sorts of the things.
@@ -105,11 +107,13 @@ type Book struct {
 	today   func() dates.Date
 	read    map[string]*allergens.Reading
 	rests   map[string]*allergens.Rest
+	mine    *diary.Diary
+	nutsBy  map[string]told.Ref // the nuts that an entry may be of, by the names it offers
 }
 
-// New is the app over what is built in, on the day that today says.
-func New(held Held, today func() dates.Date) *Book {
-	b := &Book{Held: held, today: today, read: map[string]*allergens.Reading{}, rests: map[string]*allergens.Rest{}}
+// New is the app over what is built in, with what keeps the reader's own entries; keeps says the day as well.
+func New(held Held, keeps diary.Deps) *Book {
+	b := &Book{Held: held, today: keeps.Today, read: map[string]*allergens.Reading{}, rests: map[string]*allergens.Rest{}}
 	for i := range held.Readings {
 		b.read[held.Readings[i].ID] = &held.Readings[i]
 	}
@@ -124,6 +128,7 @@ func New(held Held, today func() dates.Date) *Book {
 	}
 	h.Pages = b.pages
 	b.history = h.Opened()
+	b.mine = b.diary(keeps)
 	return b
 }
 
@@ -145,7 +150,7 @@ func way(label string, s leaves.Subject, view, id string) leaves.Button {
 	return leaves.Button{Label: label, Act: leaves.To(leaves.At(s, view, id))}
 }
 
-// allOf is the way from the page a subject opens on to the list of all twelve.
+// allOf is the way from the page a subject opens on to the list of them all.
 var allOf = way("All subjects", IsNut, contentsView, "")
 
 // theList is the way back where the name of the list has no room at the foot of the portrait layout.
@@ -171,7 +176,7 @@ var homes = map[string]compendium.Home{
 	almanac.RecipeSort: home("the recipe", Kitchen, recipeView, "Recipes", leaves.At(Kitchen, recipesView, "")),
 }
 
-var subjects = []string{"Is it a nut?", "Nuts", "Cracking", "Science", "Making", "World", "Orchard", "Kitchen", "What is in it", "Care and law", "History", "Laboratory"}
+var subjects = []string{"Is it a nut?", "Nuts", "Cracking", "Science", "Making", "World", "Orchard", "Kitchen", "What is in it", "Care and law", "History", "Laboratory", "My nuts"}
 
 // Subjects are the names of the subjects.
 func (*Book) Subjects() []string { return subjects }
@@ -235,6 +240,8 @@ func (b *Book) leaf(at leaves.Link, d leaves.Reckoner) (leaves.Leaf, bool) {
 		return b.past(at)
 	case Laboratory:
 		return b.laboratory(at, d)
+	case Mine:
+		return b.ours(at)
 	}
 	return leaves.Leaf{}, false
 }
@@ -260,6 +267,9 @@ const notFood = "NOT FOOD: look-alike"
 
 // Entries are what Find finds under a subject (FR-014).
 func (b *Book) Entries(of leaves.Subject) []leaves.Entry {
+	if of == Mine {
+		return b.mine.Entries()
+	}
 	out := append(leaves.PagesOf(b, of, alone[of]...), b.pages.Entries(finds[of]...)...)
 	switch of {
 	case Care:
