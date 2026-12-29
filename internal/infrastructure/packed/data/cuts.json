@@ -1,0 +1,74 @@
+[
+ {
+  "Name": "Almond",
+  "Nut": "nut/almond",
+  "Forms": [
+   {
+    "Name": "whole",
+    "Grams": 143.0
+   },
+   {
+    "Name": "slivered",
+    "Grams": 108.0
+   },
+   {
+    "Name": "ground",
+    "Grams": 95.0
+   },
+   {
+    "Name": "sliced",
+    "Grams": 92.0
+   }
+  ]
+ },
+ {
+  "Name": "Hazelnut",
+  "Nut": "nut/hazelnut",
+  "Forms": [
+   {
+    "Name": "whole",
+    "Grams": 135.0
+   },
+   {
+    "Name": "chopped",
+    "Grams": 115.0
+   },
+   {
+    "Name": "ground",
+    "Grams": 75.0
+   }
+  ]
+ },
+ {
+  "Name": "Walnut",
+  "Nut": "nut/persian-walnut",
+  "Forms": [
+   {
+    "Name": "in pieces",
+    "Grams": 120.0
+   },
+   {
+    "Name": "chopped",
+    "Grams": 117.0
+   },
+   {
+    "Name": "ground",
+    "Grams": 80.0
+   }
+  ]
+ },
+ {
+  "Name": "Pecan",
+  "Nut": "nut/pecan",
+  "Forms": [
+   {
+    "Name": "chopped",
+    "Grams": 109.0
+   },
+   {
+    "Name": "in halves",
+    "Grams": 99.0
+   }
+  ]
+ }
+]

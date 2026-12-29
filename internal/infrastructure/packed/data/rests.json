@@ -1,0 +1,257 @@
+[
+ {
+  "ID": "medium-stock",
+  "Name": "Medium stock, No. 105",
+  "Short": "beef or veal, any bones and trimmings, bacon or ham, butter, onions, turnip, carrots, leek, celery, cloves, salt, pepper, mace, herbs, water",
+  "Goes": [
+   "4 lbs. of shin of beef, or 4 lbs. of knuckle of veal, or 2 lbs. of each",
+   "any bones, trimmings of poultry, or fresh meat",
+   "1/2 a lb. of lean bacon or ham",
+   "2 oz. of butter",
+   "2 large onions, each stuck with 3 cloves",
+   "1 turnip, 3 carrots, 1/2 a leek",
+   "1 head of celery",
+   "2 oz. of salt",
+   "1/2 a teaspoonful of whole pepper",
+   "1 large blade of mace",
+   "1 small bunch of savoury herbs",
+   "4 quarts and 1/2 pint of cold water"
+  ],
+  "How": [
+   "Cut up the meat and bacon or ham into pieces about 3 inches square; rub the butter on the bottom of the stewpan; put in 1/2 a pint of water, the meat, and all the other ingredients.",
+   "Cover the stewpan, and place it on a sharp fire, occasionally stirring its contents.",
+   "When the bottom of the pan becomes covered with a pale, jelly-like substance, add 4 quarts of cold water, and simmer very gently for 5 hours.",
+   "Skim off every particle of grease whilst it is doing, and strain it through a fine hair sieve."
+  ],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "white-stock-beeton",
+  "Name": "White stock, No. 107",
+  "Short": "veal, any poultry trimmings, ham, butter, carrot, onions, celery, pepper, salt, mace, water",
+  "Goes": [
+   "4 lbs. of knuckle of veal",
+   "any poultry trimmings",
+   "4 slices of lean ham",
+   "1 carrot, 2 onions",
+   "1 head of celery",
+   "12 white peppercorns",
+   "1 oz. of salt",
+   "1 blade of mace",
+   "1 oz. butter",
+   "4 quarts of water"
+  ],
+  "How": [
+   "Cut up the veal, and put it with the bones and trimmings of poultry, and the ham, into the stewpan, which has been rubbed with the butter.",
+   "Moisten with 1/2 a pint of water, and simmer till the gravy begins to flow.",
+   "Then add the 4 quarts of water and the remainder of the ingredients; simmer for 5 hours."
+  ],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "white-stock-1",
+  "Name": "White Soup Stock I",
+  "Short": "veal, beef, onion, carrot, celery, pepper, bay leaf, thyme, cloves, water",
+  "Goes": [
+   "3 lbs. knuckle of veal",
+   "1 lb. lean beef",
+   "3 quarts boiling water",
+   "1 onion",
+   "6 slices carrot",
+   "1 large stalk celery",
+   "½ teaspoon peppercorns",
+   "½ bay leaf",
+   "2 sprigs thyme",
+   "2 cloves"
+  ],
+  "How": [
+   "Wipe veal, remove from bone, and cut in small pieces; cut beef in pieces, put bone and meat in soup kettle, cover with cold water, and bring quickly to boiling-point; drain, throw away the water.",
+   "Wash thoroughly bones and meat in cold water; return to kettle, add vegetables, seasonings, and three quarts boiling water.",
+   "Boil three or four hours; the stock should be reduced one half."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "white-stock-2",
+  "Name": "White Soup Stock II",
+  "Short": "veal, onion, celery, salt, pepper, mace, water",
+  "Goes": [
+   "4 lbs. knuckle of veal",
+   "2 quarts cold water",
+   "1 tablespoon salt",
+   "½ teaspoon peppercorns",
+   "1 onion",
+   "2 stalks celery",
+   "Blade of mace"
+  ],
+  "How": [
+   "Wipe meat, remove from bone, and cut in small pieces.",
+   "Put meat, bone, water, and seasonings in kettle.",
+   "Heat gradually to boiling-point, skimming frequently.",
+   "Simmer four or five hours, and strain."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "white-stock-3",
+  "Name": "White Soup Stock III",
+  "Short": "",
+  "Goes": [
+   "The water in which a fowl or chicken is cooked makes White Stock."
+  ],
+  "How": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "mayonnaise",
+  "Name": "Mayonnaise Dressing I",
+  "Short": "",
+  "Goes": [
+   "1 teaspoon mustard",
+   "1 teaspoon salt",
+   "1 teaspoon powdered sugar",
+   "Few grains cayenne",
+   "Yolks 2 eggs",
+   "2 tablespoons lemon juice",
+   "2 tablespoons vinegar",
+   "1½ cups olive oil"
+  ],
+  "How": [
+   "Mix dry ingredients, add egg yolks, and when well mixed add one-half teaspoon of vinegar.",
+   "Add oil gradually, at first drop by drop, and stir constantly.",
+   "As mixture thickens, thin with vinegar or lemon juice.",
+   "Add oil, and vinegar or lemon juice alternately, until all is used, stirring or beating constantly."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "cream-dressing-1",
+  "Name": "Cream Dressing I",
+  "Short": "",
+  "Goes": [
+   "½ tablespoon salt",
+   "½ tablespoon mustard",
+   "¾ tablespoon sugar",
+   "1 egg slightly beaten",
+   "2½ tablespoons melted butter",
+   "¾ cup cream",
+   "¼ cup vinegar"
+  ],
+  "How": [
+   "Mix ingredients in order given, adding vinegar very slowly.",
+   "Cook over boiling water, stirring constantly until mixture thickens, strain and cool."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "cream-dressing-2",
+  "Name": "Cream Dressing II",
+  "Short": "",
+  "Goes": [
+   "1 teaspoon mustard",
+   "1 teaspoon salt",
+   "2 teaspoons flour",
+   "1½ teaspoons powdered sugar",
+   "Few grains cayenne",
+   "1 teaspoon melted butter",
+   "Yolk 1 egg",
+   "⅓ cup hot vinegar",
+   "½ cup thick cream"
+  ],
+  "How": [
+   "Mix dry ingredients, add butter, egg, and vinegar slowly.",
+   "Cook over boiling water, stirring constantly, until mixture thickens; cool, and add to heavy cream, beaten until stiff."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "white-mountain-cream",
+  "Name": "White Mountain Cream",
+  "Short": "",
+  "Goes": [
+   "1 cup sugar",
+   "⅓ cup boiling water",
+   "White 1 egg",
+   "1 teaspoon vanilla or",
+   "½ tablespoon lemon juice"
+  ],
+  "How": [
+   "Put sugar and water in saucepan, and stir to prevent sugar from adhering to saucepan; heat gradually to boiling-point, and boil without stirring until syrup will thread when dropped from tip of spoon or tines of silver fork.",
+   "Pour syrup gradually on beaten white of egg, beating mixture constantly, and continue beating until of right consistency to spread; then add flavoring and pour over cake, spreading evenly with back of spoon."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "confectioners-frosting",
+  "Name": "Confectioners’ Frosting",
+  "Short": "",
+  "Goes": [
+   "2 tablespoons boiling water or cream",
+   "Confectioners’ sugar",
+   "Flavoring"
+  ],
+  "How": [
+   "To liquid add enough sifted sugar to make of right consistency to spread; then add flavoring."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "macaroons",
+  "Name": "Macaroons",
+  "Short": "",
+  "Goes": [
+   "½ lb. almond paste",
+   "Whites 3 eggs",
+   "⅜ lb. powdered sugar"
+  ],
+  "How": [
+   "Work together almond paste and sugar on a smooth board or marble slab.",
+   "Then add whites of eggs gradually, and work until mixture is perfectly smooth."
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  }
+ }
+]

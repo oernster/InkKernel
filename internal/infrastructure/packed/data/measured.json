@@ -1,0 +1,369 @@
+{
+ "Cracked": [
+  {
+   "Name": "Peanut",
+   "Nut": "nut/peanut",
+   "Force": 76.0,
+   "Spread": 20.0,
+   "Wall": 1.2,
+   "Tried": 10
+  },
+  {
+   "Name": "Pecan",
+   "Nut": "nut/pecan",
+   "Force": 323.0,
+   "Spread": 114.0,
+   "Wall": 1.2,
+   "Tried": 10
+  },
+  {
+   "Name": "Walnut",
+   "Nut": "nut/persian-walnut",
+   "Force": 378.0,
+   "Spread": 165.0,
+   "Wall": 1.6,
+   "Tried": 10
+  },
+  {
+   "Name": "Hazelnut",
+   "Nut": "nut/hazelnut",
+   "Force": 431.0,
+   "Spread": 127.0,
+   "Wall": 1.5,
+   "Tried": 10
+  },
+  {
+   "Name": "Almond",
+   "Nut": "nut/almond",
+   "Force": 895.0,
+   "Spread": 181.0,
+   "Wall": 3.2,
+   "Tried": 10
+  },
+  {
+   "Name": "Macadamia",
+   "Nut": "nut/macadamia",
+   "Force": 2364.0,
+   "Spread": 645.0,
+   "Wall": 2.3,
+   "Tried": 34
+  }
+ ],
+ "Layers": [
+  {
+   "Code": "L1",
+   "Name": "outer skin",
+   "Says": "5 to 10",
+   "Deep": 7.5,
+   "Spread": ""
+  },
+  {
+   "Code": "L2",
+   "Name": "stone cells",
+   "Says": "800",
+   "Deep": 800,
+   "Spread": "370"
+  },
+  {
+   "Code": "L3",
+   "Name": "bundles of fibres",
+   "Says": "1,270",
+   "Deep": 1270,
+   "Spread": "530"
+  },
+  {
+   "Code": "L4",
+   "Name": "stone cells again",
+   "Says": "35",
+   "Deep": 35,
+   "Spread": "25"
+  },
+  {
+   "Code": "L5.1",
+   "Name": "cream layer",
+   "Says": "170",
+   "Deep": 170,
+   "Spread": "75"
+  },
+  {
+   "Code": "L5.2",
+   "Name": "dark brown layer",
+   "Says": "55",
+   "Deep": 55,
+   "Spread": "20"
+  },
+  {
+   "Code": "L6",
+   "Name": "inner skin",
+   "Says": "1 to 2",
+   "Deep": 1.5,
+   "Spread": ""
+  }
+ ],
+ "Dried": [
+  {
+   "Hours": 0.0,
+   "Water": 29.47,
+   "Whole": 31.35,
+   "Crumbs": 24.64
+  },
+  {
+   "Hours": 2.0,
+   "Water": 28.5,
+   "Whole": 47.36,
+   "Crumbs": 14.89
+  },
+  {
+   "Hours": 4.0,
+   "Water": 27.85,
+   "Whole": 44.58,
+   "Crumbs": 15.58
+  },
+  {
+   "Hours": 8.0,
+   "Water": 26.92,
+   "Whole": 53.24,
+   "Crumbs": 21.31
+  },
+  {
+   "Hours": 12.0,
+   "Water": 25.4,
+   "Whole": 63.72,
+   "Crumbs": 8.75
+  },
+  {
+   "Hours": 24.0,
+   "Water": 17.51,
+   "Whole": 91.6,
+   "Crumbs": 0.99
+  },
+  {
+   "Hours": 48.0,
+   "Water": 4.02,
+   "Whole": 75.74,
+   "Crumbs": 7.29
+  }
+ ],
+ "Samples": [
+  {
+   "Name": "Almond, raw",
+   "Nut": "nut/almond",
+   "Water": 8.47,
+   "Free": 0.74
+  },
+  {
+   "Name": "Almond, oven",
+   "Nut": "nut/almond",
+   "Water": 3.6,
+   "Free": 0.49
+  },
+  {
+   "Name": "Almond, bought roasted",
+   "Nut": "nut/almond",
+   "Water": 2.3,
+   "Free": 0.56
+  },
+  {
+   "Name": "Almond, radio waves",
+   "Nut": "nut/almond",
+   "Water": 1.57,
+   "Free": 0.34
+  },
+  {
+   "Name": "Macadamia, raw",
+   "Nut": "nut/macadamia",
+   "Water": 1.46,
+   "Free": 0.62
+  },
+  {
+   "Name": "Macadamia, raw",
+   "Nut": "nut/macadamia",
+   "Water": 1.41,
+   "Free": 0.6
+  },
+  {
+   "Name": "Macadamia, roasted",
+   "Nut": "nut/macadamia",
+   "Water": 1.03,
+   "Free": 0.38
+  },
+  {
+   "Name": "Macadamia, roasted",
+   "Nut": "nut/macadamia",
+   "Water": 0.98,
+   "Free": 0.36
+  }
+ ],
+ "Freed": [
+  {
+   "Name": "Raw almond, chewed",
+   "Percent": 8.9,
+   "Spread": 0.7
+  },
+  {
+   "Name": "Roasted, chewed",
+   "Percent": 11.8,
+   "Spread": 1.1
+  },
+  {
+   "Name": "Diced, chewed",
+   "Percent": 12.4,
+   "Spread": 0.8
+  },
+  {
+   "Name": "Almond butter",
+   "Percent": 94.0,
+   "Spread": 4.6
+  }
+ ],
+ "Oven": [
+  {
+   "Name": "Almond: water",
+   "Unit": "%",
+   "Before": 8.47,
+   "After": 3.6
+  },
+  {
+   "Name": "Almond: how free",
+   "Unit": "",
+   "Before": 0.74,
+   "After": 0.49
+  },
+  {
+   "Name": "Almond: lightness",
+   "Unit": "",
+   "Before": 44.43,
+   "After": 41.1
+  },
+  {
+   "Name": "Macadamia: water",
+   "Unit": "%",
+   "Before": 1.46,
+   "After": 1.03
+  },
+  {
+   "Name": "Macadamia: how free",
+   "Unit": "",
+   "Before": 0.62,
+   "After": 0.38
+  }
+ ],
+ "OilTop": {
+  "Days": [
+   15,
+   30,
+   45,
+   60,
+   90
+  ],
+  "Plain": [
+   3.45,
+   3.7,
+   3.92,
+   4.27,
+   4.6
+  ],
+  "Seeds": [
+   2.37,
+   2.5,
+   2.79,
+   3.01,
+   3.21
+  ]
+ },
+ "Selenium": [
+  {
+   "Name": "Batch A",
+   "Values": [
+    48.6,
+    56.7,
+    30.0,
+    47.0,
+    40.3,
+    64.9,
+    74.0,
+    58.4,
+    75.5,
+    47.3,
+    24.4,
+    48.0,
+    24.9
+   ]
+  },
+  {
+   "Name": "Batch B",
+   "Values": [
+    12.1,
+    17.4,
+    18.1,
+    11.9,
+    78.7,
+    16.4,
+    15.1,
+    12.6,
+    17.0,
+    23.1,
+    10.0,
+    43.7,
+    27.7
+   ]
+  }
+ ],
+ "Lobes": [
+  {
+   "Name": "Walnut",
+   "Nut": "nut/persian-walnut",
+   "Lobes": 12,
+   "Spread": 5
+  },
+  {
+   "Name": "Pistachio",
+   "Nut": "nut/pistachio",
+   "Lobes": 37,
+   "Spread": 11
+  }
+ ],
+ "Ripe": [
+  {
+   "Name": "Beech nut",
+   "Nut": "nut/beech-nut",
+   "From": 5,
+   "To": 6
+  },
+  {
+   "Name": "Hazelnut",
+   "Nut": "nut/hazelnut",
+   "From": 7,
+   "To": 8
+  },
+  {
+   "Name": "Korean pine nut",
+   "Nut": "nut/korean-pine",
+   "From": 18,
+   "To": 18
+  }
+ ],
+ "Eaten": [
+  {
+   "Who": "Lear's macaw",
+   "What": "licuri palm nuts",
+   "Percent": 95,
+   "How": "around",
+   "Nut": "nut/licuri"
+  },
+  {
+   "Who": "Western grey squirrel",
+   "What": "Kellogg oak acorns, autumn and winter of a good year",
+   "Percent": 50,
+   "How": "about",
+   "Nut": "nut/kellogg-oak"
+  },
+  {
+   "Who": "Eastern fox squirrel",
+   "What": "black walnuts",
+   "Percent": 10,
+   "How": "up to",
+   "Nut": "nut/black-walnut"
+  }
+ ]
+}

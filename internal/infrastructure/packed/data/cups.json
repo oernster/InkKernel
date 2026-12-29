@@ -1,0 +1,807 @@
+[
+ {
+  "Food": "usda-168751",
+  "Name": "Beverages, almond milk, sweetened, vanilla flavor, ready-to-drink",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 240.0
+ },
+ {
+  "Food": "usda-174832",
+  "Name": "Beverages, almond milk, unsweetened, shelf stable",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 262.0
+ },
+ {
+  "Food": "usda-174116",
+  "Name": "Beverages, coconut milk, sweetened, fortified with calcium, vitamins A, B12, D2",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 240.0
+ },
+ {
+  "Food": "usda-174831",
+  "Name": "Beverages, Coconut water, ready-to-drink, unsweetened",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 245.0
+ },
+ {
+  "Food": "usda-168603",
+  "Name": "Nuts, almond butter, plain, with salt added",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 16.0
+ },
+ {
+  "Food": "usda-168603",
+  "Name": "Nuts, almond butter, plain, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 250.0
+ },
+ {
+  "Food": "usda-168588",
+  "Name": "Nuts, almond butter, plain, without salt added",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 16.0
+ },
+ {
+  "Food": "usda-168588",
+  "Name": "Nuts, almond butter, plain, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 250.0
+ },
+ {
+  "Food": "usda-170160",
+  "Name": "Nuts, almond paste",
+  "Amount": 1.0,
+  "Measure": "cup, firmly packed",
+  "Grams": 227.0
+ },
+ {
+  "Food": "usda-170567",
+  "Name": "Nuts, almonds",
+  "Amount": 1.0,
+  "Measure": "cup, whole",
+  "Grams": 143.0
+ },
+ {
+  "Food": "usda-170567",
+  "Name": "Nuts, almonds",
+  "Amount": 1.0,
+  "Measure": "cup, sliced",
+  "Grams": 92.0
+ },
+ {
+  "Food": "usda-170567",
+  "Name": "Nuts, almonds",
+  "Amount": 1.0,
+  "Measure": "cup, slivered",
+  "Grams": 108.0
+ },
+ {
+  "Food": "usda-170567",
+  "Name": "Nuts, almonds",
+  "Amount": 1.0,
+  "Measure": "cup, ground",
+  "Grams": 95.0
+ },
+ {
+  "Food": "usda-170568",
+  "Name": "Nuts, almonds, blanched",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 145.0
+ },
+ {
+  "Food": "usda-170568",
+  "Name": "Nuts, almonds, blanched",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 9.1
+ },
+ {
+  "Food": "usda-168596",
+  "Name": "Nuts, almonds, dry roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 138.0
+ },
+ {
+  "Food": "usda-170158",
+  "Name": "Nuts, almonds, dry roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 138.0
+ },
+ {
+  "Food": "usda-168592",
+  "Name": "Nuts, almonds, honey roasted, unblanched",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 144.0
+ },
+ {
+  "Food": "usda-168602",
+  "Name": "Nuts, almonds, oil roasted, lightly salted",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 157.0
+ },
+ {
+  "Food": "usda-169419",
+  "Name": "Nuts, almonds, oil roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 157.0
+ },
+ {
+  "Food": "usda-170159",
+  "Name": "Nuts, almonds, oil roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup whole kernels",
+  "Grams": 157.0
+ },
+ {
+  "Food": "usda-170569",
+  "Name": "Nuts, brazilnuts, dried, unblanched",
+  "Amount": 1.0,
+  "Measure": "cup, whole",
+  "Grams": 133.0
+ },
+ {
+  "Food": "usda-170570",
+  "Name": "Nuts, butternuts, dried",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 120.0
+ },
+ {
+  "Food": "usda-168597",
+  "Name": "Nuts, cashew butter, plain, with salt added",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 16.0
+ },
+ {
+  "Food": "usda-170163",
+  "Name": "Nuts, cashew butter, plain, without salt added",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 16.0
+ },
+ {
+  "Food": "usda-169421",
+  "Name": "Nuts, cashew nuts, dry roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup, halves and whole",
+  "Grams": 137.0
+ },
+ {
+  "Food": "usda-170571",
+  "Name": "Nuts, cashew nuts, dry roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup, halves and whole",
+  "Grams": 137.0
+ },
+ {
+  "Food": "usda-170571",
+  "Name": "Nuts, cashew nuts, dry roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 8.6
+ },
+ {
+  "Food": "usda-169422",
+  "Name": "Nuts, cashew nuts, oil roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup, whole",
+  "Grams": 129.0
+ },
+ {
+  "Food": "usda-169422",
+  "Name": "Nuts, cashew nuts, oil roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup, halves and pieces",
+  "Grams": 129.0
+ },
+ {
+  "Food": "usda-170572",
+  "Name": "Nuts, cashew nuts, oil roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup, whole",
+  "Grams": 129.0
+ },
+ {
+  "Food": "usda-170572",
+  "Name": "Nuts, cashew nuts, oil roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup, halves and pieces",
+  "Grams": 129.0
+ },
+ {
+  "Food": "usda-170574",
+  "Name": "Nuts, chestnuts, european, raw, unpeeled",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 145.0
+ },
+ {
+  "Food": "usda-170190",
+  "Name": "Nuts, chestnuts, european, roasted",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 143.0
+ },
+ {
+  "Food": "usda-169408",
+  "Name": "Nuts, chestnuts, japanese, dried",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 155.0
+ },
+ {
+  "Food": "usda-170171",
+  "Name": "Nuts, coconut cream, canned, sweetened",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 19.0
+ },
+ {
+  "Food": "usda-170171",
+  "Name": "Nuts, coconut cream, canned, sweetened",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 296.0
+ },
+ {
+  "Food": "usda-170580",
+  "Name": "Nuts, coconut cream, raw (liquid expressed from grated meat)",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 15.0
+ },
+ {
+  "Food": "usda-170580",
+  "Name": "Nuts, coconut cream, raw (liquid expressed from grated meat)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 240.0
+ },
+ {
+  "Food": "usda-170578",
+  "Name": "Nuts, coconut meat, dried (desiccated), sweetened, flaked, canned",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 77.0
+ },
+ {
+  "Food": "usda-170577",
+  "Name": "Nuts, coconut meat, dried (desiccated), sweetened, flaked, packaged",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 85.0
+ },
+ {
+  "Food": "usda-168586",
+  "Name": "Nuts, coconut meat, dried (desiccated), sweetened, shredded",
+  "Amount": 1.0,
+  "Measure": "cup, shredded",
+  "Grams": 93.0
+ },
+ {
+  "Food": "usda-170169",
+  "Name": "Nuts, coconut meat, raw",
+  "Amount": 1.0,
+  "Measure": "cup, shredded",
+  "Grams": 80.0
+ },
+ {
+  "Food": "usda-170173",
+  "Name": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 226.0
+ },
+ {
+  "Food": "usda-170173",
+  "Name": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 15.0
+ },
+ {
+  "Food": "usda-169409",
+  "Name": "Nuts, coconut milk, frozen (liquid expressed from grated meat and water)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 240.0
+ },
+ {
+  "Food": "usda-169409",
+  "Name": "Nuts, coconut milk, frozen (liquid expressed from grated meat and water)",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 15.0
+ },
+ {
+  "Food": "usda-170172",
+  "Name": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 240.0
+ },
+ {
+  "Food": "usda-170172",
+  "Name": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 15.0
+ },
+ {
+  "Food": "usda-170174",
+  "Name": "Nuts, coconut water (liquid from coconuts)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 240.0
+ },
+ {
+  "Food": "usda-170174",
+  "Name": "Nuts, coconut water (liquid from coconuts)",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 15.0
+ },
+ {
+  "Food": "usda-170176",
+  "Name": "Nuts, ginkgo nuts, canned",
+  "Amount": 1.0,
+  "Measure": "cup (78 kernels)",
+  "Grams": 155.0
+ },
+ {
+  "Food": "usda-170581",
+  "Name": "Nuts, hazelnuts or filberts",
+  "Amount": 1.0,
+  "Measure": "cup, chopped",
+  "Grams": 115.0
+ },
+ {
+  "Food": "usda-170581",
+  "Name": "Nuts, hazelnuts or filberts",
+  "Amount": 1.0,
+  "Measure": "cup, ground",
+  "Grams": 75.0
+ },
+ {
+  "Food": "usda-170581",
+  "Name": "Nuts, hazelnuts or filberts",
+  "Amount": 1.0,
+  "Measure": "cup, whole",
+  "Grams": 135.0
+ },
+ {
+  "Food": "usda-170177",
+  "Name": "Nuts, hickorynuts, dried",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 120.0
+ },
+ {
+  "Food": "usda-168598",
+  "Name": "Nuts, macadamia nuts, dry roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup, whole or halves",
+  "Grams": 132.0
+ },
+ {
+  "Food": "usda-170179",
+  "Name": "Nuts, macadamia nuts, dry roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup, whole or halves",
+  "Grams": 132.0
+ },
+ {
+  "Food": "usda-170178",
+  "Name": "Nuts, macadamia nuts, raw",
+  "Amount": 1.0,
+  "Measure": "cup, whole or halves",
+  "Grams": 134.0
+ },
+ {
+  "Food": "usda-170182",
+  "Name": "Nuts, pecans",
+  "Amount": 1.0,
+  "Measure": "cup, chopped",
+  "Grams": 109.0
+ },
+ {
+  "Food": "usda-170182",
+  "Name": "Nuts, pecans",
+  "Amount": 1.0,
+  "Measure": "cup, halves",
+  "Grams": 99.0
+ },
+ {
+  "Food": "usda-169425",
+  "Name": "Nuts, pecans, oil roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 110.0
+ },
+ {
+  "Food": "usda-170589",
+  "Name": "Nuts, pecans, oil roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 110.0
+ },
+ {
+  "Food": "usda-170590",
+  "Name": "Nuts, pilinuts, dried",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 120.0
+ },
+ {
+  "Food": "usda-170591",
+  "Name": "Nuts, pine nuts, dried",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 135.0
+ },
+ {
+  "Food": "usda-169426",
+  "Name": "Nuts, pistachio nuts, dry roasted, with salt added",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 123.0
+ },
+ {
+  "Food": "usda-170185",
+  "Name": "Nuts, pistachio nuts, dry roasted, without salt added",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 123.0
+ },
+ {
+  "Food": "usda-170184",
+  "Name": "Nuts, pistachio nuts, raw",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 123.0
+ },
+ {
+  "Food": "usda-170186",
+  "Name": "Nuts, walnuts, black, dried",
+  "Amount": 1.0,
+  "Measure": "cup, chopped",
+  "Grams": 125.0
+ },
+ {
+  "Food": "usda-170186",
+  "Name": "Nuts, walnuts, black, dried",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 7.8
+ },
+ {
+  "Food": "usda-170187",
+  "Name": "Nuts, walnuts, english",
+  "Amount": 1.0,
+  "Measure": "cup, chopped",
+  "Grams": 117.0
+ },
+ {
+  "Food": "usda-170187",
+  "Name": "Nuts, walnuts, english",
+  "Amount": 1.0,
+  "Measure": "cup, ground",
+  "Grams": 80.0
+ },
+ {
+  "Food": "usda-170187",
+  "Name": "Nuts, walnuts, english",
+  "Amount": 1.0,
+  "Measure": "cup pieces or chips",
+  "Grams": 120.0
+ },
+ {
+  "Food": "usda-171031",
+  "Name": "Oil, almond",
+  "Amount": 1.0,
+  "Measure": "tablespoon",
+  "Grams": 13.6
+ },
+ {
+  "Food": "usda-171031",
+  "Name": "Oil, almond",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 218.0
+ },
+ {
+  "Food": "usda-171031",
+  "Name": "Oil, almond",
+  "Amount": 1.0,
+  "Measure": "tsp",
+  "Grams": 4.5
+ },
+ {
+  "Food": "usda-171412",
+  "Name": "Oil, coconut",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 13.6
+ },
+ {
+  "Food": "usda-171412",
+  "Name": "Oil, coconut",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 218.0
+ },
+ {
+  "Food": "usda-171412",
+  "Name": "Oil, coconut",
+  "Amount": 1.0,
+  "Measure": "tsp",
+  "Grams": 4.5
+ },
+ {
+  "Food": "usda-171427",
+  "Name": "Oil, hazelnut",
+  "Amount": 1.0,
+  "Measure": "tablespoon",
+  "Grams": 13.6
+ },
+ {
+  "Food": "usda-171427",
+  "Name": "Oil, hazelnut",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 218.0
+ },
+ {
+  "Food": "usda-171427",
+  "Name": "Oil, hazelnut",
+  "Amount": 1.0,
+  "Measure": "tsp",
+  "Grams": 4.5
+ },
+ {
+  "Food": "usda-171030",
+  "Name": "Oil, walnut",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 13.6
+ },
+ {
+  "Food": "usda-171030",
+  "Name": "Oil, walnut",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 218.0
+ },
+ {
+  "Food": "usda-171030",
+  "Name": "Oil, walnut",
+  "Amount": 1.0,
+  "Measure": "tsp",
+  "Grams": 4.5
+ },
+ {
+  "Food": "usda-174265",
+  "Name": "Peanut butter, chunk style, with salt",
+  "Amount": 2.0,
+  "Measure": "tbsp",
+  "Grams": 32.0
+ },
+ {
+  "Food": "usda-174265",
+  "Name": "Peanut butter, chunk style, with salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 258.0
+ },
+ {
+  "Food": "usda-172469",
+  "Name": "Peanut butter, chunk style, without salt",
+  "Amount": 2.0,
+  "Measure": "tbsp",
+  "Grams": 32.0
+ },
+ {
+  "Food": "usda-172469",
+  "Name": "Peanut butter, chunk style, without salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 258.0
+ },
+ {
+  "Food": "usda-169869",
+  "Name": "Peanut butter, reduced sodium",
+  "Amount": 1.0,
+  "Measure": "tbsp",
+  "Grams": 16.0
+ },
+ {
+  "Food": "usda-174294",
+  "Name": "Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)",
+  "Amount": 2.0,
+  "Measure": "tbsp",
+  "Grams": 32.0
+ },
+ {
+  "Food": "usda-174294",
+  "Name": "Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 258.0
+ },
+ {
+  "Food": "usda-174266",
+  "Name": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+  "Amount": 2.0,
+  "Measure": "tbsp",
+  "Grams": 32.0
+ },
+ {
+  "Food": "usda-174266",
+  "Name": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 258.0
+ },
+ {
+  "Food": "usda-172470",
+  "Name": "Peanut butter, smooth style, without salt",
+  "Amount": 2.0,
+  "Measure": "tbsp",
+  "Grams": 32.0
+ },
+ {
+  "Food": "usda-172470",
+  "Name": "Peanut butter, smooth style, without salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 258.0
+ },
+ {
+  "Food": "usda-172458",
+  "Name": "Peanut butter, smooth, reduced fat",
+  "Amount": 2.0,
+  "Measure": "tablespoon",
+  "Grams": 36.0
+ },
+ {
+  "Food": "usda-174267",
+  "Name": "Peanut flour, defatted",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 60.0
+ },
+ {
+  "Food": "usda-172435",
+  "Name": "Peanut flour, low fat",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 60.0
+ },
+ {
+  "Food": "usda-173806",
+  "Name": "Peanuts, all types, dry-roasted, without salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 146.0
+ },
+ {
+  "Food": "usda-174261",
+  "Name": "Peanuts, all types, oil-roasted, with salt",
+  "Amount": 1.0,
+  "Measure": "cup, chopped",
+  "Grams": 144.0
+ },
+ {
+  "Food": "usda-175258",
+  "Name": "Peanuts, all types, oil-roasted, without salt",
+  "Amount": 1.0,
+  "Measure": "cup,",
+  "Grams": 144.0
+ },
+ {
+  "Food": "usda-172430",
+  "Name": "Peanuts, all types, raw",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 146.0
+ },
+ {
+  "Food": "usda-172431",
+  "Name": "Peanuts, spanish, oil-roasted, with salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 147.0
+ },
+ {
+  "Food": "usda-173807",
+  "Name": "Peanuts, spanish, oil-roasted, without salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 147.0
+ },
+ {
+  "Food": "usda-174263",
+  "Name": "Peanuts, spanish, raw",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 146.0
+ },
+ {
+  "Food": "usda-172433",
+  "Name": "Peanuts, valencia, oil-roasted, with salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 144.0
+ },
+ {
+  "Food": "usda-173808",
+  "Name": "Peanuts, valencia, oil-roasted, without salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 144.0
+ },
+ {
+  "Food": "usda-172432",
+  "Name": "Peanuts, valencia, raw",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 146.0
+ },
+ {
+  "Food": "usda-174264",
+  "Name": "Peanuts, virginia, oil-roasted, with salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 143.0
+ },
+ {
+  "Food": "usda-173809",
+  "Name": "Peanuts, virginia, oil-roasted, without salt",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 143.0
+ },
+ {
+  "Food": "usda-172434",
+  "Name": "Peanuts, virginia, raw",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 146.0
+ },
+ {
+  "Food": "usda-170149",
+  "Name": "Seeds, lotus seeds, dried",
+  "Amount": 1.0,
+  "Measure": "cup",
+  "Grams": 32.0
+ },
+ {
+  "Food": "usda-170066",
+  "Name": "Waterchestnuts, chinese, (matai), raw",
+  "Amount": 0.5,
+  "Measure": "cup slices",
+  "Grams": 62.0
+ },
+ {
+  "Food": "usda-170067",
+  "Name": "Waterchestnuts, chinese, canned, solids and liquids",
+  "Amount": 0.5,
+  "Measure": "cup slices",
+  "Grams": 70.0
+ }
+]

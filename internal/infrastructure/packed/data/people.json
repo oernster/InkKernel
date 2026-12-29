@@ -1,0 +1,916 @@
+[
+ {
+  "ID": "theophrastus",
+  "Name": "Theophrastus",
+  "Under": "Writer on plants in ancient Greece",
+  "Words": [
+   {
+    "Sentences": [
+     "Theophrastus (/ˌθiː.əˈfræstəs/; Ancient Greek: Θεόφραστος, romanized: Theophrastos, lit. 'godly phrased'; c. 371 – c. 287 BC) was an ancient Greek philosopher and naturalist."
+    ],
+    "From": {
+     "Name": "Wikipedia: Theophrastus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388858667",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388858667
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "His books are among the oldest on plants. He is named here for the walnut that a page of ours tells of.",
+    "From": {
+     "Name": "Wikipedia: Theophrastus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388858667",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388858667
+    }
+   }
+  ],
+  "See": [
+   "nut/persian-walnut"
+  ],
+  "Life": "about 371 to about 287 BC",
+  "Year": -371,
+  "Moments": [
+   "persian-nut-in-macedonia"
+  ]
+ },
+ {
+  "ID": "pliny",
+  "Name": "Pliny the Elder",
+  "Under": "Roman writer of the Natural History",
+  "Words": [
+   {
+    "Sentences": [
+     "Pliny wrote the encyclopedic Naturalis Historia (Natural History), a thirty-seven-volume work covering a vast array of topics on human knowledge and the natural world, which became an editorial model for encyclopedias."
+    ],
+    "From": {
+     "Name": "Wikipedia: Pliny the Elder",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392601225",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392601225
+    }
+   },
+   {
+    "Sentences": [
+     "Anecdotally, records of walnut toxicity to other plants have been observed as far back as the first century when Pliny the Elder wrote: \"The shadow of walnut trees is poison to all plants within its compass.\""
+    ],
+    "From": {
+     "Name": "Wikipedia: Juglans nigra",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392872219",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392872219
+    }
+   }
+  ],
+  "Asides": [
+   {
+    "Label": "Pliny the Elder",
+    "Words": {
+     "Sentences": [
+      "That name was taken in turn from Pliny the Elder's first century A.D. encyclopedia Naturalis Historia."
+     ],
+     "From": {
+      "Name": "Wikipedia: Corylus avellana",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1390870187",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1390870187
+     }
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "What he says of the walnut's shadow is his belief, not a finding.",
+    "From": {
+     "Name": "Wikipedia: Pliny the Elder",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392601225",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392601225
+    }
+   }
+  ],
+  "See": [
+   "nut/persian-walnut",
+   "nut/hazelnut",
+   "orchard/juglone"
+  ],
+  "Life": "23 or 24 to 25 August 79",
+  "Year": 23
+ },
+ {
+  "ID": "awwam",
+  "Name": "Ibn al-'Awwam",
+  "Under": "Writer on farming in Seville",
+  "Words": [
+   {
+    "Sentences": [
+     "Ibn al-'Awwam's 12th-century Book on Agriculture includes an article on almond tree cultivation in Spain."
+    ],
+    "From": {
+     "Name": "Wikipedia: Almond",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393526763",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393526763
+    }
+   }
+  ],
+  "See": [
+   "nut/almond"
+  ],
+  "Life": "later 12th century",
+  "Year": 1150,
+  "Moments": [
+   "almond-growing-in-ibn-al-awwams-book"
+  ]
+ },
+ {
+  "ID": "kaempfer",
+  "Name": "Engelbert Kaempfer",
+  "Under": "Physician who wrote of the ginkgo",
+  "Words": [
+   {
+    "Sentences": [
+     "Engelbert Kaempfer (16 September 1651 – 2 November 1716) was a German naturalist, physician, explorer, and writer known for his tour of Russia, Persia, India, Siam and Japan between 1683 and 1693.",
+     "Amoenitatum exoticarum, published in 1712, is important for its medical observations and the first extensive description of Japanese plants (Flora Japonica)."
+    ],
+    "From": {
+     "Name": "Wikipedia: Engelbert Kaempfer",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1369392251",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1369392251
+    }
+   },
+   {
+    "Sentences": [
+     "The first record of Europeans encountering it is in 1690 in Japanese temple gardens, where the tree was seen by the German botanist Engelbert Kaempfer."
+    ],
+    "From": {
+     "Name": "Wikipedia: Ginkgo biloba",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392811926",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392811926
+    }
+   }
+  ],
+  "See": [
+   "nut/ginkgo"
+  ],
+  "Life": "16 September 1651 to 2 November 1716",
+  "Year": 1651,
+  "Moments": [
+   "kaempfer-sees-ginkgo-in-nagasaki"
+  ]
+ },
+ {
+  "ID": "linnaeus",
+  "Name": "Carl Linnaeus",
+  "Under": "Botanist who named many nut plants",
+  "Words": [
+   {
+    "Sentences": [
+     "Carl Linnaeus (23 May 1707 – 10 January 1778), also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms."
+    ],
+    "From": {
+     "Name": "Wikipedia: Carl Linnaeus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1385567325",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1385567325
+    }
+   },
+   {
+    "Sentences": [
+     "Arachis hypogaea was described by Carl Linnaeus in his Species Plantarum in 1753."
+    ],
+    "From": {
+     "Name": "Wikipedia: Peanut",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391524511",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391524511
+    }
+   },
+   {
+    "Sentences": [
+     "The almond was named Amygdalus communis by Carl Linnaeus in his Species plantarum in 1753."
+    ],
+    "From": {
+     "Name": "Wikipedia: Almond",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393526763",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393526763
+    }
+   }
+  ],
+  "See": [
+   "nut/peanut",
+   "nut/almond",
+   "nut/coconut"
+  ],
+  "Photographs": [
+   "carl-linnaeus-alexander-roslin-1775"
+  ],
+  "Life": "23 May 1707 to 10 January 1778",
+  "Year": 1707,
+  "Moments": [
+   "linnaeus-names-the-peanut-the-almond-and-the-coconut"
+  ]
+ },
+ {
+  "ID": "bartram",
+  "Name": "William Bartram",
+  "Under": "Naturalist who wrote of a nut tree in 1792",
+  "Words": [
+   {
+    "Sentences": [
+     "William Bartram (April 20, 1739 – July 22, 1823) was an American naturalist, writer and explorer."
+    ],
+    "From": {
+     "Name": "Wikipedia: William Bartram",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391902513",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391902513
+    }
+   },
+   {
+    "Sentences": [
+     "In 1792, William Bartram reported in his botanical book, Travels, a nut tree, Juglans exalata that some botanists today argue was the American pecan tree.",
+     "Still, others argue hickory, Carya ovata."
+    ],
+    "From": {
+     "Name": "Wikipedia: Pecan",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1369467020",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1369467020
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "Whether his tree was the pecan is argued over.",
+    "From": {
+     "Name": "Wikipedia: William Bartram",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391902513",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391902513
+    }
+   }
+  ],
+  "See": [
+   "nut/pecan"
+  ],
+  "Life": "20 April 1739 to 22 July 1823",
+  "Year": 1739
+ },
+ {
+  "ID": "antoine",
+  "Name": "Antoine",
+  "Under": "Enslaved gardener who grafted the paper shell pecan",
+  "Words": [
+   {
+    "Sentences": [
+     "Antoine, a slave and gardener of Oak Alley Plantation, was a master of the techniques of grafting and after trial with several trees, succeeded in the winter of 1846 in producing a variety of pecan that could be cracked with one's bare hands; the shell was so thin it was dubbed the 'paper shell' pecan.",
+     "The property was designated a National Historic Landmark for its architecture and landscaping, and for the agricultural innovation of grafting pecan trees, performed there in 1846–47 by an enslaved gardener."
+    ],
+    "From": {
+     "Name": "Wikipedia: Oak Alley Plantation",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392316294",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392316294
+    }
+   }
+  ],
+  "Asides": [
+   {
+    "Label": "Antoine",
+    "Words": {
+     "Sentences": [
+      "It was later named the Centennial Variety when entered in competition at the 1876 Centennial Exposition in Philadelphia, where it won a prize."
+     ],
+     "From": {
+      "Name": "Wikipedia: Oak Alley Plantation",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1392316294",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1392316294
+     }
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "He was enslaved. His family name and his dates are not known. No picture of him was found.",
+    "From": {
+     "Name": "Wikipedia: Oak Alley Plantation",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392316294",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392316294
+    }
+   }
+  ],
+  "See": [
+   "nut/pecan",
+   "orchard/grafting"
+  ],
+  "Life": "dates not known",
+  "Moments": [
+   "antoine-grafts-the-paper-shell-pecan",
+   "centennial-pecan-wins-a-prize"
+  ]
+ },
+ {
+  "ID": "bidwill",
+  "Name": "John Carne Bidwill",
+  "Under": "Collector after whom the bunya is named",
+  "Words": [
+   {
+    "Sentences": [
+     "John Carne Bidwill (5 February 1815 – 16 March 1853) was an English botanist who documented plant life in New Zealand and Australia."
+    ],
+    "From": {
+     "Name": "Wikipedia: John Carne Bidwill",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388961988",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388961988
+    }
+   },
+   {
+    "Sentences": [
+     "The species was described by the English botanist William Jackson Hooker in 1843, based on material collected in the \"Mount Brisbane range of hills, 70 miles N.W. of Moreton Bay\" by John Carne Bidwill in 1842."
+    ],
+    "From": {
+     "Name": "Wikipedia: Araucaria bidwillii",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390188682",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390188682
+    }
+   }
+  ],
+  "See": [
+   "nut/bunya-nut"
+  ],
+  "Life": "5 February 1815 to 16 March 1853",
+  "Year": 1815
+ },
+ {
+  "ID": "mueller",
+  "Name": "Ferdinand von Mueller",
+  "Under": "Botanist who named Macadamia",
+  "Words": [
+   {
+    "Sentences": [
+     "Baron Sir Ferdinand Jacob Heinrich von Mueller, KCMG (German: Müller; 30 June 1825 – 10 October 1896) was a German-Australian physician, geographer, and most notably, a botanist."
+    ],
+    "From": {
+     "Name": "Wikipedia: Ferdinand von Mueller",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388668215",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388668215
+    }
+   },
+   {
+    "Sentences": [
+     "The German-Australian botanist Ferdinand von Mueller gave the genus the name Macadamia in 1857 in honour of the Scottish-Australian chemist, medical teacher, and politician John Macadam, who was the honorary Secretary of the Philosophical Institute of Victoria beginning in 1857."
+    ],
+    "From": {
+     "Name": "Wikipedia: Macadamia",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392722106",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392722106
+    }
+   }
+  ],
+  "Asides": [
+   {
+    "Label": "Ferdinand von Mueller",
+    "Words": {
+     "Sentences": [
+      "He was appointed government botanist for the then colony of Victoria, Australia by Governor Charles La Trobe in 1853, and later director of the Royal Botanic Gardens in Melbourne."
+     ],
+     "From": {
+      "Name": "Wikipedia: Ferdinand von Mueller",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1388668215",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1388668215
+     }
+    }
+   }
+  ],
+  "See": [
+   "nut/macadamia"
+  ],
+  "Photographs": [
+   "ferdinand-von-mueller-1883"
+  ],
+  "Life": "30 June 1825 to 10 October 1896",
+  "Year": 1825,
+  "Moments": [
+   "mueller-names-macadamia"
+  ]
+ },
+ {
+  "ID": "macadam",
+  "Name": "John Macadam",
+  "Under": "Chemist whose name the macadamia bears",
+  "Words": [
+   {
+    "Sentences": [
+     "John Macadam (29 May 1827 – 2 September 1865), was a Scottish-Australian chemist, medical doctor, medical teacher, Australian politician and cabinet minister, and honorary secretary of the Burke and Wills expedition.",
+     "The genus Macadamia (macadamia nut) was named after him in 1857."
+    ],
+    "From": {
+     "Name": "Wikipedia: John Macadam",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1345121443",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1345121443
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "The nut bears his name; he did not find it.",
+    "From": {
+     "Name": "Wikipedia: John Macadam",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1345121443",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1345121443
+    }
+   }
+  ],
+  "See": [
+   "nut/macadamia"
+  ],
+  "Photographs": [
+   "john-macadam"
+  ],
+  "Life": "29 May 1827 to 2 September 1865",
+  "Year": 1827,
+  "Moments": [
+   "mueller-names-macadamia"
+  ]
+ },
+ {
+  "ID": "hill",
+  "Name": "Walter Hill",
+  "Under": "First curator of the Brisbane Botanic Gardens",
+  "Words": [
+   {
+    "Sentences": [
+     "Walter Hill (1819–1904) was a Scottish-born Australian botanist and horticulturalist, and first curator of the Brisbane Botanic Gardens at Gardens Point in Brisbane, Australia."
+    ],
+    "From": {
+     "Name": "Wikipedia: Walter Hill (garden curator)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1381634477",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1381634477
+    }
+   },
+   {
+    "Sentences": [
+     "Walter Hill, superintendent of the Brisbane Botanic Gardens (Australia), observed a boy eating the kernel without ill effect, becoming the first nonindigenous person recorded to eat macadamia nuts."
+    ],
+    "From": {
+     "Name": "Wikipedia: Macadamia",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392722106",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392722106
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "Aboriginal people ate the nut long before.",
+    "From": {
+     "Name": "Wikipedia: Walter Hill (garden curator)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1381634477",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1381634477
+    }
+   }
+  ],
+  "See": [
+   "nut/macadamia"
+  ],
+  "Life": "1819 to 1904",
+  "Year": 1819
+ },
+ {
+  "ID": "jacky",
+  "Name": "King Jacky",
+  "Under": "Elder who traded macadamias",
+  "Words": [
+   {
+    "Sentences": [
+     "King Jacky, an aboriginal elder of the Logan River clan, south of Brisbane, Queensland, was the first known macadamia entrepreneur in his tribe and he regularly collected and traded the macadamias with settlers."
+    ],
+    "From": {
+     "Name": "Wikipedia: Macadamia",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392722106",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392722106
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "The name is the one the settlers used. His dates are not known.",
+    "From": {
+     "Name": "Wikipedia: Macadamia",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392722106",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392722106
+    }
+   }
+  ],
+  "See": [
+   "nut/macadamia"
+  ],
+  "Life": "dates not known"
+ },
+ {
+  "ID": "risien",
+  "Name": "Edmund E. Risien",
+  "Under": "Pecan grower at San Saba",
+  "Words": [
+   {
+    "Sentences": [
+     "Pecans emerged as an important crop, largely because of the work of Edmund E. Risien, an Englishman who moved to San Saba County in 1874, and made improvement of the native nuts his life's work.",
+     "Risien founded the West Texas Pecan Nursery at the junction of the San Saba and Colorado Rivers."
+    ],
+    "From": {
+     "Name": "Wikipedia: San Saba, Texas",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1380623441",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1380623441
+    }
+   }
+  ],
+  "See": [
+   "nut/pecan"
+  ],
+  "Life": "dates not known"
+ },
+ {
+  "ID": "edson",
+  "Name": "Marcellus Gilmore Edson",
+  "Under": "Chemist who patented a peanut paste",
+  "Words": [
+   {
+    "Sentences": [
+     "Marcellus Gilmore Edson (February 7, 1849 – March 6, 1940) was a Canadian chemist and pharmacist. in 1884, he patented a way to make peanut paste, an early version of peanut butter.",
+     "In 1884 Edson invented a process to make \"peanut paste\" for the production of candy, and was awarded United States Patent No. 306727 for that invention."
+    ],
+    "From": {
+     "Name": "Wikipedia: Marcellus Gilmore Edson",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1374935070",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1374935070
+    }
+   }
+  ],
+  "See": [
+   "nut/peanut",
+   "page/butter"
+  ],
+  "Life": "7 February 1849 to 6 March 1940",
+  "Year": 1849,
+  "Moments": [
+   "edsons-peanut-paste-patent"
+  ]
+ },
+ {
+  "ID": "kellogg",
+  "Name": "John Harvey Kellogg",
+  "Under": "Physician who made nut foods and promoted eugenics",
+  "Words": [
+   {
+    "Sentences": [
+     "John Harvey Kellogg (February 26, 1852 – December 14, 1943) was an American businessman, inventor, physician, and advocate of the health reforms advocated by the Battle Creek Progressive Friends movement and the eugenics policies espoused by many in the Progressive Movement.",
+     "Kellogg dedicated the last 30 years of his life to promoting eugenics and racial segregation.",
+     "Kellogg was an especially strong proponent of nuts, which he believed would save humanity in the face of decreasing food supplies."
+    ],
+    "From": {
+     "Name": "Wikipedia: John Harvey Kellogg",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391057255",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391057255
+    }
+   }
+  ],
+  "See": [
+   "nut/peanut",
+   "page/butter"
+  ],
+  "Life": "26 February 1852 to 14 December 1943",
+  "Year": 1852,
+  "Moments": [
+   "kelloggs-nut-patent"
+  ]
+ },
+ {
+  "ID": "carver",
+  "Name": "George Washington Carver",
+  "Under": "Agricultural scientist, born into slavery",
+  "Words": [
+   {
+    "Sentences": [
+     "George Washington Carver (c. 1864 – January 5, 1943) was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+     "Carver was born into slavery, in Diamond Grove, (now Diamond, Newton County, Missouri), near Crystal Palace, sometime in the early 1860s.",
+     "From 1915 to 1923, Carver concentrated on researching and experimenting with new uses for peanuts, sweet potatoes, soybeans, pecans, and other crops, as well as having his assistants research and compile existing uses."
+    ],
+    "From": {
+     "Name": "Wikipedia: George Washington Carver",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391055515",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391055515
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "He did not invent peanut butter.",
+    "From": {
+     "Name": "Wikipedia: George Washington Carver",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391055515",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391055515
+    }
+   }
+  ],
+  "See": [
+   "nut/peanut"
+  ],
+  "Photographs": [
+   "george-washington-carver-about-1910"
+  ],
+  "Life": "about 1864 to 5 January 1943",
+  "Year": 1864,
+  "Moments": [
+   "carvers-105-ways-with-the-peanut",
+   "carver-speaks-before-congress"
+  ]
+ },
+ {
+  "ID": "hirase",
+  "Name": "Sakugoro Hirase",
+  "Under": "Botanist who saw the sperm of ginkgo",
+  "Words": [
+   {
+    "Sentences": [
+     "Ginkgo sperm were first discovered by the Japanese botanist Sakugoro Hirase in 1896."
+    ],
+    "From": {
+     "Name": "Wikipedia: Ginkgo biloba",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392811926",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392811926
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "Known here from one sentence.",
+    "From": {
+     "Name": "Wikipedia: Ginkgo biloba",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392811926",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392811926
+    }
+   }
+  ],
+  "See": [
+   "nut/ginkgo"
+  ],
+  "Life": "dates not known"
+ },
+ {
+  "ID": "burbank",
+  "Name": "Luther Burbank",
+  "Under": "Plant breeder",
+  "Words": [
+   {
+    "Sentences": [
+     "Luther Burbank (March 7, 1849 – April 11, 1926) was an American botanist, horticulturist, and pioneer in agricultural science who developed more than 800 strains and varieties of plants over his 55-year career.",
+     "When he started his work, chestnut trees took 25 years to bear fruit.",
+     "From his efforts, chestnut trees produced fruit after three years."
+    ],
+    "From": {
+     "Name": "Wikipedia: Luther Burbank",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393538807",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393538807
+    }
+   }
+  ],
+  "See": [
+   "nut/sweet-chestnut"
+  ],
+  "Photographs": [
+   "luther-burbank-1915"
+  ],
+  "Life": "7 March 1849 to 11 April 1926",
+  "Year": 1849
+ },
+ {
+  "ID": "meyer",
+  "Name": "Frank Nicholas Meyer",
+  "Under": "Plant collector who traced the chestnut blight",
+  "Words": [
+   {
+    "Sentences": [
+     "Frank Nicholas Meyer (30 November 1875 – 2 June 1918) was a United States Department of Agriculture explorer who travelled to Asia to collect new plant species.",
+     "Meyer is also responsible for collecting specimens in China that showed that the fungus now known as Cryphonectria parasitica, responsible for the Chestnut blight disease first observed in the Bronx Zoo in 1904 and that had started killing American chestnut trees, was present on Chinese trees, confirming suspicions that it had originated from imported nursery stock."
+    ],
+    "From": {
+     "Name": "Wikipedia: Frank Nicholas Meyer",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1359311735",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1359311735
+    }
+   }
+  ],
+  "See": [
+   "nut/chinese-chestnut",
+   "orchard/blight"
+  ],
+  "Photographs": [
+   "frank-n-meyer-1909"
+  ],
+  "Life": "30 November 1875 to 2 June 1918",
+  "Year": 1875
+ },
+ {
+  "ID": "jrsmith",
+  "Name": "Joseph Russell Smith",
+  "Under": "Geographer who bred chestnuts",
+  "Words": [
+   {
+    "Sentences": [
+     "Joseph Russell Smith (February 3, 1874 – February 26, 1966) was an American geographer.",
+     "The final decades of his life involved him attempting to defeat chestnut blight and he developed 20 varietals of the Chinese chestnut alongside the USDA in order to create a blight resistant chestnut tree."
+    ],
+    "From": {
+     "Name": "Wikipedia: J. Russell Smith",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389709338",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389709338
+    }
+   }
+  ],
+  "See": [
+   "nut/chinese-chestnut",
+   "orchard/blight"
+  ],
+  "Life": "3 February 1874 to 26 February 1966",
+  "Year": 1874
+ },
+ {
+  "ID": "engelhardt",
+  "Name": "August Engelhardt",
+  "Under": "Writer who meant to live on coconuts",
+  "Words": [
+   {
+    "Sentences": [
+     "August Engelhardt (27 November 1875 – 6 May 1919) was a German author.",
+     "Engelhardt wrote a book called A Carefree Future (Eine Sorgenfreie Zukunft) in 1898, which described a colony of fruit and vegetable eaters, specifically cocoivores (coconut eaters), he was founding in the then-German (now Papua New Guinean) Bismarck Archipelago in the South Pacific, a place known for its headhunters."
+    ],
+    "From": {
+     "Name": "Wikipedia: August Engelhardt",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1387629976",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1387629976
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "His page gives two years of birth, 1875 and 1877. His diet is no example to follow.",
+    "From": {
+     "Name": "Wikipedia: August Engelhardt",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1387629976",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1387629976
+    }
+   }
+  ],
+  "See": [
+   "nut/coconut"
+  ],
+  "Photographs": [
+   "august-engelhardt-1911"
+  ],
+  "Life": "27 November 1875 to 6 May 1919",
+  "Year": 1875
+ },
+ {
+  "ID": "vavilov",
+  "Name": "Nikolai Vavilov",
+  "Under": "Botanist of the origins of crops",
+  "Asides": [
+   {
+    "Label": "Nikolai Vavilov",
+    "Words": {
+     "Sentences": [
+      "Although his sentence was commuted to twenty years' imprisonment, he died in prison in 1943."
+     ],
+     "From": {
+      "Name": "Wikipedia: Nikolai Vavilov",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1393522096",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1393522096
+     }
+    }
+   }
+  ],
+  "See": [
+   "nut/almond"
+  ],
+  "Photographs": [
+   "nikolai-vavilov-1933"
+  ],
+  "Life": "died 26 January 1943",
+  "Year": 1887,
+  "Moments": [
+   "vavilov-dies-in-prison"
+  ]
+ },
+ {
+  "ID": "ferrero",
+  "Name": "Pietro Ferrero",
+  "Under": "Pastry maker of Alba",
+  "Words": [
+   {
+    "Sentences": [
+     "In 1946, after four years of attempts, Pietro launched a hazelnut-based cream on the market and initially called it Pasta Gianduja and then Giandujot, associating it phonetically with the famous Piedmontese carnival mask."
+    ],
+    "From": {
+     "Name": "Wikipedia: Pietro Ferrero",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389789679",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389789679
+    }
+   }
+  ],
+  "See": [
+   "nut/hazelnut",
+   "custom/gianduja"
+  ],
+  "Life": "2 September 1898 to 2 March 1949",
+  "Year": 1898,
+  "Moments": [
+   "ferreros-hazelnut-cream"
+  ]
+ },
+ {
+  "ID": "mendes",
+  "Name": "Chico Mendes",
+  "Under": "Rubber tapper who fought for forest reserves",
+  "Asides": [
+   {
+    "Label": "Chico Mendes",
+    "Words": {
+     "Sentences": [
+      "He was assassinated by a hired killer on 22 December 1988."
+     ],
+     "From": {
+      "Name": "Wikipedia: Chico Mendes",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1386861431",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1386861431
+     }
+    }
+   }
+  ],
+  "Facts": [
+   {
+    "Name": "To note",
+    "Value": "His cause was rubber first; nuts are among what the reserves protect.",
+    "From": {
+     "Name": "Wikipedia: Chico Mendes",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1386861431",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1386861431
+    }
+   }
+  ],
+  "See": [
+   "nut/brazil-nut",
+   "orchard/extractive"
+  ],
+  "Life": "15 December 1944 to 22 December 1988",
+  "Year": 1944,
+  "Moments": [
+   "chico-mendes-killed",
+   "extractive-reserves-written-into-law"
+  ]
+ }
+]

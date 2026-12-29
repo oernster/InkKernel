@@ -1,0 +1,57 @@
+[
+ {
+  "Name": "USDA SR Legacy and Foundation Foods",
+  "Address": "https://fdc.nal.usda.gov/",
+  "Licence": "CC0"
+ },
+ {
+  "Name": "Canadian Nutrient File",
+  "Address": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data.html",
+  "Licence": "Open Government Licence, Canada"
+ },
+ {
+  "Name": "Ciqual 2025, Anses",
+  "Address": "https://ciqual.anses.fr/",
+  "Licence": "CC BY 4.0"
+ },
+ {
+  "Name": "Bundeslebensmittelschlüssel (German food code) 4.0",
+  "Address": "https://blsdb.de/",
+  "Licence": "CC BY 4.0"
+ },
+ {
+  "Name": "UK CoFID 2021",
+  "Address": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+  "Licence": "Open Government Licence v3.0"
+ },
+ {
+  "Name": "Australian Food Composition Database 3",
+  "Address": "https://www.foodstandards.gov.au/science-data/food-composition-databases",
+  "Licence": "CC BY 4.0"
+ },
+ {
+  "Name": "Norwegian Food Composition Table 2026",
+  "Address": "https://www.matvaretabellen.no/",
+  "Licence": "CC BY 4.0"
+ },
+ {
+  "Name": "Swiss Food Composition Database 7.1",
+  "Address": "https://naehrwertdaten.ch/",
+  "Licence": "own terms: source to be named"
+ },
+ {
+  "Name": "Frida 6.1, DTU",
+  "Address": "https://frida.fooddata.dk/",
+  "Licence": "CC BY 4.0"
+ },
+ {
+  "Name": "PubChem",
+  "Address": "https://pubchem.ncbi.nlm.nih.gov/",
+  "Licence": "no restriction by NCBI on the data used"
+ },
+ {
+  "Name": "FAO, FAOSTAT, Crops and livestock products (QCL)",
+  "Address": "https://www.fao.org/faostat/en/#data/QCL",
+  "Licence": "CC BY 4.0"
+ }
+]

@@ -1,0 +1,3808 @@
+[
+ {
+  "ID": "usda-168751",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "usda-174832",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "usda-174116",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": [
+   "sweetened",
+   "fortified"
+  ]
+ },
+ {
+  "ID": "usda-174831",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "usda-169060",
+  "Nut": "nut/almond",
+  "Form": "sugared",
+  "State": []
+ },
+ {
+  "ID": "usda-169827",
+  "Nut": "nut/beaked-hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "usda-170566",
+  "Nut": "nut/acorn",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "usda-170565",
+  "Nut": "nut/acorn",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170157",
+  "Nut": "nut/acorn",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-168603",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-168588",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-170160",
+  "Nut": "nut/almond",
+  "Form": "marzipan",
+  "State": []
+ },
+ {
+  "ID": "usda-170567",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "usda-170568",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "blanched"
+  ]
+ },
+ {
+  "ID": "usda-168596",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170158",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-168592",
+  "Nut": "nut/almond",
+  "Form": "sugared",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "usda-168602",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-169419",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170159",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-170161",
+  "Nut": "nut/beech-nut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170569",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170570",
+  "Nut": "nut/butternut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-168597",
+  "Nut": "nut/cashew",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170163",
+  "Nut": "nut/cashew",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-169421",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170571",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-169422",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170572",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-170162",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170166",
+  "Nut": "nut/chinese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "usda-170165",
+  "Nut": "nut/chinese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170164",
+  "Nut": "nut/chinese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170573",
+  "Nut": "nut/chinese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "usda-170168",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "usda-170167",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "blanched",
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170576",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170575",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "blanched",
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170574",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170190",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "usda-168589",
+  "Nut": "nut/japanese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "usda-169408",
+  "Nut": "nut/japanese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-169413",
+  "Nut": "nut/japanese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-168590",
+  "Nut": "nut/japanese-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "usda-170171",
+  "Nut": "nut/coconut",
+  "Form": "coconut cream",
+  "State": [
+   "canned",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "usda-170580",
+  "Nut": "nut/coconut",
+  "Form": "coconut cream",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-168585",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170578",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "canned",
+   "dried",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "usda-170577",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "usda-168586",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "usda-170579",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170169",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170173",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "usda-169409",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "usda-170172",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170174",
+  "Nut": "nut/coconut",
+  "Form": "water",
+  "State": []
+ },
+ {
+  "ID": "usda-170176",
+  "Nut": "nut/ginkgo",
+  "Form": "kernel",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "usda-170175",
+  "Nut": "nut/ginkgo",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170584",
+  "Nut": "nut/ginkgo",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170581",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "usda-170582",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "blanched"
+  ]
+ },
+ {
+  "ID": "usda-170583",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-170177",
+  "Nut": "",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-168598",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170179",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-170178",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170182",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "usda-169424",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170183",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-169425",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170589",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-170590",
+  "Nut": "nut/pili-nut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170591",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170592",
+  "Nut": "",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-169426",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170185",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-170184",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170186",
+  "Nut": "nut/black-walnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-170594",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-170187",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "usda-171031",
+  "Nut": "nut/almond",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "usda-171412",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "usda-171427",
+  "Nut": "nut/hazelnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "usda-171030",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "usda-174265",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-172469",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-169869",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-174294",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-174266",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-172470",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-172458",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-174267",
+  "Nut": "nut/peanut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "usda-172435",
+  "Nut": "nut/peanut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "usda-174260",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "boiled",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-174262",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-173806",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "usda-174261",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-175258",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-172430",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-172431",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-173807",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-174263",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-172433",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-173808",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-172432",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-174264",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-173809",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "usda-172434",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-169821",
+  "Nut": "",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "usda-170149",
+  "Nut": "nut/lotus-seed",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "usda-168591",
+  "Nut": "nut/lotus-seed",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170066",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-170067",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "usda-f-2262074",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-f-2257045",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "usda-f-1750338",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "usda-f-1999631",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "usda-f-2261420",
+  "Nut": "nut/almond",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "usda-f-2515377",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "usda-f-2515382",
+  "Nut": "nut/coconut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "usda-f-323294",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-f-2346393",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2515373",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2515374",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2515375",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2515378",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2346395",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2346392",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2515379",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-2346394",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "usda-f-330458",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "usda-f-1750348",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "usda-f-2262072",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-f-2758989",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "usda-f-324860",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "usda-f-2515376",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-7495",
+  "Nut": "nut/coconut",
+  "Form": "coconut cream",
+  "State": []
+ },
+ {
+  "ID": "canada-7224",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "canada-5525",
+  "Nut": "nut/almond",
+  "Form": "sugared",
+  "State": []
+ },
+ {
+  "ID": "canada-2563",
+  "Nut": "nut/coconut",
+  "Form": "coconut cream",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2564",
+  "Nut": "nut/coconut",
+  "Form": "coconut cream",
+  "State": [
+   "canned",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-2602",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2561",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "canned",
+   "dried",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-2560",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-2603",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-2562",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2558",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2565",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "canada-2601",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "canada-2643",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2566",
+  "Nut": "nut/coconut",
+  "Form": "water",
+  "State": []
+ },
+ {
+  "ID": "canada-2533",
+  "Nut": "nut/acorn",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "canada-2532",
+  "Nut": "nut/acorn",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2531",
+  "Nut": "nut/acorn",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2640",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2605",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "canada-2639",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2607",
+  "Nut": "nut/almond",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "canada-2641",
+  "Nut": "nut/almond",
+  "Form": "flour",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2540",
+  "Nut": "nut/almond",
+  "Form": "marzipan",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-2535",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "blanched",
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2534",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2536",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-2624",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2616",
+  "Nut": "nut/almond",
+  "Form": "sugared",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2538",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "blanched"
+  ]
+ },
+ {
+  "ID": "canada-2626",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "blanched",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-7428",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2537",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-2625",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2539",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "canada-2543",
+  "Nut": "nut/beech-nut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2544",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2545",
+  "Nut": "nut/butternut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2548",
+  "Nut": "nut/cashew",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "canada-2629",
+  "Nut": "nut/cashew",
+  "Form": "butter",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2546",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-2627",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2547",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-2628",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-5709",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2551",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "canada-2550",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2549",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2552",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "canada-2567",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2568",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "blanched",
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2569",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-2573",
+  "Nut": "nut/ginkgo",
+  "Form": "kernel",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "canada-2572",
+  "Nut": "nut/ginkgo",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2571",
+  "Nut": "nut/ginkgo",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2574",
+  "Nut": "",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2613",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "canada-2600",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2612",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2614",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "canada-2576",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-2632",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2575",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-4976",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-4975",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-2582",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2583",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-2635",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2584",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-2636",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2585",
+  "Nut": "nut/pili-nut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2586",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2587",
+  "Nut": "",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2588",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-2637",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-2644",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-2589",
+  "Nut": "nut/black-walnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2590",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "canada-7602",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3366",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-3309",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "salted",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-6289",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "canada-5509",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "canada-6220",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-3414",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-3399",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": [
+   "salted",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "canada-5428",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "canada-3310",
+  "Nut": "nut/peanut",
+  "Form": "flour",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3311",
+  "Nut": "nut/peanut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "canada-3397",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "boiled",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3362",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "canada-3302",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3413",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-3398",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3396",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-3363",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-3304",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3303",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-3364",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-3306",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3305",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-3365",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "canada-3308",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "canada-3307",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-7789",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "canada-7800",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "canada-2515",
+  "Nut": "nut/lotus-seed",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "canada-2615",
+  "Nut": "nut/lotus-seed",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "canada-440",
+  "Nut": "nut/almond",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "canada-420",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "canada-443",
+  "Nut": "nut/hazelnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "canada-418",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "canada-439",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "canada-2275",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "canada-2274",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "ciqual-18107",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "ciqual-18111",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "ciqual-18110",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened",
+   "fortified"
+  ]
+ },
+ {
+  "ID": "ciqual-17030",
+  "Nut": "nut/almond",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15042",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15062",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15041",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "blanched"
+  ]
+ },
+ {
+  "ID": "ciqual-15000",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15008",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-31023",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "sugared",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15058",
+  "Nut": "nut/peanut",
+  "Form": "sugared",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15055",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "ciqual-15054",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "ciqual-15019",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15013",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "sugared",
+  "State": []
+ },
+ {
+  "ID": "ciqual-18906",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "ciqual-9570",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15015",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "puree",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "ciqual-15020",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "ciqual-15039",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "ciqual-15021",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "ciqual-15024",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "ciqual-18907",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "ciqual-16040",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-16060",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-16050",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-18041",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "ciqual-18011",
+  "Nut": "nut/coconut",
+  "Form": "water",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15014",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "ciqual-15007",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "ciqual-15006",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "ciqual-17210",
+  "Nut": "nut/hazelnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15033",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "ciqual-15050",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15004",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15043",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15027",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15201",
+  "Nut": "nut/almond",
+  "Form": "marzipan",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15202",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "ciqual-17040",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15037",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15053",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "ciqual-15002",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15001",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15026",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15046",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-15025",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15044",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "ciqual-15009",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "ciqual-31036",
+  "Nut": "nut/almond",
+  "Form": "sugared",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "ciqual-17220",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "ciqual-15005",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "bls-h800200",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "bls-h800300",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened",
+   "fortified"
+  ]
+ },
+ {
+  "ID": "bls-h800400",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened",
+   "fortified"
+  ]
+ },
+ {
+  "ID": "bls-h800000",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "bls-h800100",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "bls-q190000",
+  "Nut": "nut/almond",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "bls-s465000",
+  "Nut": "nut/almond",
+  "Form": "sugared",
+  "State": [
+   "roasted",
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "bls-h220100",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h180100",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-f960800",
+  "Nut": "nut/cashew",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "bls-h170100",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-q550200",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "bls-h150400",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "bls-h150100",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "bls-h154000",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "bls-q550000",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "bls-q550100",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "bls-h151000",
+  "Nut": "nut/coconut",
+  "Form": "water",
+  "State": []
+ },
+ {
+  "ID": "bls-h130100",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h130800",
+  "Nut": "nut/hazelnut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "bls-h130400",
+  "Nut": "nut/hazelnut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "bls-q140000",
+  "Nut": "nut/hazelnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "bls-h190100",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h880200",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "bls-h110800",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "bls-q210000",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "bls-h160100",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h160600",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "bls-h320100",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h250100",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h210100",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h210200",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "blanched"
+  ]
+ },
+ {
+  "ID": "bls-h212800",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "bls-h210400",
+  "Nut": "nut/almond",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "bls-h210710",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "bls-h210600",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "bls-h230100",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h230162",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "bls-h230132",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "boiled"
+  ]
+ },
+ {
+  "ID": "bls-h230400",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "bls-h230182",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "bls-h230172",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "bls-h120100",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "bls-h120400",
+  "Nut": "nut/persian-walnut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "bls-q310000",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "uk-14-870",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-897",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "uk-14-898",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-896",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-804",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-805",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-871",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-884",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-811",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-812",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "uk-14-815",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "uk-14-813",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "uk-14-814",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw",
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-820",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "uk-14-890",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "uk-14-889",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "uk-14-873",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "uk-14-816",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "uk-14-874",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-885",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-891",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "uk-17-031",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "uk-17-037",
+  "Nut": "nut/hazelnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "uk-17-040",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "uk-17-047",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "uk-14-892",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "uk-14-878",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "uk-14-877",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-886",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-834",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "uk-14-837",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-838",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-839",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-840",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "uk-14-841",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted",
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-14-848",
+  "Nut": "nut/tiger-nut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-879",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "uk-14-887",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "weighed with the shell"
+  ]
+ },
+ {
+  "ID": "uk-13-394",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "norway-13-098",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "norway-05-420",
+  "Nut": "nut/almond",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "norway-06-680",
+  "Nut": "nut/almond",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "norway-06-107",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-555",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "blanched"
+  ]
+ },
+ {
+  "ID": "norway-06-592",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-681",
+  "Nut": "nut/cashew",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "norway-06-582",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-618",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "salted"
+  ]
+ },
+ {
+  "ID": "norway-06-039",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "norway-13-097",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "norway-05-445",
+  "Nut": "nut/coconut",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "norway-06-701",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "norway-06-780",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "norway-06-769",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "norway-08-001",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "norway-06-553",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-617",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "norway-09-130",
+  "Nut": "nut/almond",
+  "Form": "marzipan",
+  "State": []
+ },
+ {
+  "ID": "norway-09-016",
+  "Nut": "nut/almond",
+  "Form": "marzipan",
+  "State": []
+ },
+ {
+  "ID": "norway-08-249",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "norway-08-234",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "norway-08-250",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "norway-06-559",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "norway-06-557",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "norway-06-558",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "norway-06-593",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-614",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-668",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-594",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "norway-06-560",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "norway-06-147",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "norway-06-135",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "australia-f009827",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened",
+   "fortified"
+  ]
+ },
+ {
+  "ID": "australia-f009828",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened",
+   "fortified"
+  ]
+ },
+ {
+  "ID": "australia-f009825",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "sweetened"
+  ]
+ },
+ {
+  "ID": "australia-f009826",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "australia-f009824",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "australia-f009813",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "australia-f009812",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "australia-f002982",
+  "Nut": "nut/coconut",
+  "Form": "coconut cream",
+  "State": []
+ },
+ {
+  "ID": "australia-f002983",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f002985",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f002987",
+  "Nut": "nut/coconut",
+  "Form": "flour",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "australia-f002990",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "australia-f002991",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": [
+   "canned"
+  ]
+ },
+ {
+  "ID": "australia-f006077",
+  "Nut": "nut/almond",
+  "Form": "flour",
+  "State": []
+ },
+ {
+  "ID": "australia-f006081",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006082",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "australia-f006087",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": [
+   "blanched"
+  ]
+ },
+ {
+  "ID": "australia-f006088",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006090",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "australia-f006092",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "australia-f006095",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006096",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "australia-f006098",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006099",
+  "Nut": "nut/macadamia",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006107",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006108",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "australia-f006109",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "australia-f006110",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "australia-f006111",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006112",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006113",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006116",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "australia-f006154",
+  "Nut": "nut/almond",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "australia-f006163",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "australia-f006169",
+  "Nut": "nut/macadamia",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "australia-f006183",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "australia-f009514",
+  "Nut": "nut/water-chestnut",
+  "Form": "kernel",
+  "State": [
+   "canned",
+   "blanched"
+  ]
+ },
+ {
+  "ID": "australia-f009794",
+  "Nut": "nut/coconut",
+  "Form": "water",
+  "State": []
+ },
+ {
+  "ID": "swiss-273",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-14113",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "swiss-14131",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "swiss-278",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "swiss-269",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "swiss-279",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-13486",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "sugared",
+  "State": []
+ },
+ {
+  "ID": "swiss-275",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-14300",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "puree",
+  "State": []
+ },
+ {
+  "ID": "swiss-272",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "swiss-14301",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "swiss-284",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-14124",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "swiss-14132",
+  "Nut": "nut/coconut",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "swiss-601",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "swiss-13458",
+  "Nut": "nut/coconut",
+  "Form": "coconut milk",
+  "State": []
+ },
+ {
+  "ID": "swiss-13907",
+  "Nut": "nut/coconut",
+  "Form": "water",
+  "State": []
+ },
+ {
+  "ID": "swiss-742",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "swiss-270",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-14108",
+  "Nut": "nut/hazelnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "swiss-282",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-751",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "swiss-596",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "swiss-14092",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "swiss-14238",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "roasted"
+  ]
+ },
+ {
+  "ID": "swiss-283",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-274",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "swiss-271",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": []
+ },
+ {
+  "ID": "swiss-13402",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "frida-1692",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": []
+ },
+ {
+  "ID": "frida-35",
+  "Nut": "nut/almond",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "frida-1798",
+  "Nut": "nut/almond",
+  "Form": "drink",
+  "State": [
+   "fortified"
+  ]
+ },
+ {
+  "ID": "frida-692",
+  "Nut": "nut/brazil-nut",
+  "Form": "kernel",
+  "State": [
+   "dried",
+   "raw"
+  ]
+ },
+ {
+  "ID": "frida-815",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "frida-390",
+  "Nut": "nut/cashew",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "frida-116",
+  "Nut": "nut/sweet-chestnut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "frida-704",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "frida-302",
+  "Nut": "nut/hazelnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "frida-88",
+  "Nut": "nut/coconut",
+  "Form": "kernel",
+  "State": [
+   "raw"
+  ]
+ },
+ {
+  "ID": "frida-864",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "oil roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "frida-1440",
+  "Nut": "nut/coconut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "frida-1162",
+  "Nut": "nut/peanut",
+  "Form": "butter",
+  "State": []
+ },
+ {
+  "ID": "frida-1380",
+  "Nut": "nut/peanut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "frida-150",
+  "Nut": "nut/peanut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "frida-515",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "frida-1194",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "dry roasted"
+  ]
+ },
+ {
+  "ID": "frida-1193",
+  "Nut": "nut/pecan",
+  "Form": "kernel",
+  "State": [
+   "oil roasted"
+  ]
+ },
+ {
+  "ID": "frida-806",
+  "Nut": "nut/stone-pine",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "frida-328",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ },
+ {
+  "ID": "frida-757",
+  "Nut": "nut/pistachio",
+  "Form": "kernel",
+  "State": [
+   "dry roasted",
+   "salted"
+  ]
+ },
+ {
+  "ID": "frida-1384",
+  "Nut": "nut/persian-walnut",
+  "Form": "oil",
+  "State": []
+ },
+ {
+  "ID": "frida-647",
+  "Nut": "nut/persian-walnut",
+  "Form": "kernel",
+  "State": [
+   "dried"
+  ]
+ }
+]

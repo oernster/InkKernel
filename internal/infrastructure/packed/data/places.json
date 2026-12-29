@@ -1,0 +1,380 @@
+[
+ {
+  "ID": "rafsanjan",
+  "Code": "IR",
+  "Lon": 55.9919,
+  "Lat": 30.3983
+ },
+ {
+  "ID": "damghan",
+  "Code": "IR",
+  "Lon": 54.3408,
+  "Lat": 36.1642
+ },
+ {
+  "ID": "gaziantep",
+  "Code": "TR",
+  "Lon": 37.3781,
+  "Lat": 37.0658
+ },
+ {
+  "ID": "urfa",
+  "Code": "TR",
+  "Lon": 38.7917,
+  "Lat": 37.1583
+ },
+ {
+  "ID": "giresun",
+  "Code": "TR",
+  "Lon": 38.3894,
+  "Lat": 40.9153
+ },
+ {
+  "ID": "ordu",
+  "Code": "TR",
+  "Lon": 37.8833,
+  "Lat": 40.9833
+ },
+ {
+  "ID": "akcakoca",
+  "Code": "TR",
+  "Lon": 31.1244,
+  "Lat": 41.0878
+ },
+ {
+  "ID": "arslanbob",
+  "Code": "KG",
+  "Lon": 72.9333,
+  "Lat": 41.3333
+ },
+ {
+  "ID": "shandong",
+  "Code": "CN",
+  "Lon": 118.4,
+  "Lat": 36.4
+ },
+ {
+  "ID": "bronte-sicily",
+  "Code": "IT",
+  "Lon": 14.833,
+  "Lat": 37.783
+ },
+ {
+  "ID": "aegina",
+  "Code": "GR",
+  "Lon": 23.49,
+  "Lat": 37.73
+ },
+ {
+  "ID": "avellino",
+  "Code": "IT",
+  "Lon": 14.7889,
+  "Lat": 40.9167
+ },
+ {
+  "ID": "montella",
+  "Code": "IT",
+  "Lon": 15.0167,
+  "Lat": 40.85
+ },
+ {
+  "ID": "ardeche",
+  "Code": "FR",
+  "Lon": 4.4167,
+  "Lat": 44.6667
+ },
+ {
+  "ID": "vinay-isere",
+  "Code": "FR",
+  "Lon": 5.4044,
+  "Lat": 45.2108
+ },
+ {
+  "ID": "collobrieres",
+  "Code": "FR",
+  "Lon": 6.3097,
+  "Lat": 43.2381
+ },
+ {
+  "ID": "reus",
+  "Code": "ES",
+  "Lon": 1.108,
+  "Lat": 41.156
+ },
+ {
+  "ID": "xixona-jijona",
+  "Code": "ES",
+  "Lon": -0.5081,
+  "Lat": 38.5392
+ },
+ {
+  "ID": "mallorca",
+  "Code": "ES",
+  "Lon": 2.9833,
+  "Lat": 39.6167
+ },
+ {
+  "ID": "tras-os-montes",
+  "Code": "PT",
+  "Lon": -7.2167,
+  "Lat": 41.4833
+ },
+ {
+  "ID": "marvao",
+  "Code": "PT",
+  "Lon": -7.3767,
+  "Lat": 39.3942
+ },
+ {
+  "ID": "chico-california",
+  "Code": "US",
+  "Lon": -121.8356,
+  "Lat": 39.74
+ },
+ {
+  "ID": "san-joaquin-valley",
+  "Code": "US",
+  "Lon": -120.185,
+  "Lat": 36.6289
+ },
+ {
+  "ID": "sacramento-valley",
+  "Code": "US",
+  "Lon": -121.5,
+  "Lat": 39
+ },
+ {
+  "ID": "willamette-valley",
+  "Code": "US",
+  "Lon": -123.1,
+  "Lat": 44.9
+ },
+ {
+  "ID": "san-saba-texas",
+  "Code": "US",
+  "Lon": -98.7389,
+  "Lat": 31.1983
+ },
+ {
+  "ID": "albany-georgia",
+  "Code": "US",
+  "Lon": -84.1656,
+  "Lat": 31.5822
+ },
+ {
+  "ID": "mesilla-valley",
+  "Code": "US",
+  "Lon": -106.4233,
+  "Lat": 31.7903
+ },
+ {
+  "ID": "okmulgee-oklahoma",
+  "Code": "US",
+  "Lon": -95.9633,
+  "Lat": 35.6244
+ },
+ {
+  "ID": "brunswick-missouri",
+  "Code": "US",
+  "Lon": -93.1289,
+  "Lat": 39.4236
+ },
+ {
+  "ID": "suffolk-virginia",
+  "Code": "US",
+  "Lon": -76.6097,
+  "Lat": 36.7411
+ },
+ {
+  "ID": "dothan-alabama",
+  "Code": "US",
+  "Lon": -85.3544,
+  "Lat": 31.2647
+ },
+ {
+  "ID": "enterprise-alabama",
+  "Code": "US",
+  "Lon": -85.8569,
+  "Lat": 31.3611
+ },
+ {
+  "ID": "kollam",
+  "Code": "IN",
+  "Lon": 76.5914,
+  "Lat": 8.8851
+ },
+ {
+  "ID": "goa",
+  "Code": "IN",
+  "Lon": 73.83,
+  "Lat": 15.5
+ },
+ {
+  "ID": "sirsi-karnataka",
+  "Code": "IN",
+  "Lon": 74.8375,
+  "Lat": 14.6194
+ },
+ {
+  "ID": "binh-phuoc-province",
+  "Code": "VN",
+  "Lon": 106.9167,
+  "Lat": 11.75
+ },
+ {
+  "ID": "ben-tre-province",
+  "Code": "VN",
+  "Lon": 106.5,
+  "Lat": 10.1667
+ },
+ {
+  "ID": "quezon",
+  "Code": "PH",
+  "Lon": 121.62,
+  "Lat": 13.93
+ },
+ {
+  "ID": "sorsogon",
+  "Code": "PH",
+  "Lon": 123.92,
+  "Lat": 12.83
+ },
+ {
+  "ID": "bicol-region",
+  "Code": "PH",
+  "Lon": 123.33,
+  "Lat": 13.5
+ },
+ {
+  "ID": "bundaberg",
+  "Code": "AU",
+  "Lon": 152.3494,
+  "Lat": -24.8661
+ },
+ {
+  "ID": "lismore-new-south-wales",
+  "Code": "AU",
+  "Lon": 153.2833,
+  "Lat": -28.8167
+ },
+ {
+  "ID": "bunya-mountains-national-park",
+  "Code": "AU",
+  "Lon": 151.5369,
+  "Lat": -26.7994
+ },
+ {
+  "ID": "mbombela",
+  "Code": "ZA",
+  "Lon": 30.9853,
+  "Lat": -25.4658
+ },
+ {
+  "ID": "embu-county",
+  "Code": "KE",
+  "Lon": 37.45,
+  "Lat": -0.5333
+ },
+ {
+  "ID": "kaolack",
+  "Code": "SN",
+  "Lon": -16.0756,
+  "Lat": 14.165
+ },
+ {
+  "ID": "thies",
+  "Code": "SN",
+  "Lon": -16.9167,
+  "Lat": 14.7833
+ },
+ {
+  "ID": "guinea-bissau",
+  "Code": "GW",
+  "Lon": -15,
+  "Lat": 12
+ },
+ {
+  "ID": "agege",
+  "Code": "NG",
+  "Lon": 3.3258,
+  "Lat": 6.6219
+ },
+ {
+  "ID": "sagamu",
+  "Code": "NG",
+  "Lon": 3.65,
+  "Lat": 6.8333
+ },
+ {
+  "ID": "mossoro",
+  "Code": "BR",
+  "Lon": -37.3439,
+  "Lat": -5.1878
+ },
+ {
+  "ID": "acre-state",
+  "Code": "BR",
+  "Lon": -70,
+  "Lat": -9
+ },
+ {
+  "ID": "curitiba",
+  "Code": "BR",
+  "Lon": -49.2711,
+  "Lat": -25.4297
+ },
+ {
+  "ID": "araucania-region",
+  "Code": "CL",
+  "Lon": -72.6667,
+  "Lat": -38.9
+ },
+ {
+  "ID": "puerto-maldonado",
+  "Code": "PE",
+  "Lon": -69.1833,
+  "Lat": -12.6
+ },
+ {
+  "ID": "cordoba-province-argentina",
+  "Code": "AR",
+  "Lon": -64.1833,
+  "Lat": -31.4167
+ },
+ {
+  "ID": "essaouira",
+  "Code": "MA",
+  "Lon": -9.7697,
+  "Lat": 31.5131
+ },
+ {
+  "ID": "spencer-west-virginia",
+  "Code": "US",
+  "Lon": -81.3517,
+  "Lat": 38.8017
+ },
+ {
+  "ID": "shimoga-district",
+  "Code": "IN",
+  "Lon": 75.28,
+  "Lat": 14
+ },
+ {
+  "ID": "bobo-dioulasso",
+  "Code": "BF",
+  "Lon": -4.2833,
+  "Lat": 11.1833
+ },
+ {
+  "ID": "hebei",
+  "Code": "CN",
+  "Lon": 116.7,
+  "Lat": 39.3
+ },
+ {
+  "ID": "kerala",
+  "Code": "IN",
+  "Lon": 76.3,
+  "Lat": 10
+ }
+]

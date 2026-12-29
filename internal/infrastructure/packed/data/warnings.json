@@ -1,0 +1,208 @@
+[
+ {
+  "ID": "burns",
+  "Title": "Hot sugar and hot fat burn",
+  "Words": [
+   "Scalds are caused by hot liquids or steam.",
+   "Hold the burn or scald under cool running water for 20 minutes."
+  ],
+  "Seen": "page looked over 31 March 2026, read 29 December 2026",
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "From": {
+   "Name": "NHS website, Burns and scalds",
+   "Address": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "chill",
+  "Title": "Nuts that stand in water",
+  "Words": [
+   "Your fridge should be set between 0 and 5°C.",
+   "Keep chilled food out of the fridge for the shortest time possible during preparation (a maximum of four hours)."
+  ],
+  "Seen": "page of 18 December 2017, read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "Food Standards Agency, How to chill, freeze and defrost food safely",
+   "Address": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "raw-egg",
+  "Title": "Egg that is raw or hardly cooked",
+  "Words": [
+   "You should make sure both the white and yolk of the egg are cooked thoroughly."
+  ],
+  "Seen": "read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "Food Standards Agency, Home food fact checker",
+   "Address": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "small-children",
+  "Title": "Whole nuts and small children",
+  "Words": [
+   "Whole nuts should not be given to children under 5 years old, as they can choke on them."
+  ],
+  "Seen": "page looked over 18 February 2026, read 29 December 2026",
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "From": {
+   "Name": "NHS website, Foods to avoid giving babies and young children",
+   "Address": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "nut-butter",
+  "Title": "Nut butter and small children",
+  "Words": [
+   "Do not give nut butter on its own as your child could choke on it."
+  ],
+  "Seen": "page looked over 18 February 2026, read 29 December 2026",
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "From": {
+   "Name": "NHS website, Foods to avoid giving babies and young children",
+   "Address": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "anaphylaxis",
+  "Title": "A severe allergic reaction",
+  "Words": [
+   "Anaphylaxis is a life-threatening allergic reaction that happens very quickly.",
+   "Call 999 if you think you or someone else is having an anaphylactic reaction."
+  ],
+  "Seen": "999 is the number in the United Kingdom; page looked over 21 June 2023, its next look was due 21 June 2026, read 29 December 2026",
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "From": {
+   "Name": "NHS website, Anaphylaxis",
+   "Address": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "mould",
+  "Title": "Mould on food",
+  "Words": [
+   "Food that is obviously rotten or containing mould should not be eaten.",
+   "While it is possible that removing the mould and a significant amount of the surrounding product could remove any unseen toxins that are present, there is no guarantee that doing so would remove them all."
+  ],
+  "Seen": "about food at large, read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "Food Standards Agency, Home food fact checker",
+   "Address": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "mycotoxins",
+  "Title": "Mould poisons",
+  "Words": [
+   "Mycotoxins are a group of naturally occurring chemicals produced by certain moulds.",
+   "They can grow on a variety of different crops and foodstuffs including cereals, nuts, spices, dried fruits, apple juice and coffee, often under warm and humid conditions."
+  ],
+  "Seen": "read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "Food Standards Agency, Mycotoxins",
+   "Address": "https://www.gov.uk/government/publications/mycotoxins/mycotoxins",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "aflatoxin",
+  "Title": "Aflatoxins",
+  "Words": [
+   "Aflatoxins are mycotoxins produced by certain Aspergillus molds.",
+   "The foods most susceptible to aflatoxins include peanuts, corn, tree nuts such as Brazil nuts and pistachios, and some small grains such as rice."
+  ],
+  "Seen": "read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "US Food and Drug Administration, Mycotoxins",
+   "Address": "https://www.fda.gov/food/natural-toxins-food/mycotoxins",
+   "Licence": "United States federal work, public domain"
+  }
+ },
+ {
+  "ID": "apricot-kernels",
+  "Title": "Apricot kernels",
+  "Words": [
+   "Cyanide is a poisonous chemical that can cause nausea, fever, headaches, insomnia, thirst, lethargy, nervousness, joint and muscle aches and pains, falling blood pressure, and in extreme cases can be fatal.",
+   "Raw apricot kernels contain the naturally occurring substance amygdalin - a cyanogenic glycoside which results in the release of cyanide during digestion of the kernels in the human gut."
+  ],
+  "Seen": "for England, Northern Ireland and Wales, read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "Food Standards Agency, Plant toxins",
+   "Address": "https://www.gov.uk/government/publications/plant-toxins/plant-toxins",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "bitter-almonds",
+  "Title": "Bitter almonds and other seeds",
+  "Words": [
+   "Amygdalin, also called laetrile, is a natural chemical found in the seeds of apricots, bitter almonds, apples, peaches, and plums."
+  ],
+  "Seen": "read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "US Food and Drug Administration, Natural toxins in food",
+   "Address": "https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food",
+   "Licence": "United States federal work, public domain"
+  }
+ },
+ {
+  "ID": "horse-chestnut",
+  "Title": "Horse chestnuts are not food",
+  "Words": [
+   "Its fruits contain seeds that resemble sweet chestnuts but have a bitter taste.",
+   "The raw seeds, bark, flowers, and leaves of horse chestnut are unsafe when used orally because they contain a toxic component."
+  ],
+  "Seen": "page of April 2025, read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "US National Center for Complementary and Integrative Health, Horse Chestnut",
+   "Address": "https://www.nccih.nih.gov/health/horse-chestnut",
+   "Licence": "United States federal work, public domain"
+  }
+ },
+ {
+  "ID": "cashew-shell",
+  "Title": "The cashew's shell",
+  "Words": [
+   "It is composed of an inner kernel and a double layered outer shell.",
+   "These oils have irritant and allergenic properties.",
+   "During April 1982, a poison ivy-like dermatitis affected 54 persons who consumed cashew nut pieces sold by a Little League organization in a southcentral Pennsylvania community."
+  ],
+  "Seen": "read 29 December 2026",
+  "Must": "",
+  "From": {
+   "Name": "US Centers for Disease Control, Morbidity and Mortality Weekly Report, 1983",
+   "Address": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00001269.htm",
+   "Licence": "United States federal work, public domain"
+  }
+ },
+ {
+  "ID": "poisoning",
+  "Title": "If someone may be poisoned",
+  "Words": [
+   "Get medical advice immediately if you think you or someone else has been poisoned."
+  ],
+  "Seen": "for the United Kingdom, page looked over 12 June 2025, read 29 December 2026",
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "From": {
+   "Name": "NHS website, Poisoning",
+   "Address": "https://www.nhs.uk/conditions/poisoning/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ }
+]

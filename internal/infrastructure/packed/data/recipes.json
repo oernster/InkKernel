@@ -1,0 +1,3953 @@
+[
+ {
+  "ID": "cream-of-cashew-soup",
+  "Name": "Cream of cashew soup",
+  "Of": "nut/cashew",
+  "Group": "Soups and stews",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "1 tablespoon Butter or margarine",
+   "Celery, finely chopped: 2 tablespoons",
+   "2 tablespoons Onion, finely chopped",
+   "2 tablespoons Flour",
+   "Milk: 1 cup",
+   "Chicken broth or bouillon: 2 cups",
+   "Salt: ⅛ teaspoon",
+   "Pepper: As desired",
+   "Hickory salt or worcestershire sauce: ¼ teaspoon",
+   "Salted cashews, finely chopped: 1 cup",
+   "Paprika or minced parsley: As desired"
+  ],
+  "Steps": [
+   "Melt fat in a heavy saucepan.",
+   "Add celery and onion. Cook, stirring frequently, until tender.",
+   "Blend in flour.",
+   "Gradually stir in liquids, salt, pepper, hickory salt or worcestershire sauce, and nuts.",
+   "Bring to boil, stirring as needed. Cook 1 minute longer.",
+   "Garnish, as desired, with parsley or paprika.",
+   "Note: If preferred, grind 1 cup of nuts and use in place of chopped nuts. Reduce flour to 1 tablespoon.",
+   "Cream of peanut butter soup.—Omit the cashews. Reduce flour to 1 tablespoon. Blend in ¾ cup peanut butter before adding liquids."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "chestnut-spanish-soup",
+  "Name": "Chestnut (Spanish) soup",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Soups and stews",
+  "Book": "Book of Household Management, 1861",
+  "Old": true,
+  "Amounts": [
+   "3/4 lb. of Spanish chestnuts, 1/4 pint of cream; seasoning to taste of salt, cayenne, and mace; 1 quart of stock No. 105."
+  ],
+  "Steps": [
+   "Take the outer rind from the chestnuts, and put them into a large pan of warm water. As soon as this becomes too hot for the fingers to remain in it, take out the chestnuts, peel them quickly, and immerse them in cold water, and wipe and weigh them. Now cover them with good stock, and stew them gently for rather more than 3/4 of an hour, or until they break when touched with a fork; then drain, pound, and rub them through a fine sieve reversed; add sufficient stock, mace, cayenne, and salt, and stir it often until it boils, and put in the cream. The stock in which the chestnuts are boiled can be used for the soup, when its sweetness is not objected to, or it may, in part, be added to it; and the rule is, that 3/4 lb. of chestnuts should be given to each quart of soup."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  },
+  "Year": 1861
+ },
+ {
+  "ID": "cocoa-nut-soup",
+  "Name": "Cocoa-nut soup",
+  "Of": "nut/coconut",
+  "Group": "Soups and stews",
+  "Book": "Book of Household Management, 1861",
+  "Old": true,
+  "Amounts": [
+   "6 oz. of grated cocoa-nut, 6 oz. of rice flour, 1/2 a teaspoonful of mace; seasoning to taste of cayenne and salt; 1/4 of a pint of boiling cream, 3 quarts of medium stock No. 105."
+  ],
+  "Steps": [
+   "Take the dark rind from the cocoa-nut, and grate it down small on a clean grater; weigh it, and allow, for each quart of stock, 2 oz. of the cocoa-nut. Simmer it gently for 1 hour in the stock, which should then be strained closely from it, and thickened for table."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  },
+  "Year": 1861
+ },
+ {
+  "ID": "almond-soup",
+  "Name": "Almond soup",
+  "Of": "nut/almond",
+  "Group": "Soups and stews",
+  "Book": "Book of Household Management, 1861",
+  "Old": true,
+  "Amounts": [
+   "4 lbs. of lean beef or veal, 1/2 a scrag of mutton, 1 oz. of vermicelli, 4 blades of mace, 6 cloves, 1/2 lb. of sweet almonds, the yolks of 6 eggs, 1 gill of thick cream, rather more than 2 quarts of water."
+  ],
+  "Steps": [
+   "Boil the beef, or veal, and the mutton, gently in water that will cover them, till the gravy is very strong, and the meat very tender; then strain off the gravy, and set it on the fire with the specified quantities of vermicelli, mace, and cloves, to 2 quarts. Let it boil till it has the flavour of the spices. Have ready the almonds, blanched and pounded very fine; the yolks of the eggs boiled hard; mixing the almonds, whilst pounding, with a little of the soup, lest the latter should grow oily. Pound them till they are a mere pulp, and keep adding to them, by degrees, a little soup until they are thoroughly mixed together. Let the soup be cool when mixing, and do it perfectly smooth. Strain it through a sieve, set it on the fire, stir frequently, and serve hot. Just before taking it up, add the cream."
+  ],
+  "Printed": [],
+  "Warns": [
+   "raw-egg"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  },
+  "Year": 1861
+ },
+ {
+  "ID": "chestnut-pur-e-farmer",
+  "Name": "Chestnut Purée",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Soups and stews",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "4 cups White Stock II or III",
+   "2 cups French chestnuts, boiled and mashed",
+   "1 slice onion",
+   "¼ teaspoon celery salt",
+   "2 cups scalded milk",
+   "¼ cup butter",
+   "¼ cup flour",
+   "Salt",
+   "Pepper"
+  ],
+  "Steps": [
+   "Cook stock, chestnuts, onion, and celery salt ten minutes; rub through sieve, add milk, and bind. Season with salt and pepper."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "ifisashi-zambian-peanut-and-spinach-stew",
+  "Name": "Ifisashi (Zambian Peanut and Spinach Stew)",
+  "Of": "nut/peanut",
+  "Group": "Soups and stews",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 tablespoon vegetable oil",
+   "1 medium onion, finely chopped",
+   "2 cloves of garlic, minced",
+   "1 tablespoon vegetable oil",
+   "1 medium tomato, diced",
+   "1 green bell pepper, diced",
+   "1 red bell pepper, diced",
+   "2 cups raw shelled and skinned peanuts",
+   "1 teaspoon ground cayenne pepper",
+   "1 teaspoon ground cumin",
+   "½ teaspoon ground paprika",
+   "Salt, to taste",
+   "2 cups fresh spinach, chopped"
+  ],
+  "Steps": [
+   "In a large pot, heat the vegetable oil over medium heat.",
+   "Add the chopped onion and minced garlic to the pot. Sauté until the onions are soft and translucent.",
+   "Add the diced tomato, green bell pepper, and red bell pepper to the pot. Cook until the vegetables are tender.",
+   "Meanwhile, in a blender or food processor, blend the shelled peanuts until they form a smooth paste. You may need to add a little water to achieve the desired consistency.",
+   "Add the peanut paste to the pot with the cooked vegetables. Stir well to combine.",
+   "Pour in enough water to reach your desired consistency for the stew. Stir to mix the water with the peanut and vegetable mixture.",
+   "Season the stew with ground cayenne pepper, ground cumin, ground paprika, and salt to taste. Adjust the seasoning according to your preference.",
+   "Let the stew simmer for about 15–20 minutes, stirring occasionally, to allow the flavors to meld and the stew to thicken.",
+   "Add the chopped spinach to the pot and stir to incorporate it into the stew. Cook for an additional 5 minutes until the spinach wilts and becomes tender.",
+   "Remove the pot from the heat and let the stew rest for a few minutes before serving."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Ifisashi (Zambian Peanut and Spinach Stew)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518625",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "maff-west-african-peanut-stew-i",
+  "Name": "Maffé (West African Peanut Stew) I",
+  "Of": "nut/peanut",
+  "Group": "Soups and stews",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 tablespoons vegetable oil",
+   "1 pound beef or chicken, cut into cubes",
+   "1 large onion, finely chopped",
+   "3 garlic cloves, minced",
+   "1 cup smooth peanut butter",
+   "1 teaspoon ground cumin",
+   "1 teaspoon paprika",
+   "1 teaspoon chile powder (adjust to your preferred level of spiciness)",
+   "Salt to taste",
+   "Pepper to taste",
+   "1 can (14 ounces) diced tomatoes",
+   "4 cups beef or chicken broth",
+   "2 carrots, diced",
+   "2 potatoes, diced",
+   "1 bell pepper (any color of your choice), diced",
+   "1 cup sliced okra",
+   "1 cup chopped leafy greens (such as spinach or kale)",
+   "Fresh cilantro or parsley, chopped (for garnish)"
+  ],
+  "Steps": [
+   "Heat the vegetable oil in a large pot or Dutch oven over medium-high heat. Add the beef or chicken cubes and cook until browned on all sides. Remove the meat from the pot and set it aside.",
+   "In the same pot, add the chopped onions and minced garlic. Sauté until the onions become translucent and the garlic is fragrant.",
+   "Reduce the heat to low and add the peanut butter to the pot. Stir constantly until the peanut butter melts and combines with the onions and garlic.",
+   "Add the ground cumin, paprika, chili powder, salt, and pepper to the pot. Stir well to incorporate the spices into the peanut sauce. Then add the diced tomatoes, including their juices, and mix everything together",
+   "Gradually pour the beef or chicken broth into the pot, stirring continuously to create a smooth sauce. Return the seared meat to the pot and stir to coat it with the sauce.",
+   "Cover the pot with a lid and let the stew simmer over low heat for about 30 minutes, allowing the flavors to meld together and the meat to become tender.",
+   "After 30 minutes, add the diced carrots, potatoes, bell pepper, okra, and chopped leafy greens to the pot. Stir well, ensuring that all the vegetables are submerged in the sauce.",
+   "Cover the pot again and let the stew simmer for an additional 15–20 minutes, or until the vegetables are cooked to your desired tenderness.",
+   "Remove the pot from heat and let it sit for a few minutes. This allows the stew to thicken slightly. Serve hot, garnished with fresh cilantro or parsley."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Maffé (West African Peanut Stew) I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518790",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "groundnut-soup",
+  "Name": "Groundnut Soup",
+  "Of": "nut/peanut",
+  "Group": "Soups and stews",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 pound goat meat",
+   "½ pound stockfish",
+   "½ pound dryfish (optional)",
+   "1–2 teaspoons seasoning cubes",
+   "2 cups groundnut (peanut) paste (can be made by grinding roasted peanuts or bought from the store)",
+   "1–2 tablespoons palm oil",
+   "1 large onion",
+   "2 tablespoons ground crayfish",
+   "1 tablespoon ground pepper",
+   "2 tablespoons ground fermented locust beans",
+   "Salt",
+   "Water",
+   "Leafy vegetables like spinach, ugu (fluted pumpkin leaves), or bitterleaf (optional)"
+  ],
+  "Steps": [
+   "Wash and cut the goat meat, stockfish, and dried fish into bite-sized pieces.",
+   "Add the goat meat, stockfish, and dried fish to a pot. Season with a pinch of salt and seasoning cubes. Add enough water to yield enough liquid for the soup base.",
+   "Bring the pot to a simmer, and cook until the meats are tender (about 30–45 minutes). Add water as needed to maintain enough liquid for the soup base.",
+   "In another pot, heat the palm oil over medium heat. Once hot, add the chopped onions and fry until soft and fragrant.",
+   "Add the ground pepper and stir for about 2 minutes.",
+   "Gradually add the groundnut paste to the pot, stirring to avoid lumps. Add a little water to thin the paste into a soupy consistency. Stir well.",
+   "Pour the cooked meat and stock into the groundnut paste mixture. Stir everything well, adding more water if needed to adjust the soup’s thickness.",
+   "Add the ground crayfish, locust beans, and any additional seasoning cubes as desired. Let it simmer on medium heat for 10–15 minutes, stirring occasionally.",
+   "If using leafy vegetables, add them in the last few minutes of cooking.",
+   "Taste the soup and adjust for salt, seasoning cubes, and pepper. If you want the soup spicier, add more ground pepper.",
+   "Once the soup is thick and well-seasoned, it’s ready to be served with your favorite fufu, pounded yam, or rice."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "groundnut-paste-in-a-bowl-tamale-ghana"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Groundnut Soup",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4521661",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "m-batata-sweet-potato-and-peanut-soup",
+  "Name": "M'batata (Sweet Potato And Peanut Soup)",
+  "Of": "nut/peanut",
+  "Group": "Soups and stews",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 tablespoon vegetable oil",
+   "1 onion, chopped",
+   "2 garlic cloves, minced",
+   "2 large sweet potatoes, peeled and cubed",
+   "4 cups vegetable or chicken broth",
+   "1 cup unsalted peanuts",
+   "1 teaspoon ground cumin",
+   "1 teaspoon ground coriander",
+   "½ teaspoon chile powder (optional, for heat)",
+   "Salt to taste",
+   "Pepper to taste",
+   "1 cup coconut milk (optional)",
+   "Chopped fresh cilantro or parsley for garnish (optional)"
+  ],
+  "Steps": [
+   "Heat the vegetable oil in a large pot over medium heat. Add the chopped onion and minced garlic, and sauté until the onion becomes translucent and fragrant.",
+   "Add the cubed sweet potatoes to the pot and stir them together with the onions and garlic for a couple of minutes, allowing the flavors to blend.",
+   "Pour in the vegetable or chicken broth, ensuring that the sweet potatoes are fully submerged. Bring the mixture to a boil and then reduce the heat to a simmer. Let it cook until the sweet potatoes are tender and easily mashed with a fork, usually around 15–20 minutes.",
+   "While the sweet potatoes are cooking, toast the peanuts in a dry skillet over medium heat until they become fragrant and slightly browned. This step helps to enhance the flavor of the peanuts.",
+   "Transfer the toasted peanuts to a blender or food processor and process them until they form a smooth peanut butter-like consistency. You may need to scrape down the sides of the blender or food processor a few times to ensure everything is well blended.",
+   "Once the sweet potatoes are cooked, remove the pot from the heat and allow it to cool slightly. Use a potato masher or the back of a fork to mash the sweet potatoes until they are smooth and creamy in texture.",
+   "Return the pot to low heat and add the peanut butter to the mashed sweet potatoes, stirring well to combine. The soup will become thick and creamy.",
+   "Add the ground cumin, ground coriander, chili powder (if desired), salt, and pepper to the pot. Stir everything together, allowing the flavors to meld for a few minutes.",
+   "If using coconut milk, pour it into the pot and stir it into the soup, adding an extra layer of creaminess and flavor. Simmer the soup for an additional 5 minutes, stirring occasionally.",
+   "Taste the soup and adjust the seasonings as needed, adding more salt, pepper, or spices to suit your preference.",
+   "Ladle the m'batata into bowls and garnish with chopped fresh cilantro or parsley, if desired."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: M'batata (Sweet Potato And Peanut Soup)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518434",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "chestnut-stroganoff",
+  "Name": "Chestnut stroganoff",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Savoury dishes",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Beef, boneless, tender, lean, cut in julienne strips: 1½ pounds",
+   "Fat or oil: 1 tablespoon",
+   "Butter or margarine: 2 tablespoons",
+   "2 tablespoons Flour",
+   "Onion salt: ½ teaspoon",
+   "½ teaspoon Celery salt",
+   "½ teaspoon Paprika",
+   "¼ teaspoon Salt",
+   "Beef bouillon or beef broth: 1¼ cups",
+   "Sour cream: ½ cup",
+   "Cooking sherry: 1 tablespoon, if desired",
+   "Chestnuts, cooked, mashed (see note): 1 cup",
+   "Baked potatoes or cooked rice or noodles: As desired"
+  ],
+  "Steps": [
+   "Lightly brown the meat in fat or oil in a frypan over moderate heat. Drain off any excess fat.",
+   "Melt butter or margarine in a saucepan. Blend in flour and seasonings.",
+   "Add bouillon or broth slowly, stirring constantly. Stir and cook until smooth and bubbly. Remove from heat.",
+   "Blend in sour cream, sherry, and chestnuts.",
+   "Add chestnut sauce to meat. Heat just until mixture bubbles, stirring constantly.",
+   "Serve over potatoes, rice, or noodles.",
+   "Note: To prepare mashed chestnuts: Cook 1¼ cups shelled, blanched chestnuts in 1¼ cups boiling water in a covered saucepan for about 30 minutes or until tender. Drain and mash.",
+   "Gourmet chestnut sauce.—Omit the meat. Serve sauce over cooked meat, potatoes, rice, or noodles."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "nut-stuffing",
+  "Name": "Nut stuffing",
+  "Of": "",
+  "Group": "Savoury dishes",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "¼ cup Butter or margarine",
+   "¼ cup Onion, finely chopped",
+   "¼ cup Celery (stalks and leaves), chopped",
+   "¼ cup Mushrooms, chopped",
+   "Salt: 1 teaspoon",
+   "Thyme: ½ teaspoon",
+   "Poultry seasoning: ¼ teaspoon",
+   "Cayenne pepper: Dash",
+   "Dash Garlic salt",
+   "Bread cubes or coarse, soft crumbs: 2 cups",
+   "Chicken or beef bouillon or meat broth: ½ cup",
+   "Nuts (pecans, cashews, almonds, filberts, or roasted peanuts), finely chopped: ¾ cup"
+  ],
+  "Steps": [
+   "Preheat oven to 325° F. (slow).",
+   "Grease a 1-quart baking dish.",
+   "Melt fat in a heavy pan.",
+   "Add onion, celery, mushrooms, and seasonings.",
+   "Cook a few minutes until celery is tender but still crisp, stirring occasionally.",
+   "Add bread, bouillon or broth, and nuts. Mix lightly but well.",
+   "Put stuffing into baking dish. Bake 25 to 30 minutes, or until slightly browned.",
+   "Note: Stuffing may be used as a filling for chicken or breast of veal or lamb.",
+   "Chestnut stuffing.—Use blanched, chopped chestnuts in place of other nuts."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "mediterranean-chicken",
+  "Name": "Mediterranean chicken",
+  "Of": "nut/cashew",
+  "Group": "Savoury dishes",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "1 tablespoon Butter or margarine",
+   "1 tablespoon Onion, finely chopped",
+   "Celery, chopped: ½ cup",
+   "Green beans, frozen, french-style: 10-ounce package",
+   "Pimiento, chopped: 1 tablespoon",
+   "Chicken, cooked, diced: 2 cups",
+   "Cream of mushroom soup, condensed: 2 cans, 10½ ounces each",
+   "Oregano: ½ teaspoon",
+   "White pepper: As desired",
+   "Cashew or roasted peanut halves: ⅔ cup",
+   "Parsley, minced: 1 tablespoon, if desired"
+  ],
+  "Steps": [
+   "Melt fat in 2- or 3-quart saucepan.",
+   "Add onion, celery, and beans.",
+   "Cover and simmer over low heat about 15 minutes, stirring occasionally, until beans are tender.",
+   "Add pimiento, chicken, soup, and seasonings. Cook 10 minutes longer to blend flavors, stirring as needed to prevent sticking.",
+   "Stir in nuts.",
+   "Sprinkle with parsley before serving, if desired.",
+   "Mediterranean tuna.—Omit fat and chicken. Cook onion, celery, and beans in ½ cup water instead of fat. Use a 13-ounce can of water-pack tuna, drained, in place of chicken, and almonds in place of other nuts. Continue as in “Mediterranean chicken.”"
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "golden-cheese-salad",
+  "Name": "Golden cheese salad",
+  "Of": "",
+  "Group": "Savoury dishes",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Lemon-flavored gelatin: 3-ounce package",
+   "Boiling water: 1 cup",
+   "Cream cheese, chilled: 1½ ounces",
+   "Nuts (pecans, macadamias, or roasted peanuts), chopped: ⅓ cup",
+   "Crushed pineapple: 2 cups",
+   "Carrots, shredded: 1 cup",
+   "Lettuce leaves: As desired"
+  ],
+  "Steps": [
+   "Dissolve gelatin in boiling water.",
+   "Chill.",
+   "Cut cream cheese into 18 cubes.",
+   "Coat cream cheese cubes with nuts and roll into balls.",
+   "Stir pineapple and carrots into gelatin. Add cream cheese balls.",
+   "Chill several hours or overnight until firm.",
+   "Serve on lettuce leaves."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "stuffed-date-salad",
+  "Name": "Stuffed date salad",
+  "Of": "nut/peanut",
+  "Group": "Savoury dishes",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Dates, pitted: 18",
+   "Peanut butter, crunchy: 3 tablespoons",
+   "Grapefruit, chilled, sectioned: 2",
+   "Salad greens: As desired"
+  ],
+  "Steps": [
+   "Fill the dates with the peanut butter.",
+   "For each salad, arrange three stuffed dates with grapefruit sections on crisp salad greens."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "chestnut-stuffing-farmer",
+  "Name": "Chestnut Stuffing",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "3 cups French chestnuts",
+   "½ cup butter",
+   "1 teaspoon salt",
+   "⅛ teaspoon pepper",
+   "¼ cup cream",
+   "1 cup cracker crumbs"
+  ],
+  "Steps": [
+   "Shell and blanch chestnuts. Cook in boiling salted water until soft. Drain and mash, using a potato ricer. Add one-half the butter, salt, pepper, and cream. Melt remaining butter, mix with cracker crumbs, then combine mixtures."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "goose-stuffing-chestnut-farmer",
+  "Name": "Goose Stuffing (Chestnut)",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ tablespoon finely chopped shallot",
+   "3 tablespoons butter",
+   "¼ lb. sausage meat",
+   "12 canned mushrooms, finely chopped",
+   "1 cup chestnut purée",
+   "⅓ cup stale bread crumbs",
+   "½ tablespoon finely chopped parsley",
+   "24 French chestnuts cooked and left whole",
+   "Salt and pepper"
+  ],
+  "Steps": [
+   "Cook shallot with butter five minutes, add sausage meat, and cook two minutes, then add mushrooms, chestnut purée, parsley, and salt and pepper. Heat to boiling-point, add bread crumbs and whole chestnuts. Cool mixture before stuffing goose."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "duck-stuffing-peanut-farmer",
+  "Name": "Duck Stuffing (Peanut)",
+  "Of": "nut/peanut",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "¾ cup cracker crumbs",
+   "½ cup shelled peanuts, finely chopped",
+   "½ cup heavy cream",
+   "2 tablespoons butter",
+   "Few drops onion juice",
+   "Salt and pepper",
+   "Cayenne"
+  ],
+  "Steps": [
+   "Mix ingredients in the order given."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "chestnut-croquettes-farmer",
+  "Name": "Chestnut Croquettes",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "1 cup mashed French chestnuts",
+   "2 tablespoons thick cream",
+   "Yolks 2 eggs",
+   "1 teaspoon sugar",
+   "¼ teaspoon vanilla"
+  ],
+  "Steps": [
+   "Mix ingredients in order given. Shape in balls, dip in crumbs, egg, and crumbs again, fry in deep fat, and drain."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "chestnut-roulettes-farmer",
+  "Name": "Chestnut Roulettes",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "1 cup chestnut purée",
+   "2 eggs",
+   "Few drops onion juice",
+   "2 tablespoons butter",
+   "2 tablespoons heavy cream",
+   "¼ teaspoon salt",
+   "Few grains paprika"
+  ],
+  "Steps": [
+   "Mix ingredients in order given, cook two minutes, and cool. Shape a little larger than French chestnuts, dip in crumbs, egg, and crumbs again. Fry in deep fat, and drain on brown paper."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-salad-farmer",
+  "Name": "Nut Salad",
+  "Of": "nut/persian-walnut",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [],
+  "Steps": [
+   "Mix one cup chopped English walnut meat and two cups shredded lettuce. Arrange on lettuce leaves and garnish with Mayonnaise Dressing."
+  ],
+  "Printed": [],
+  "Warns": [
+   "raw-egg"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-and-celery-salad-ii-farmer",
+  "Name": "Nut and Celery Salad II",
+  "Of": "",
+  "Group": "Savoury dishes",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [],
+  "Steps": [
+   "Mix one and one-half cups finely cut celery, one cup pecan nut meats broken in pieces, and one cup shredded cabbage. Moisten with Cream Dressing, and serve in a salad bowl made of a small white cabbage."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "albanian-meat-with-walnuts",
+  "Name": "Albanian Meat with Walnuts",
+  "Of": "nut/persian-walnut",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 tbsp flour",
+   "15 shelled walnuts, finely crushed",
+   "2 egg yolks, beaten",
+   "1 garlic clove, minced",
+   "¼ lb (1 stick / 8 tbsp) butter",
+   "2–3 lbs of veal or chicken meat, cut into 1-inch cubes"
+  ],
+  "Steps": [
+   "Place the meat or chicken in a saucepan, and cook over medium heat until tender.",
+   "Remove the meat, and set it aside in a dish while leaving the remaining juices in the saucepan.",
+   "In another saucepan, add the flour and stir over heat until it becomes light brown in color—do not overcook! Then, add half the butter.",
+   "Add the walnuts, garlic, and egg yolks, stirring constantly.",
+   "Add the meat juices from the other saucepan, and stir until all the ingredients thicken. Immediately remove from the heat to avoid solidifying the egg yolks. Fold in the meat.",
+   "Pan fry the remaining half stick of butter until brown, and pour over the dish before serving."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "raw-egg"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Albanian Meat with Walnuts",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525797",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "nut-roast",
+  "Name": "Nut Roast",
+  "Of": "nut/brazil-nut",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 large onion, chopped",
+   "1 oz margarine",
+   "8 oz Brazil nuts",
+   "4 oz breadcrumbs",
+   "1 ½ tbsp lemon juice",
+   "¼ tsp dried thyme",
+   "¼ tsp mixed spice",
+   "1 egg",
+   "Salt",
+   "Pepper",
+   "4 oz breadcrumbs",
+   "1 tbsp chopped onion",
+   "0.5 oz chopped parsley",
+   "2 tsp lemon juice",
+   "1.5 oz margarine",
+   "Salt",
+   "Pepper",
+   "½ lb puff pastry",
+   "Pastry holly leaves"
+  ],
+  "Steps": [
+   "Fry the chopped onion in margarine for 10 minutes until soft.",
+   "Put this in a bowl with the rest of the nut roast ingredients.",
+   "Mix all of the stuffing ingredients in a bowl to make a soft mixture that holds together.",
+   "Season to taste with salt.",
+   "Preheat the oven to 200°C.",
+   "Roll out the puff pastry on a lightly-floured surface.",
+   "Form the stuffing into a 5 inch-long sausage shape, and place it in the middle of the pastry.",
+   "Pile the nut roast mixture on top of the stuffing.",
+   "Fold the ends of the pastry to completely enclose the mixture. Tuck in the ends.",
+   "Decorate with pastry holly leaves and make a lattice design on top.",
+   "Place on a damp baking sheet, join side down.",
+   "Bake for 30 minutes in the preheated oven until crisp."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Nut Roast",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587209",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "peanut-chicken-stir-fry",
+  "Name": "Peanut Chicken Stir-Fry",
+  "Of": "nut/peanut",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 tablespoons butter",
+   "¾ cup celery",
+   "¼ cup onion",
+   "2 cups cooked chicken or turkey",
+   "1 small can (8–10 ounce) mushrooms, drained",
+   "1 tablespoon cornstarch",
+   "3 tablespoons soy sauce",
+   "1 cup clear chicken broth",
+   "1 cup peanuts",
+   "Cooked rice"
+  ],
+  "Steps": [
+   "Melt butter in wok or skillet.",
+   "Stir-fry celery and onions.",
+   "Add chicken and mushrooms and stir over lowered heat 5 minutes.",
+   "Combine (in separate bowl) cornstarch, soy sauce, and broth; slowly add to hot mixture in wok and cook 5 minutes.",
+   "Stir in peanuts.",
+   "Serve over hot rice."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Peanut Chicken Stir-Fry",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4513031",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "persian-rice-with-pistachio-sauce",
+  "Name": "Persian Rice with Pistachio Sauce",
+  "Of": "nut/pistachio",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1½ cups basmati brown rice",
+   "3¾ cups water",
+   "1½ teaspoon salt",
+   "⅓ cup currants",
+   "Sautéed vegetables as required",
+   "1 cup raw, unsalted ground pistachios",
+   "3 cups unsweetened soy milk",
+   "1¼ teaspoon salt",
+   "Freshly-ground pepper to taste"
+  ],
+  "Steps": [
+   "Heat milk in a saucepan, and simmer while stirring in pistachios until it thickens.",
+   "Season with salt and pepper.",
+   "Cook rice with water and salt added. Add currants when almost cooked.",
+   "Serve in a mound on plates leaving a 1-inch border of rice around the edges",
+   "Top with sautéed vegetables",
+   "Pour over with some of the pistachio sauce.",
+   "Garnish with chopped pistachios and currants.",
+   "Serve the remainder of the sauce in a gravy dish and bring to the table."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Persian Rice with Pistachio Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630239",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "pecan-spinach-pasta",
+  "Name": "Pecan Spinach Pasta",
+  "Of": "nut/pecan",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "500 grams pasta (ideally penne)",
+   "3 generous tablespoons olive oil",
+   "2 large garlic cloves, chopped",
+   "1 onion (ideally red), sliced",
+   "¾ cup pecan halves",
+   "1 pack of frozen spinach, or, better, a moderate amount of fresh spinach",
+   "Crushed red pepper flakes, to taste",
+   "Salt to taste",
+   "1 cup feta cheese or feta substitute (optional)"
+  ],
+  "Steps": [
+   "Bring a pan of water to a boil and once it has a good rolling boil, put in the pasta. Start checking it about 2 minutes before the amount of time specified on the package by tasting a piece. A commonly held ideal for pasta is that it should be al dente, which means a tiny, tiny bit undercooked, rather than soft and mushy; it does not mean raw. Drain the pasta once it's done.",
+   "While the pasta is cooking, combine the olive oil, red pepper flakes, and garlic in a cold skillet. Put them on medium heat.",
+   "After a brief amount of time, add the onion slices.",
+   "Once the onion is slightly browned, add the pecan halves and sauté them for two minutes.",
+   "Add the spinach.",
+   "Once the spinach is done, add salt.",
+   "Put the sauce on the drained pasta and serve."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Pecan Spinach Pasta",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4515086",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "rice-with-tofu-and-nuts",
+  "Name": "Rice with Tofu and Nuts",
+  "Of": "",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "½ cup (120 g) Basmati rice",
+   "1 cup (240 g) diced firm tofu",
+   "2 tbsp olive oil",
+   "2 tbsp blanched slivered almonds",
+   "2 tbsp chopped cashews",
+   "1 tbsp raisins",
+   "1 bay leaf",
+   "4 peppercorns",
+   "1-inch piece cinnamon stick",
+   "2 whole cloves",
+   "2 cups (480 ml) water",
+   "Salt to taste"
+  ],
+  "Steps": [
+   "Wash the rice with several changes of cold water. Drain.",
+   "Add the water, bay leaf, peppercorns, cinnamon, cloves and salt and bring to a boil.",
+   "Reduce heat to medium low and cook covered for about 12 minutes until all the water has evaporated and the rice grains are tender yet separate.",
+   "Heat the oil in a pan.",
+   "Add the tofu and shallow-fry until for a few minutes on each side.",
+   "Scoop out of the oil and set aside.",
+   "To the same oil, add the nuts and the raisins and shallow-fry until the nuts are golden brown and the raisins have plumped up.",
+   "Remove from heat.",
+   "Turn the rice into a serving bowl and fluff gently with a fork.",
+   "Fold in the tofu and the nuts gently and mix well.",
+   "Serve hot."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Rice with Tofu and Nuts",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4513695",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-rice-indian",
+  "Name": "Coconut Rice (Indian)",
+  "Of": "nut/coconut",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 teaspoons oil",
+   "1 teaspoon black mustard seed",
+   "½ cup fresh/frozen grated coconut or dry coconut flakes",
+   "2 dry red chiles",
+   "7–10 curry leaves",
+   "1 teaspoon chana dhal",
+   "Salt to taste",
+   "A few cashews",
+   "5–7 cups of cooked, cooled white long-grain rice (light and fluffy)"
+  ],
+  "Steps": [
+   "Heat the oil with the mustard seeds in a covered sauté pan.",
+   "When the mustard seeds have finished popping, add everything but the rice, and lightly toast in the oil until golden.",
+   "Add the seasonings to the cooked rice, mix well, and serve."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Rice (Indian)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4615181",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "xat-catalan-endives-and-fish",
+  "Name": "Xató (Catalan Endives and Fish)",
+  "Of": "",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "100 g toasted almonds",
+   "60 g toasted hazelnuts",
+   "2 cured anchovies, salt removed",
+   "2 cloves garlic",
+   "4 pieces scalded nyores",
+   "½ piece chile pepper (optional)",
+   "2–3 slices fried or toasted bread",
+   "Vinegar",
+   "Olive Oil",
+   "Salt",
+   "2 pieces curly endives",
+   "12 pieces anchovies, salt removed",
+   "100 g salty tuna, salt removed",
+   "100 g salty ripped cod, salt removed",
+   "100 g arbequine olives"
+  ],
+  "Steps": [
+   "In a mortar, crush the almonds, hazelnuts, anchovies, garlic cloves, nyores pulp, chili, salt, bread (you can soak them in vinegar or add the vinegar separately), vinegar, and salt.",
+   "Mix in the olive oil.",
+   "Wash and soak the curly endives in water.",
+   "Take the salt off the anchovies, the salty tuna, and the cod—rip the last two out—and mix them with the curly endive in a bowl.",
+   "Add the olives.",
+   "Add the sauce.",
+   "Mix it up well, so all the ingredients are coated with sauce. Serve, trying to build up some sort of curly endive castle shape."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Xató (Catalan Endives and Fish)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518192",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "kare-kare-oxtail-and-vegetables-in-peanut-sauce",
+  "Name": "Kare-Kare (Oxtail and Vegetables in Peanut Sauce)",
+  "Of": "nut/peanut",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 pack (1.5–2 lb) oxtail",
+   "6 cups water",
+   "½ cup annatto seeds for coloring",
+   "3 eggplants",
+   "1 lb string beans",
+   "1 banana blossom",
+   "1 head garlic, chopped",
+   "1 onion, sliced",
+   "¼ cup cooking oil",
+   "1 cup ground peanuts",
+   "1 cup toasted ground rice"
+  ],
+  "Steps": [
+   "Boil the oxtail in water until tender.",
+   "Soak annatto seeds in ½ cup water, set aside. Rub the seeds if necessary to bring out color.",
+   "Cut string beans in 3-inch lengths.",
+   "Cut eggplants diagonally, ½-inch thick.",
+   "Cut banana blossoms diagonally, ½-inch thick.",
+   "Parboil string beans, eggplants and banana blossoms, then set aside.",
+   "Sauté garlic and onions in cooking oil.",
+   "Take out the annatto seeds, add the water, and boil for 5 minutes.",
+   "Stir in ground peanuts and ground rice.",
+   "Bring to a boil, then add the oxtail and vegetables.",
+   "Add more water if needed to have enough sauce; it should be thick and not watery. Add fish sauce to taste.",
+   "Serve with steamed rice and shrimp paste (bagoong) on the side."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Kare-Kare (Oxtail and Vegetables in Peanut Sauce)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4629624",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "vegan-pate",
+  "Name": "Vegan Pate",
+  "Of": "nut/persian-walnut",
+  "Group": "Savoury dishes",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 medium onion, chopped",
+   "¾ cup walnuts",
+   "1 can sweet peas",
+   "⅛ teaspoon (1 pinch) salt",
+   "⅛ teaspoon (1 pinch) black pepper",
+   "⅛ teaspoon (1 pinch) ground cumin"
+  ],
+  "Steps": [
+   "Sauté onion with walnuts in a pot for about 5 minutes.",
+   "In a different bowl, combine sweet peas, salt, black pepper and cumin. Mix the ingredients well.",
+   "Add the sweet pea mixture to the onion and walnuts, and continue sautéing for about 3 more minutes.",
+   "Turn off the heat and let cool. Purée with a hand-held blender or in food processor until you achieve a creamy, though slightly nutty texture similar to that of pate or dip.",
+   "Serve with crackers, bread, baby carrots and other snack type vegetables."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Vegan Pate",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4512160",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "nippy-cheese-nut-dip",
+  "Name": "Nippy cheese-nut dip",
+  "Of": "",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Cream cheese, softened: 2 packages, 3 ounces each",
+   "Mayonnaise: ¼ cup",
+   "Onion salt: ¼ teaspoon",
+   "¼ teaspoon Hickory salt",
+   "Garlic salt: Few grains",
+   "Nuts (pecans, toasted almonds, cashews, or roasted peanuts), finely chopped: ½ cup"
+  ],
+  "Steps": [
+   "Blend cream cheese with mayonnaise and seasonings. Stir in nuts.",
+   "Note: Serve with chips or crackers."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "chestnut-sauce-for-fowls-or-turkey",
+  "Name": "Chestnut sauce for fowls or turkey",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Book of Household Management, 1861",
+  "Old": true,
+  "Amounts": [
+   "1/2 lb. of chestnuts, 1/2 pint of white stock, 2 strips of lemon-peel, cayenne to taste, 1/4 pint of cream or milk."
+  ],
+  "Steps": [
+   "Peel off the outside skin of the chestnuts, and put them into boiling water for a few minutes; take off the thin inside peel, and put them into a saucepan, with the white stock and lemon-peel, and let them simmer for 1-1/2 hour, or until the chestnuts are quite tender. Rub the whole through a hair-sieve with a wooden spoon; add seasoning and the cream; let it just simmer, but not boil, and keep stirring all the time. Serve very hot; and quickly. If milk is used instead of cream, a very small quantity of thickening may be required: that, of course, the cook will determine."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  },
+  "Year": 1861
+ },
+ {
+  "ID": "olive-and-almond-sauce-farmer",
+  "Name": "Olive and Almond Sauce",
+  "Of": "nut/almond",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "3 tablespoons butter",
+   "3 tablespoons flour",
+   "1 cup White Stock",
+   "½ cup cream",
+   "¼ cup shredded almonds",
+   "1 teaspoon beef extract",
+   "8 olives (stoned and cut in quarters)",
+   "½ tablespoon lemon juice",
+   "¼ teaspoon salt",
+   "Few grains cayenne"
+  ],
+  "Steps": [
+   "Melt butter, add flour, and pour on gradually White Stock. Just before serving add remaining ingredients. Serve with boiled or steamed fish."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "cashew-gravy",
+  "Name": "Cashew Gravy",
+  "Of": "nut/cashew",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "½ thinly-sliced onion",
+   "½ thinly-sliced bell pepper",
+   "2 tbsp peanut oil",
+   "Salt to taste",
+   "Pepper to taste",
+   "2 tsp white wine",
+   "1½ cup milk or unsweetened soy milk",
+   "½ cup cashew butter",
+   "1 pinch cayenne pepper"
+  ],
+  "Steps": [
+   "Allow the cashew butter to come to room temperature, if refrigerated.",
+   "Sauté the onion and bell pepper in the peanut oil over low to medium heat with salt and pepper, until the onion begins to turn translucent and the bell pepper is soft.",
+   "Add the wine and deglaze the pan.",
+   "Add cayenne pepper and milk, and heat through.",
+   "Add the cashew butter by the spoonful and stir until incorporated and smooth. Gravy will appear lumpy at first, but will become smooth after a few minutes of stirring and simmering. Adjust the quantity of milk or cashew butter as necessary for desired consistency.",
+   "Taste and add salt if necessary.",
+   "Serve gravy on green beans or other vegetables, or brown rice."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Cashew Gravy",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523268",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "peanut-curry-sauce",
+  "Name": "Peanut Curry Sauce",
+  "Of": "nut/peanut",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "¾ cup (about 170 ml) roasted peanuts (unsalted)",
+   "4 cups (about 1 L) coconut milk (unsweetened)",
+   "2 tbsp (about 30 ml) red curry paste",
+   "2 tbsp (about 30 ml) sugar",
+   "3 tbsp (about 45 ml) lemon juice",
+   "3 tsp (about 15 ml) fish sauce"
+  ],
+  "Steps": [
+   "Chop or grind peanuts into a fine meal.",
+   "Heat half the coconut milk in a medium saucepan on high heat, and add red curry paste. Stir until curry paste is dissolved and then continue to heat on high for 10–12 minutes (not stirring) until the oil from the coconut milk has risen to the top.",
+   "Decrease heat to medium-high and add ground peanuts. Stir and add the rest of the coconut milk, bring to a full boil then decrease heat, and add the sugar, lemon juice and fish sauce.",
+   "Continue to cook (stirring occasionally) for 15–20 minutes, until the sauce has thickened and the oil has risen to the surface again.",
+   "Take off heat and let set for about ½ hour. Stir to blend in the oil that has risen, the sauce should be not quite as thick as peanut butter. If it seems too thick add about a teaspoon of water or coconut milk."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Peanut Curry Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518993",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "peanut-sauce-vegan",
+  "Name": "Peanut Sauce (Vegan)",
+  "Of": "nut/peanut",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "½ cup peanut butter",
+   "1–2 cloves of garlic",
+   "3 Tbsp soy sauce",
+   "2 Tbsp vinegar, rice vinegar or cider vinegar",
+   "1 Tbsp brown sugar",
+   "¼ tsp salt",
+   "⅛ tsp cayenne pepper (optional)",
+   "½ cup hot water"
+  ],
+  "Steps": [
+   "Mix all ingredients together, adding the water last."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Peanut Sauce (Vegan)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518992",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-chutney-north-indian",
+  "Name": "Coconut Chutney (North Indian)",
+  "Of": "nut/coconut",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 cups shredded fresh coconut",
+   "1–2 split green chillies",
+   "5 cloves garlic",
+   "½ cup chopped cilantro",
+   "½ teaspoon salt",
+   "½ cup water"
+  ],
+  "Steps": [
+   "Grind all ingredients well in a blender."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Chutney (North Indian)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510791",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "yemenite-charoset-i",
+  "Name": "Yemenite Charoset I",
+  "Of": "nut/persian-walnut",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "450 g date spread",
+   "150 g walnuts",
+   "1 pomegranate",
+   "25 g cinnamon",
+   "5g black pepper",
+   "½ cup wine vinegar",
+   "20 g dried marjoram or oregano, partially crushed"
+  ],
+  "Steps": [
+   "Place date spread in bowl and add crushed walnuts.",
+   "Peel the pomegranate and pound its kernels in mortar and pestle. Add to date spread.",
+   "Mix the ground cinnamon and the ground black pepper into date spread.",
+   "Add wine vinegar and dried herbs."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Yemenite Charoset I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630112",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "fruit-and-nut-sauce",
+  "Name": "Fruit and nut sauce",
+  "Of": "nut/pecan",
+  "Group": "Sauces, dips and spreads",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Sweetened frozen fruit (strawberries, red raspberries or mixed fruit), thawed, drained: 10-ounce package",
+   "Liquid from frozen fruit plus water: 1 cup",
+   "Sugar: ¼ cup",
+   "Cornstarch: 1 tablespoon",
+   "Raisins, chopped: 1 tablespoon, if desired",
+   "Lemon juice: 2 tablespoons",
+   "Rum extract: ¼ teaspoon, if desired",
+   "Pecans, toasted, chopped: ¼ cup"
+  ],
+  "Steps": [
+   "Cut large pieces of fruit into bite-size pieces.",
+   "Stir fruit liquid gradually into sugar, cornstarch, and raisins in a saucepan.",
+   "Cook over medium heat, stirring constantly, until clear and thickened.",
+   "Add lemon juice, rum extract, pecans, and fruit.",
+   "Note: Serve over ice cream or warm cake.",
+   "Coconut-fruit sauce.—Omit raisins and pecans. Toast ¼ cup flaked coconut; sprinkle over the fruit sauce."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "sugar-and-spice-nuts",
+  "Name": "Sugar-and-spice nuts",
+  "Of": "",
+  "Group": "Toppings and snacks",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Butter or margarine, melted: 1 tablespoon",
+   "Egg white, slightly beaten: 1",
+   "Unroasted almonds, English walnuts, and/or pecans: 2 cups",
+   "1 cup Sugar",
+   "½ teaspoon Salt",
+   "Cinnamon: 1½ teaspoons",
+   "Nutmeg: ¾ teaspoon",
+   "¾ teaspoon Allspice"
+  ],
+  "Steps": [
+   "Preheat oven to 300° F. (slow).",
+   "Slowly stir melted fat into beaten egg white. Stir in nuts.",
+   "Mix sugar and spices.",
+   "Spread about one fourth of the sugar mixture in a 10- by 15-inch shallow baking pan.",
+   "Coat a few nuts at a time in remaining sugar mixture, and arrange in the pan.",
+   "Sprinkle rest of sugar mixture over nuts.",
+   "Bake 15 to 20 minutes, or until nuts are lightly browned.",
+   "Remove nuts from oven; stir gently to separate nuts.",
+   "Cool."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "cocktail-nuts",
+  "Name": "Cocktail nuts",
+  "Of": "",
+  "Group": "Toppings and snacks",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Butter or margarine: 2 tablespoons",
+   "Salted mixed nuts with peanuts: 1 pound",
+   "Onion or hickory salt: 1 teaspoon",
+   "½ teaspoon Paprika"
+  ],
+  "Steps": [
+   "Preheat oven to 300° F. (slow).",
+   "Melt fat in a shallow baking pan in the oven.",
+   "Remove pan from oven and stir nuts into fat. Sprinkle with seasonings.",
+   "Bake 15 to 20 minutes or until nuts are heated through, stirring occasionally.",
+   "Cool."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "salted-almonds-i-farmer",
+  "Name": "Salted Almonds I",
+  "Of": "nut/almond",
+  "Group": "Toppings and snacks",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [],
+  "Steps": [
+   "Blanch one-fourth pound Jordan almonds and dry on a towel. Put one-third cup olive oil in a very small saucepan. When hot, put in one-fourth of the almonds and fry until delicately browned, stirring to keep almonds constantly in motion. Remove with a spoon or small skimmer, taking up as little oil as possible. Drain on brown paper and sprinkle with salt; repeat until all are fried. It may be necessary to remove some of the salt by wiping nuts with a napkin."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "devilled-almonds-farmer",
+  "Name": "Devilled Almonds",
+  "Of": "nut/almond",
+  "Group": "Toppings and snacks",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "2 ozs. blanched and shredded almonds",
+   "Butter",
+   "1 tablespoon Chutney",
+   "2 tablespoons chopped pickles",
+   "1 tablespoon Worcestershire Sauce",
+   "¼ teaspoon salt",
+   "Few grains cayenne"
+  ],
+  "Steps": [
+   "Fry almonds until well browned, using enough butter to prevent almonds from burning. Mix remaining ingredients, pour over nuts, and serve as soon as thoroughly heated. Serve with oysters."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "devilled-chestnuts-farmer",
+  "Name": "Devilled Chestnuts",
+  "Of": "nut/sweet-chestnut",
+  "Group": "Toppings and snacks",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [],
+  "Steps": [
+   "Shell one cup chestnuts, cut in thin slices, and fry until well browned, using enough butter to prevent chestnuts from burning. Season with Tabasco Sauce or few grains paprika."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "candied-almonds-br-nda-mandlar",
+  "Name": "Candied Almonds (Brända mandlar)",
+  "Of": "nut/almond",
+  "Group": "Toppings and snacks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "100 g blanched almonds",
+   "100 g icing sugar",
+   "125 ml water",
+   "1 drop red food colouring (optional)"
+  ],
+  "Steps": [
+   "Put the almonds in the oven at 180 °C for a few minutes to toast them.",
+   "Pour the water into a heavy-bottomed saucepan, then sprinkle in the sugar. Place over a low heat, and stir until the mixture thickens.",
+   "Add the colouring. Stir in the almonds so that they get a nice coating.",
+   "Spread out the almonds on some baking paper, separate the almonds using a fork, and let them cool a bit."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Candied Almonds (Brända mandlar)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517461",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "kuli-kuli",
+  "Name": "Kuli-kuli",
+  "Of": "nut/peanut",
+  "Group": "Toppings and snacks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "6 cups (750 g) peanuts",
+   "Water",
+   "2 tablespoons sugar",
+   "½–1 teaspoon salt or to taste",
+   "½ onion (optional), puréed",
+   "2 garlic cloves (optional), crushed",
+   "1 tablespoon chili paste (optional)",
+   "1 teaspoon ground ginger (optional)"
+  ],
+  "Steps": [
+   "Toast the peanuts in a dry frying pan over medium heat, stirring occasionally to avoid burning. Once roasted, remove the skins by rubbing them between your hands or using a cloth to gently press and peel off the skins.",
+   "Using a food processor or blender, grind the roasted peanuts to form a peanut butter, working in batches as necessary. This will take around 5–10 minutes depending on power.",
+   "Transfer peanut mixture to a large mixing bowl. Add in water, ¼ cup (60 ml) at a time, to peanut butter, kneading with your hands after each addition. This will swell up the grains in the peanut butter, making it thicker and releasing the oils. Stop adding water once the mixture starts releasing oils. Continue to knead for a further 5 minutes to release as much oil as possible.",
+   "Put the mixture into a cheesecloth, and squeeze to release the oils. Transfer the peanut mixture back to the bowl, and set aside the oils for deep-frying.",
+   "Stir in the remaining ingredients, mixing well to combine.",
+   "Mix in enough water, a tablespoon at a time, until you get a moldable dough, and knead well.",
+   "Take teaspoonfuls of the dough and roll them into small balls or form them into flat discs, depending on your preference. You can also shape them into small cylinders or oval shapes, like traditional kuli-kuli. You can experiment with different shapes.",
+   "Heat the reserved oil in a frying pan over medium heat. Fry the kuli-kuli pieces in batches, ensuring they don’t overcrowd the pan, until they are golden brown and crispy on all sides (about 4–5 minutes). Be sure to flip them carefully to ensure even frying.",
+   "Once fried, remove the kuli-kuli from the oil and place them on a paper towel to drain excess oil. Allow them to cool completely before serving."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Kuli-kuli",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4512222",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "peanut-butter-muffins",
+  "Name": "Peanut butter muffins",
+  "Of": "nut/peanut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Milk: 1 cup",
+   "Egg, slightly beaten: 1",
+   "Oil or melted fat: ¼ cup",
+   "Flour, unsifted: 2 cups",
+   "Baking powder: 1 tablespoon",
+   "Salt: 1 teaspoon",
+   "Sugar: ¼ cup",
+   "Peanut butter: ½ cup"
+  ],
+  "Steps": [
+   "Preheat oven to 400° F. (hot).",
+   "Grease muffin tins.",
+   "Blend milk into egg and add fat.",
+   "Mix dry ingredients thoroughly; mix in peanut butter only until mixture is crumbly.",
+   "Add liquid and mix slightly, leaving batter lumpy.",
+   "Half fill muffin tins with batter.",
+   "Bake 20 to 25 minutes, or until golden brown."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "fruit-nut-bread",
+  "Name": "Fruit nut bread",
+  "Of": "",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Light brown sugar, packed: ⅔ cup",
+   "Shortening: ¼ cup",
+   "Eggs: 2",
+   "Flour, unsifted: 2 cups",
+   "Baking powder: 2 teaspoons",
+   "½ teaspoon Baking soda",
+   "½ teaspoon Salt",
+   "Milk: 1 cup",
+   "Candied fruit, chopped: ¾ cup",
+   "Lemon rind, grated: 1 teaspoon",
+   "Brazil nuts, English walnuts, or pecans, chopped: ½ cup"
+  ],
+  "Steps": [
+   "Preheat oven to 350° F. (moderate).",
+   "Grease a 9- by 5- by 3-inch loaf pan.",
+   "Beat sugar, shortening, and eggs until creamy.",
+   "Mix dry ingredients thoroughly.",
+   "Stir dry ingredients and milk alternately into egg mixture. Add fruit, lemon rind, and nuts to last portion of flour mixture before stirring into batter.",
+   "Pour into baking pan.",
+   "Bake about 1 hour or until toothpick inserted in center of loaf comes out clean.",
+   "Cool on rack 10 minutes before removing from pan. Finish cooling on rack.",
+   "Coconut-orange bread.—Omit candied fruit, lemon rind, and nuts. Add 1 cup flaked coconut and 1 tablespoon grated orange rind.",
+   "Nut bread.—Omit candied fruit and lemon rind. Use 1 cup chopped nuts in recipe and add ½ teaspoon vanilla."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "peanut-butter-cookies",
+  "Name": "Peanut butter cookies",
+  "Of": "nut/peanut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Shortening: 1 cup",
+   "1 cup Peanut butter",
+   "1 cup Granulated sugar",
+   "1 cup Brown sugar, packed",
+   "Eggs: 2",
+   "Vanilla: 1 teaspoon",
+   "Flour, unsifted: 2½ cups",
+   "½ teaspoon Salt",
+   "Baking soda: ¾ teaspoon",
+   "Baking powder: ½ teaspoon"
+  ],
+  "Steps": [
+   "Preheat oven to 375° F. (moderate).",
+   "Beat shortening and peanut butter together until creamy.",
+   "Gradually add sugars, beating thoroughly.",
+   "Beat in eggs and vanilla.",
+   "Mix remaining ingredients and stir into peanut butter mixture.",
+   "Shape dough into 1-inch balls. Place about 2 inches apart on an ungreased baking sheet.",
+   "Flatten each by pressing criss-cross with a fork.",
+   "Bake 10 to 15 minutes until lightly browned.",
+   "Remove from baking sheet while warm."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "nut-meringue-shells",
+  "Name": "Nut meringue shells",
+  "Of": "nut/pecan",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Cream of tartar: ¼ teaspoon",
+   "Egg whites: 3",
+   "¼ teaspoon Salt",
+   "Sugar: ¾ cup",
+   "Pecans, chopped: 1 cup"
+  ],
+  "Steps": [
+   "Preheat oven to 250° F. (very slow).",
+   "Add cream of tartar to egg whites and beat until foamy.",
+   "Add salt and continue beating until soft peaks form.",
+   "Add sugar gradually, beating constantly, until very stiff peaks form.",
+   "Fold in chopped nuts.",
+   "Drop meringue in 6 or 12 mounds, as desired, onto heavy brown paper or aluminum foil on a baking sheet.",
+   "Using the back of a spoon, form a hollow in the center of each mound.",
+   "Bake 1 hour. Turn off heat and let meringues cool in oven (1 to 1½ hours).",
+   "Note: Serve filled with ice cream or a cooled pudding."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "cocoa-nut-biscuits-or-cakes",
+  "Name": "Cocoa-nut biscuits or cakes",
+  "Of": "nut/coconut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Book of Household Management, 1861",
+  "Old": true,
+  "Amounts": [
+   "10 oz. of sifted sugar, 3 eggs, 6 oz. of grated cocoa-nut."
+  ],
+  "Steps": [
+   "Whisk the eggs until they are very light; add the sugar gradually; then stir in the cocoa-nut. Roll a tablespoonful of the paste at a time in your hands in the form of a pyramid; place the pyramids on paper, put the paper on tins, and bake the biscuits in rather a cool oven until they are just coloured a light brown."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  },
+  "Year": 1861
+ },
+ {
+  "ID": "walnut-molasses-bars-farmer",
+  "Name": "Walnut Molasses Bars",
+  "Of": "nut/persian-walnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "¼ cup butter",
+   "¼ cup lard",
+   "¼ cup boiling water",
+   "½ cup brown sugar",
+   "½ cup molasses",
+   "1 teaspoon soda",
+   "3 cups flour",
+   "½ tablespoon ginger",
+   "⅓ teaspoon grated nutmeg",
+   "⅛ teaspoon clove",
+   "1 teaspoon salt",
+   "Chopped walnut meat"
+  ],
+  "Steps": [
+   "Pour water over butter and lard, then add sugar, molasses mixed with soda, flour, salt, and spices. Chill thoroughly, roll one-fourth inch thick, cut in strips three and one-half inches long by one and one-half inches wide. Sprinkle with nut meat and bake ten minutes."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "cocoanut-cream-cookies-farmer",
+  "Name": "Cocoanut Cream Cookies",
+  "Of": "nut/coconut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "2 eggs",
+   "1 cup sugar",
+   "1 cup thick cream",
+   "½ cup shredded cocoanut",
+   "3 cups flour",
+   "3 teaspoons baking powder",
+   "1 teaspoon salt"
+  ],
+  "Steps": [
+   "Beat eggs until light, add sugar gradually, cocoanut, cream, and flour mixed and sifted with baking powder and salt. Chill thoroughly, toss on a floured board, pat, and roll one-half inch thick. Sprinkle with cocoanut, roll one-fourth inch thick, and shape with a small round cutter, first dipped in flour. Bake on a buttered sheet in a moderate oven."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "peanut-cookies-farmer",
+  "Name": "Peanut Cookies",
+  "Of": "nut/peanut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "2 tablespoons butter",
+   "¼ cup sugar",
+   "1 egg",
+   "1 teaspoon baking powder",
+   "¼ teaspoon salt",
+   "½ cup flour",
+   "2 tablespoons milk",
+   "½ cup finely chopped peanuts",
+   "½ teaspoon lemon juice"
+  ],
+  "Steps": [
+   "Cream the butter, add sugar, and egg well beaten. Mix and sift baking powder, salt, and flour; add to first mixture; then add milk, peanuts, and lemon juice. Drop from a teaspoon on an unbuttered sheet one inch apart, and place one-half peanut on top of each. Bake twelve to fifteen minutes in a slow oven. This recipe will make twenty-four cookies. One pint peanuts when shelled should yield one-half cup."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-cookies-farmer",
+  "Name": "Nut Cookies",
+  "Of": "",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "Yolks 2 eggs",
+   "1 cup brown sugar",
+   "1 cup chopped nut meats",
+   "Whites 2 eggs",
+   "6 tablespoons flour",
+   "Few grains salt"
+  ],
+  "Steps": [
+   "Beat yolks of eggs until thick and lemon-colored, add sugar gradually, nut meats, whites of egg beaten until stiff, and flour mixed with salt. Drop from tip of spoon on buttered sheet, spread, and bake in a moderate oven."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-bars-farmer",
+  "Name": "Nut Bars",
+  "Of": "nut/persian-walnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "2 tablespoons brown sugar",
+   "¼ cup butter",
+   "¼ cup boiling water",
+   "½ cup brown sugar",
+   "½ cup flour",
+   "⅛ teaspoon salt",
+   "2 tablespoons English walnut meat, finely chopped",
+   "Halves of walnuts or almonds"
+  ],
+  "Steps": [
+   "Caramelize two tablespoons sugar, add butter and water, and boil two minutes. Remove from fire, add remaining sugar, flour mixed with salt, and walnut meat. Spread as Rolled Wafers, crease in two-inch squares, and decorate with nut meats. Bake in a slow oven, and remove from pan at once."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-macaroons-farmer",
+  "Name": "Nut Macaroons",
+  "Of": "nut/pecan",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "White 1 egg",
+   "1 cup brown sugar",
+   "1 cup pecan nut meats",
+   "¼ teaspoon salt"
+  ],
+  "Steps": [
+   "Beat white of egg until light and add gradually, while beating constantly, sugar. Fold in nut meats, finely chopped and sprinkled with salt. Drop from tip of spoon, one inch apart, on an unbuttered sheet, and bake in a moderate oven until delicately browned."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "almond-tart-farmer",
+  "Name": "Almond Tart",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "4 eggs",
+   "1 cup powdered sugar",
+   "⅓ cup grated chocolate",
+   "½ cup Jordan almonds, blanched and finely chopped",
+   "1 teaspoon baking powder",
+   "¾ cup cracker dust"
+  ],
+  "Steps": [
+   "Beat yolks of eggs until thick and lemon-colored; add sugar gradually, then fold in white of eggs beaten until stiff and dry. Add chocolate, almonds, baking powder, and cracker dust. Bake in a round pan. Cool, split, and put whipped cream, sweetened and flavored, between and on top. Garnish with angelica and candied cherries. This makes a most attractive dessert when baked in individual tins. As soon as cool, remove centres, and fill with whipped cream, forced through a pastry bag."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "walnut-cake-farmer",
+  "Name": "Walnut Cake",
+  "Of": "nut/persian-walnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ cup butter",
+   "1 cup sugar",
+   "Yolks 3 eggs",
+   "½ cup milk",
+   "1¾ cups flour",
+   "2½ teaspoons baking powder",
+   "Whites 2 eggs",
+   "¾ cup walnut meat, broken in pieces"
+  ],
+  "Steps": [
+   "Mix ingredients in order given. Bake forty-five minutes in a moderate oven. Cover with White Mountain Cream, crease in squares, and put one-half walnut on each square."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "raw-egg",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "almond-cakes-farmer",
+  "Name": "Almond Cakes",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ cup butter",
+   "¾ cup sugar",
+   "⅓ cup milk",
+   "2 eggs",
+   "1⅓ cups flour",
+   "2 teaspoons baking powder",
+   "1 cup Jordan almonds, blanched and cut in pieces"
+  ],
+  "Steps": [
+   "Mix ingredients in order given, and bake in individual cake pans."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-spice-cake-farmer",
+  "Name": "Nut Spice Cake",
+  "Of": "nut/persian-walnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ cup butter",
+   "1 cup brown sugar",
+   "½ cup molasses",
+   "Yolks 4 eggs",
+   "1 cup sour milk",
+   "2½ cups flour",
+   "1 teaspoon soda",
+   "1 teaspoon cinnamon",
+   "½ teaspoon clove",
+   "¼ nutmeg, grated",
+   "1 cup raisins, seeded and cut in pieces",
+   "½ cup currants",
+   "½ cup English walnut meats, cut in pieces",
+   "1½ teaspoons baking powder"
+  ],
+  "Steps": [
+   "Mix ingredients in the order given. This recipe makes two loaves."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "nut-cakes-farmer",
+  "Name": "Nut Cakes",
+  "Of": "nut/pecan",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "Meat from 1 lb. pecans",
+   "1 lb. powdered sugar",
+   "¼ cup flour",
+   "Whites 6 eggs",
+   "1 teaspoon vanilla"
+  ],
+  "Steps": [
+   "Pound nut meat and mix with sugar and flour. Beat whites of eggs until stiff, add first mixture and vanilla. Drop from tip of tablespoon (allowing one spoonful for each cake) on a tin sheet covered with buttered paper. Bake twenty minutes in a moderate oven."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "almond-cake",
+  "Name": "Almond Cake",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "16 Tbsp (8 oz / 227 g) unsalted butter, room temperature",
+   "1½ cups (300 g) white granulated sugar",
+   "6 ea. (300 g) standard eggs, room temperature",
+   "1 tsp vanilla extract",
+   "2 cups (300 g) almond flour or finely-ground almonds",
+   "¾ cup (105 g) all-purpose flour",
+   "Powdered sugar, for decoration"
+  ],
+  "Steps": [
+   "Cream the butter and sugar on medium-high speed until light and fluffy. Scrape down the bowl to make sure everything is well-incorporated.",
+   "Whisk together the eggs and vanilla. Gradually beat the eggs into the butter-sugar mixture. If you add too much of the eggs at once, the batter may curdle.",
+   "Mix in the almond meal on low speed.",
+   "Fold the flour into the batter until it is well-incorporated. Do not over-mix the batter at this stage, as it may make the cake overly tough.",
+   "Line the bottom of an 8 or 9-inch square cake pan with parchment paper. Lightly grease the parchment and the sides of the pan.",
+   "Transfer the batter to the pan. Smooth the top.",
+   "Bake at 350°F (180°C) until golden brown, and a skewer inserted into the center comes out clean. The time will vary depending on your oven and pan size, but start checking the cake after about 30 minutes.",
+   "Cool the cake in the pan. Use a knife to loosen the sides of the cake from the pan, if necessary. Unmold the cake from the pan, and peel off the parchment if it is attached to the cake.",
+   "If desired, sprinkle the top of the cake with powdered sugar."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Almond Cake",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4526110",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "banana-pecan-bread",
+  "Name": "Banana Pecan Bread",
+  "Of": "nut/pecan",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 cups all-purpose flour, sifted",
+   "3 tsp baking powder",
+   "½ tsp salt",
+   "½ cup (1 stick) butter, room temperature",
+   "1 cup white sugar",
+   "2 eggs, room temperature and beaten",
+   "2 bananas (a little over-ripe is best)",
+   "1 tsp lemon juice",
+   "1 cup chopped pecans"
+  ],
+  "Steps": [
+   "Preheat oven to 325°F. Prepare loaf pan by using baking spray. Sift together the flour, baking powder and salt.",
+   "In the bowl of a stand mixer, cream together the butter, sugar and eggs on medium speed.",
+   "Add the bananas and lemon juice and mix until creamy.",
+   "Add the dry ingredients to the wet ingredients, then mix until just combined.",
+   "Turn the mixer off, scrape down the sides, reset to medium and mix for another minute.",
+   "Add the pecans and mix for about 20 seconds.",
+   "Turn into the prepared 1 ½ lb loaf pan. Bake for 60–75 minutes at 325°F."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Banana Pecan Bread",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4515936",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "basic-french-macarons",
+  "Name": "Basic French Macarons",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "125 g icing sugar",
+   "125 g almond flour",
+   "125 g white superfine sugar",
+   "90 g (3 ea.) egg whites",
+   "Food coloring (concentrated variety)",
+   "Filling as desired (see notes)"
+  ],
+  "Steps": [
+   "Combine the almond flour and icing sugar. Sift to remove lumps, and set aside.",
+   "Add the superfine sugar to the egg whites, and whip them to stiff peaks.",
+   "Add the food coloring to the egg whites and continue beating until incorporated.",
+   "Use a wooden spoon or rubber spatula to fold the almond flour mixture into the meringue in 3 batches. Mix until you get a lava-like batter (see notes).",
+   "Transfer the batter to a pastry bag fitted with an 8 mm round nozzle. Pipe 3 cm rounds on a baking sheet lined with baking paper.",
+   "Tap the sheet lightly on your work surface to even and flatten the mixture. Leave to air-dry for 30 minutes until a film forms on the surface of the cookies.",
+   "Bake for 12 minutes at 150°C with convection.",
+   "Remove from the oven and let cool completely. It's a good idea to move the parchment onto a cooling rack to avoid carryover cooking.",
+   "Peel the shells from the parchment, and sort them into pairs of equally sized shells.",
+   "Sandwich the cookies together with your desired filling."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Basic French Macarons",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516752",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "carquinyoli-catalan-almond-cookies",
+  "Name": "Carquinyoli (Catalan Almond Cookies)",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "150 g flour",
+   "1 teaspoon cinnamon",
+   "1 teaspoon baking powder",
+   "1 egg",
+   "100 g granulated sugar",
+   "1 lemon, zested",
+   "125 g whole raw almonds",
+   "1 egg, beaten"
+  ],
+  "Steps": [
+   "Combine the flour, cinnamon, and baking powder.",
+   "Combine the egg, sugar, and lemon zest. Whip until very foamy.",
+   "Stir the flour mixture and almonds into the egg mixture to get a dough.",
+   "Shape the dough into two flattened logs of about 6 x 3 cm on a parchment-lined baking sheet.",
+   "Brush the dough with the beaten egg.",
+   "Bake in the oven at moderate heat (180°C) for 25 minutes.",
+   "While still hot, cut the baked dough into thin slices less than 1 cm thick. Arrange slices on baking sheets without letting them touch.",
+   "Bake them for 5 minutes more in the oven to brown their surfaces.",
+   "Allow to cool before eating."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Carquinyoli (Catalan Almond Cookies)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516796",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-biscuits",
+  "Name": "Coconut Biscuits",
+  "Of": "nut/coconut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1¼ cups (280 g/9.9 oz) caster sugar",
+   "2 egg whites",
+   "2½ cups (170 g/6.0 oz) desiccated coconut"
+  ],
+  "Steps": [
+   "Preheat the oven to 150 °C (302 °F).",
+   "Whip the egg whites in a mixing bowl until soft peaks form.",
+   "Add sugar gradually, whipping until stiff peaks form.",
+   "Fold in the coconut until combined.",
+   "Form the dough into pyramids. Cover each pyramid with baking parchment and place them on a baking tray.",
+   "Bake for 15 minutes until they are colored light brown.",
+   "Uncover the biscuits and leave them to cool."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Biscuits",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4515272",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-pyramids",
+  "Name": "Coconut Pyramids",
+  "Of": "nut/coconut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "100 g desiccated coconut",
+   "50 g castor sugar",
+   "1 egg",
+   "About 6 glacé cherries (optional)",
+   "a few drops pink food colouring (optional)"
+  ],
+  "Steps": [
+   "Preheat oven to 180°C",
+   "Mix the caster sugar and desiccated coconut in a bowl.",
+   "Beat the egg in another bowl.",
+   "Add the egg (and food colouring if using) to the dry ingredients, and stir until evenly mixed.",
+   "Form into 6 or 7 pyramids using your hands or an egg cup, and place on a lined baking sheet (or use cupcake cases).",
+   "Lightly press a glacé cherry (if using) into the top of each pyramid.",
+   "Bake for 15–20 minutes until a pale golden-brown."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Pyramids",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523979",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coquitos-coconut-macaroons",
+  "Name": "Coquitos (Coconut Macaroons)",
+  "Of": "nut/coconut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "4 large eggs",
+   "250 g desiccated coconut",
+   "200 g white sugar",
+   "1 tsp vanilla extract",
+   "2 tbsp water (optional)"
+  ],
+  "Steps": [
+   "Preheat your oven to 180°C.",
+   "Mix all ingredients together in a bowl.",
+   "If your paste is too thick to pipe with a large piping tip, then add the water, and keep adding one tablespoon of water at a time until you get a consistency you can pipe. If your eggs are extra large, you may not need the extra water.",
+   "Pipe dollops on a parchment-lined baking sheet.",
+   "Bake in a medium to hot oven for 30 minutes or until done."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coquitos (Coconut Macaroons)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4515273",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "ghraiba-bil-loz-libyan-almond-ghraiba",
+  "Name": "Ghraiba bil Loz (Libyan Almond Ghraiba)",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 cup butter, softened",
+   "½ cup powdered sugar",
+   "2 cups all-purpose flour",
+   "½ cup finely ground almonds",
+   "1 teaspoon vanilla extract",
+   "Whole almonds, for decoration"
+  ],
+  "Steps": [
+   "Preheat the oven to 350°F (175°C) and line a baking sheet with parchment paper or a silicone baking mat.",
+   "In a mixing bowl, cream together the softened butter and powdered sugar until light and fluffy.",
+   "Add the flour, ground almonds, and vanilla extract to the butter mixture. Mix until well combined and a soft dough forms.",
+   "Pinch off small portions of the dough and roll them into balls about the size of a walnut. Place the balls on the prepared baking sheet, leaving some space between them.",
+   "Press a whole almond into the center of each cookie ball, gently flattening the cookies slightly.",
+   "Bake in the preheated oven for 12–15 minutes, or until the edges of the cookies turn golden brown.",
+   "Remove from the oven and let the cookies cool on the baking sheet for a few minutes, then transfer them to a wire rack to cool completely."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Ghraiba bil Loz (Libyan Almond Ghraiba)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587497",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "hazelnut-meringue",
+  "Name": "Hazelnut Meringue",
+  "Of": "nut/hazelnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 lb (500 g) egg whites",
+   "1 lb (500 g) superfine sugar",
+   "1 lb (500 g) confectioners' sugar",
+   "1 lb (500 g) skinned hazelnuts, finely chopped"
+  ],
+  "Steps": [
+   "Whip the egg whites to soft peaks.",
+   "Gradually beat in the caster sugar, little by little, and continue whipping to form stiff peaks.",
+   "Fold in the confectioners' sugar and nuts, working carefully to avoid deflating the egg whites.",
+   "Line a baking sheet with parchment paper. With a pencil, draw circles of the desired diameter using a plate or cake tin.",
+   "Using a pastry bag with a ½-inch plain round tip, pipe a spiral, starting at the centre of the circles, working outward toward the edge forming a disc about ½ inch thick.",
+   "Bake at 250°F (120°C) until crisp and very lightly browned, 1½ to 2 hours."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Hazelnut Meringue",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517014",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "kuih-makmur-malaysian-peanut-cookies",
+  "Name": "Kuih Makmur (Malaysian Peanut Cookies)",
+  "Of": "nut/peanut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "125 g all-purpose flour, sifted",
+   "60 g ghee or unsalted butter",
+   "2 oz fried or toasted peanuts, coarsely ground",
+   "60 g powdered sugar"
+  ],
+  "Steps": [
+   "Preheat the oven to 180°C. Grease or line a baking sheet.",
+   "Knead together the flour and ghee until you get a rough dough.",
+   "Divide the dough into balls about 2 inches in diameter.",
+   "Flatten one of the balls in the palm of your hand, making a little divot in the center.",
+   "Spoon about 1–2 tsp peanuts into the center of the dough. Pinch the edges of the dough together to enclose the peanuts, and gently reshape into a ball.",
+   "Place the filled cookies on the baking sheet. Bake 15–20 minutes until dried and a very light golden brown.",
+   "Carefully remove the hot cookies from the tray, and roll in powdered sugar.",
+   "Let cool and serve."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Kuih Makmur (Malaysian Peanut Cookies)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4515292",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "maltese-almond-cookies-biskuttini-tal-lewz",
+  "Name": "Maltese Almond Cookies (Biskuttini tal-Lewz)",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "300 g ground almonds or almond meal",
+   "250 g white granulated sugar",
+   "1 tbsp lemon juice",
+   "2 egg whites",
+   "1–2 drops almond essence",
+   "Vanilla essence",
+   "Whole almonds for decoration",
+   "Rice paper"
+  ],
+  "Steps": [
+   "Combine ground almonds, sugar, lemon juice, and almond essence in a bowl.",
+   "Whip the egg whites until stiff, then add to the almond mixture. Mix well to make a dough.",
+   "Lay rice paper on flat baking dish.",
+   "Place a tablespoon of the dough in your palm and roll it into a small ball. Place on rice paper, and flatten slightly.",
+   "Repeat the shaping process with the remaining dough.",
+   "Press an almond into the top of each cookie, and bake at 375°F for 25 minutes or until light golden brown."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Maltese Almond Cookies (Biskuttini tal-Lewz)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4515297",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "marly-sponge",
+  "Name": "Marly Sponge",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "5 oz (150 g) almond meal",
+   "2¼ oz (70 g) cake flour",
+   "8 oz (250 g) superfine sugar",
+   "8 oz (250 g) egg whites",
+   "5 oz (150 g) superfine sugar"
+  ],
+  "Steps": [
+   "Mix the almonds, flour, and the first quantity of sugar with a wire whisk.",
+   "Whip the egg whites to soft peaks.",
+   "Add the second quantity of sugar, little by little, and beat to firm peaks.",
+   "Fold the almond mixture into the egg whites.",
+   "Line a sheet pan with parchment paper and draw circles of the required diameter on the paper.",
+   "Using a pastry bag, pipe spirals of meringue into the circles.",
+   "Bake at 350°F (180°C) for 12–15 minutes."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Marly Sponge",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516932",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "marzipan-muffins",
+  "Name": "Marzipan Muffins",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "150 g marzipan",
+   "150 g butter",
+   "3 eggs",
+   "100 ml milk",
+   "100 g flour",
+   "100 g white granulated sugar",
+   "100 g fine oatmeal",
+   "2 teaspoons baking soda",
+   "2 bags of vanilla sugar"
+  ],
+  "Steps": [
+   "Finely dice the marzipan or mash it with a fork. Beat it well with butter, milk, and eggs.",
+   "Mix the remaining dry ingredients. Add them to the butter and egg mixture, and mix to make a smooth batter. If it is too dry, add a little more milk.",
+   "Place muffin tins on a baking sheet. Spread the batter in the tins and bake at 180°C for 20–25 minutes.",
+   "If desired, decorate the muffins with chocolate icing and sprinkles."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Marzipan Muffins",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4524811",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "nut-roll",
+  "Name": "Nut Roll",
+  "Of": "nut/persian-walnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "Dough",
+   "Dry yeast 3 envelopes 21 g 1.9%",
+   "Lukewarm milk 1 cup 250 g 22.7%",
+   "Sugar 1 cup 225 g 20.5%",
+   "Shortening 227 g (½ pound) 20.6%",
+   "Salt 1 tablespoon 18 g 1.6%",
+   "Egg yolks 4 ea. 100 g 9.1%",
+   "Flour 8 cups 1100 g 100%",
+   "Filling",
+   "Ground walnuts 4 cups 600 g n/a",
+   "Graham cracker crumbs 1 cup 150 g n/a",
+   "White sugar ½ cup 110 g n/a",
+   "Packed brown sugar ½ cup 90 g n/a",
+   "Salt ½ teaspoon 3 g n/a",
+   "Assembly",
+   "Eggs 2 ea. 120 g n/a",
+   "Evaporated milk 1 tablespoon 15 g n/a",
+   "Melted butter 1 tablespoon 15 g n/a"
+  ],
+  "Steps": [
+   "Dissolve the yeast in the lukewarm milk. Mix well, and lest rest until foamy.",
+   "Stir the sugar, shortening, and salt into the yeast mixture. Let cool slightly, then mix in the eggs.",
+   "Place half of the flour in a bowl, and gradually stir in the liquid mixture. Mix well, then knead in the remaining flour. The dough should be smooth and not sticky.",
+   "Cover the dough, and let it rise in a warm place for about 2 hours until doubled in volume.",
+   "Gently knead the dough to deflate it. Divide it into 6 pieces, and let it stand for 10 minutes.",
+   "Combine all of the ingredients for the filling, and set aside until the dough is ready.",
+   "Roll each dough piece out, and spread with the nut filling mixture. Roll up the dough to make a spiral.",
+   "Place the rolls on a greased and/or parchment-lined baking sheet. Let rise for 1 hour.",
+   "Make the egg wash by beating together the eggs with a dash of evaporated milk. Brush the tops of the rolls with the egg wash.",
+   "Bake for 35–40 minutes at 350°F (180°C) until golden and cooked through.",
+   "Brush the hot rolls with melted butter, and let cool."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Nut Roll",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4658403",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "passover-hazelnut-loaf-cake",
+  "Name": "Passover Hazelnut Loaf Cake",
+  "Of": "nut/hazelnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "5 eggs, separated",
+   "½ lb shelled blanched hazelnuts",
+   "1 scant cup white granulated sugar"
+  ],
+  "Steps": [
+   "Preheat the oven to 350 °F (180 °C).",
+   "Grind the hazelnuts to in a food processor until fine. You should have about 3½ cups.",
+   "Whip sugar and egg yolks until light yellow.",
+   "Whip the whites until soft peaks form.",
+   "Fold the ground nuts and the egg whites into the egg yolk mixture.",
+   "Pour into a shallow wide-brimmed oven-safe dish.",
+   "Bake for 30 minutes until the surface is golden brown."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Passover Hazelnut Loaf Cake",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630263",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "passover-hazelnut-chocolate-loaf",
+  "Name": "Passover Hazelnut Chocolate Loaf",
+  "Of": "nut/hazelnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 cup hazelnuts",
+   "6 ounces semisweet or bittersweet chocolate",
+   "5 ½ tablespoons (125 g) unsalted margarine",
+   "½ tablespoon potato flour or rice flour (for those who eat kitniyos)",
+   "4 eggs, room temperature",
+   "1 egg white, room temperature",
+   "½ cup granulated sugar"
+  ],
+  "Steps": [
+   "Preheat oven to 350°F and roast hazelnuts for about 15 minutes.",
+   "Rub to remove skin and allow nuts to cool.",
+   "Coarsely chop nuts and 2 ounces of chocolate into small chips and set aside.",
+   "Grease a 9x5-inch loaf pan with ½ tablespoon of the margarine and dust lightly with potato flour.",
+   "Place remaining chocolate, broken into small pieces, in top of double boiler.",
+   "Cover and place over simmering water until melted.",
+   "Gradually whisk in margarine until smooth and evenly mixed; set aside.",
+   "Whip egg yolks, while adding sugar slowly until pale and thick (about 10 minutes).",
+   "Pour in cooled chocolate, beating until thoroughly combined; set aside.",
+   "Whip the 5 egg whites at high speed until stiff.",
+   "With a rubber spatula, fold half the nuts, the chocolate chips and a quarter of the egg whites into the chocolate mixture.",
+   "Repeat with another quarter of the whites and the remaining nuts.",
+   "Reverse the process, pouring chocolate over the remaining egg-whites.",
+   "Gently fold the two mixtures together until uniform throughout.",
+   "Pour the batter into the pan",
+   "Bake in the center of the oven for about 55 minutes or until a cake tester comes out dry.",
+   "Allow to cool. Loosen sides with a knife before removing cake."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Passover Hazelnut Chocolate Loaf",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630262",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "passover-carrot-almond-cake",
+  "Name": "Passover Carrot Almond Cake",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "Matzo cake meal (for pan)",
+   "4 eggs, separated and at room temperature",
+   "½ cup light brown sugar",
+   "1½ cup finely grated carrot",
+   "1 teaspoon vanilla (optional)",
+   "¼ teaspoon salt",
+   "½ cup white granulated sugar",
+   "1 cup toasted almonds, finely grated",
+   "3 tablespoons fine-ground matzo meal",
+   "½ teaspoon cinnamon"
+  ],
+  "Steps": [
+   "Preheat the oven to 350°F.",
+   "Grease the bottom of an 8-inch springform pan, and lightly dust with almond meal.",
+   "Whip egg yolks and brown sugar in a large bowl with an electric mixer until thick and light (about 5 minutes). A slowly-dissolving ribbon should form when the beaters are lifted.",
+   "Stir in carrots and vanilla.",
+   "Clean and dry the beater. Whip the egg whites with the salt until soft peaks form.",
+   "Gradually add the granulated sugar and beat until the egg whites make firm peaks.",
+   "Gently fold the whites into the egg yolk mixture.",
+   "Combine the almonds, matzo meal, and cinnamon. Fold gently into the egg mixture.",
+   "Turn the batter into prepared pan, smoothing the top.",
+   "Bake until tester comes out clean (about 1 hour).",
+   "Immediately run a knife around the edges, then leave to cool in the pan on a rack.",
+   "Remove from the springform pan."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Passover Carrot Almond Cake",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630261",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "peanut-butter-cookies-2",
+  "Name": "Peanut Butter Cookies",
+  "Of": "nut/peanut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "110 g (120 ml / ½ cup / 4 oz) peanut butter",
+   "110 g (120 ml / ½ cup / 4 oz) white granulated sugar",
+   "110 g (120 ml / ½ cup / 4 oz) brown sugar",
+   "110 g (120 ml / ½ cup / 4 oz) butter or margarine, melted",
+   "1 egg",
+   "½ teaspoon vanilla essence",
+   "280 g (300 ml / 1 ¼ cup / 10 oz) all-purpose flour",
+   "¼ teaspoon salt",
+   "¾ teaspoon baking soda"
+  ],
+  "Steps": [
+   "Start by preheating oven to 180°C (350°F / gas mark 4).",
+   "Cream together sugars, melted butter, egg, and vanilla until creamy and smooth.",
+   "Combine flour, peanut butter, salt, and baking soda in the mixture from step 2.",
+   "After the mixture is complete, flatten small pieces into cookie shapes with a fork and place on an ungreased baking sheet at least 2 inches apart.",
+   "Bake in the preheated oven for 8–10 minutes, or until golden brown.",
+   "Pull out of the oven and allow to cool."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Peanut Butter Cookies",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525009",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "pecan-blondies",
+  "Name": "Pecan Blondies",
+  "Of": "nut/pecan",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 cup (125 g) flour",
+   "1 tsp baking powder",
+   "¾ tsp salt",
+   "½ cup (120 g) unsalted butter, melted",
+   "1 cup (240 g) firmly packed dark brown sugar",
+   "1 tbsp vanilla extract",
+   "1 egg",
+   "¾ cup (180 g) chopped pecans"
+  ],
+  "Steps": [
+   "Preheat oven to 325°F (170°C).",
+   "Dry toast the chopped pecans until fragrant and slightly colored. This can either be done in a dry skillet on the stovetop over medium-high heat while stirring frequently or else by roasting the nuts in the oven on a cookie sheet while you prepare the batter. The stovetop method is faster but requires more attention. It is also possible to buy dry toasted nuts instead of raw to avoid this step. The pecans should be crunchy and nutty, not rubbery or mealy.",
+   "In a small bowl stir together the flour, baking powder, and salt. Set aside.",
+   "In a large bowl, stir the melted butter, brown sugar, and vanilla until uniform, breaking up any large lumps of sugar.",
+   "Beat in egg until creamy.",
+   "Gently fold in flour mixture. When flour is nearly incorporated, gently fold in toasted pecans. Do not overmix.",
+   "Spread mixture into buttered 8 x 8-inch (20 x 20 cm) baking dish.",
+   "Bake at 325°F (170°C) for 30 minutes or until desired doneness.",
+   "Let cool and cut into bars."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Pecan Blondies",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587322",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "christmas-cinnamon-cookies",
+  "Name": "Christmas Cinnamon Cookies",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "130 grams (4.5 oz) almond flour",
+   "130 grams (4.5 oz) butter, softened",
+   "130 grams (4.5 oz) powdered sugar",
+   "300 grams (10.5 oz) wheat flour",
+   "2 eggs",
+   "1 teaspoon vanilla extract",
+   "2 teaspoons ground cinnamon",
+   "½ teaspoon salt"
+  ],
+  "Steps": [
+   "Preheat oven to 400°F (200°C).",
+   "Mix all the ingredients together, in any order, to make a dough.",
+   "Cool dough in a refrigerator for 1 hour.",
+   "Flatten dough with a rolling pin.",
+   "Cut out desired shapes with a cookie cutter.",
+   "Bake for 10 minutes. Cool."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Christmas Cinnamon Cookies",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587432",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "chinese-chews-nut-and-date-bars",
+  "Name": "Chinese Chews (Nut and Date Bars)",
+  "Of": "nut/persian-walnut",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 eggs",
+   "⅔ cup sugar",
+   "⅔ cup self-raising flour",
+   "⅓ tsp salt",
+   "1 tsp vanilla",
+   "½ cup chopped dates",
+   "½ cup seedless raisins",
+   "¾ cup chopped walnuts",
+   "Icing sugar to taste"
+  ],
+  "Steps": [
+   "Beat eggs until foamy. Add sugar and mix.",
+   "Add flour and salt.",
+   "Add vanilla, then the fruit and nuts. Mix well.",
+   "Spread in greased 8-inch cake pan.",
+   "Bake for about 30–35 minutes at 350°F (175°C) until golden brown.",
+   "Cut into squares while still warm. Roll in icing sugar."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Chinese Chews (Nut and Date Bars)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4530167",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "raspberry-almond-shortbread-bars",
+  "Name": "Raspberry Almond Shortbread Bars",
+  "Of": "nut/almond",
+  "Group": "Breads, cakes and biscuits",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 cups almond flour",
+   "2 tbsp coconut oil",
+   "1 pinch salt",
+   "1 tsp vanilla extract",
+   "⅓ cup maple syrup",
+   "2 cups frozen raspberries",
+   "1 tbsp freshly-squeezed lemon juice",
+   "2 tbsp maple syrup",
+   "1 tsp vanilla extract",
+   "1 tsp chia seeds",
+   "1 tsp tapioca starch",
+   "¼ recipe shortbread crust (see above)",
+   "¼ cup chopped almonds"
+  ],
+  "Steps": [
+   "Preheat the oven to 180°C.",
+   "Combine all of the crust ingredients together until everything is evenly mixed. Dough should be crumbly but still form a dough when pressed together.",
+   "Spread the dough onto a greased baking tray(what size?). Press down slightly with a spatula until the layer is evenly spread over the bottom of the tray.",
+   "Prick the crust all over with a fork. Bake for approximately 15 minutes in the preheated oven.",
+   "Remove from the oven and set aside.",
+   "Combine the raspberries and syrup in a pot and allow to cook for approximately 5 minutes on a medium heat. Stir often to prevent the jam from burning.",
+   "Add the remaining ingredients and continue to cook until the mixture is a thick consistency.",
+   "Break down any raspberry pieces that may be too big before removing from the heat and allowing to cool down.",
+   "Once cooled, spread the jam evenly all over the shortbread base.",
+   "Prepare the quarter-recipe of crust to use as topping.",
+   "Crumble topping and combine with almonds. Sprinkle topping over the jam spread. Place the tray back in the oven to bake for a further 15–20 minutes.",
+   "Once golden brown, remove from the oven and allow to cool."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Raspberry Almond Shortbread Bars",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4618210",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-cream-pudding",
+  "Name": "Coconut cream pudding",
+  "Of": "nut/coconut",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Cornstarch: 3 tablespoons",
+   "Sugar: ¼ cup",
+   "½ teaspoon Salt",
+   "Milk: 2 cups",
+   "Egg yolks, beaten: 2",
+   "Butter or margarine: 2 tablespoons",
+   "Vanilla: 1 teaspoon",
+   "Shredded or flaked coconut: ½ cup",
+   "Whipped topping: If desired"
+  ],
+  "Steps": [
+   "Mix cornstarch, sugar, and salt in heavy saucepan.",
+   "Gradually blend in milk.",
+   "Stir over moderate heat about 7 minutes or until mixture thickens.",
+   "Stir a little of the hot mixture into egg yolks; then stir yolks into remaining hot mixture. Cook 1 minute longer, stirring constantly.",
+   "Mix in fat, vanilla, and coconut.",
+   "Serve warm or chilled. Add whipped topping, if desired.",
+   "Note: For this recipe, use only clean eggs with no cracks in shells.",
+   "Coconut cream pie.—Fill a baked 8-inch pastry shell with pudding.",
+   "Add whipped topping and sprinkle with toasted coconut. Cut into six servings."
+  ],
+  "Printed": [],
+  "Warns": [
+   "raw-egg"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "toasted-coconut-pie-shell",
+  "Name": "Toasted coconut pie shell",
+  "Of": "nut/coconut",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "Coconut (less moist type): 1½ cups",
+   "Butter or margarine: 3 tablespoons"
+  ],
+  "Steps": [
+   "Stir coconut in a large frypan over low heat until toasted.",
+   "Stir fat into toasted coconut.",
+   "Press mixture evenly into 8-inch piepan. Chill.",
+   "Note: Fill pie shell with a cooled pudding-type filling. Or fill with ice cream and place in freezer for a few minutes until set.",
+   "Baked coconut pie shell.—Melt fat and mix with untoasted coconut. Press into piepan. Bake at 300° F. for 30 minutes or until browned."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "pecan-chess-pie",
+  "Name": "Pecan chess pie",
+  "Of": "nut/pecan",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Nuts in Family Meals, 1970",
+  "Old": false,
+  "Amounts": [
+   "1 cup Brown sugar, packed",
+   "Granulated sugar: ½ cup",
+   "Flour: 1 tablespoon",
+   "Eggs: 2",
+   "Milk: ¼ cup",
+   "Butter or margarine, melted: ½ cup",
+   "Vanilla: 1 teaspoon",
+   "Pecans, chopped: ¾ or 1 cup, as desired",
+   "Pastry shell, unbaked: 9-inch"
+  ],
+  "Steps": [
+   "Preheat oven to 375° F. (moderate).",
+   "Mix sugars and flour.",
+   "Beat in eggs and milk.",
+   "Stir in fat, vanilla, and nuts.",
+   "Pour mixture into pastry shell.",
+   "Bake 40 minutes or until a knife inserted in the center comes out clean.",
+   "Cool before serving.",
+   "Pecan tarts.—Divide dough for 9-inch pie into 12 parts. Roll into thin circles and fit into 2½-inch muffin tins. Add filling. Baking time will be slightly less than for pie.",
+   "Peanut pie or tarts.—Use roasted peanuts for the nuts."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Nuts in Family Meals: a guide for consumers, USDA Home and Garden Bulletin 176, 1970",
+   "Address": "https://www.gutenberg.org/ebooks/65563",
+   "Licence": "public domain"
+  }
+ },
+ {
+  "ID": "baklava-ii",
+  "Name": "Baklava II",
+  "Of": "",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 lb (450 g) nuts (any type, but preferrably pistachios or walnuts)",
+   "1 tsp (5 ml) ground cinnamon",
+   "1 lb (450 g) phyllo dough",
+   "½ cup (120 ml) butter",
+   "1 tsp (5 ml) vanilla extract",
+   "⅓ cup (80 ml) honey",
+   "⅔ cup (160 ml) white sugar",
+   "¾ cup (180 ml) water"
+  ],
+  "Steps": [
+   "Combine the nuts and cinnamon in a blender. Blend the nuts into a fine powder, being careful not to form a paste.",
+   "Melt the butter in a saucepan over medium heat, then set aside.",
+   "Line a baking pan with parchment paper.",
+   "Count the number of sheets of phyllo dough and divide it by eight. Arrange one-eighth of the sheets in the bottom of the pan, on the parchment paper.",
+   "Divide the chopped nuts into seven equally sized portions.",
+   "Brush the phyllo dough with melted butter, and evenly distribute one portion of chopped nuts over the dough.",
+   "Arrange another eighth of the phyllo sheets on top of the nut layer.",
+   "Repeat the buttering and layering of nuts and phyllo until you have used up all the phyllo sheets and chopped nuts.",
+   "Using a sharp knife, radially cut the baklava into eight equally sized portions shaped like the British flag.",
+   "Bake the baklava for 25 minutes at 350°F (180°C). Remove from the oven, and let cool slightly.",
+   "Mix the vanilla extract, honey, sugar, and water in a clean saucepan. Boil over medium heat until it becomes a very thick and viscous syrup of slightly over 1 cup (240 ml). Remove from the heat, and let cool slightly.",
+   "Pour the syrup on top of the baked baklava, coating each portion of the baklava evenly with syrup.",
+   "Let everything cool fully before serving."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "baklava"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Baklava II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4629321",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "baklava-with-pistachio-nuts",
+  "Name": "Baklava with Pistachio Nuts",
+  "Of": "nut/pistachio",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "4 cups white granulated sugar",
+   "2 cups water",
+   "2 cinnamon sticks, each 3 inches long",
+   "¾ cups honey",
+   "1 tbsp lemon juice",
+   "1½ lb pistachio nuts",
+   "2 tsp cinnamon powder",
+   "1 lb phyllo dough, at room temperature",
+   "1¼ lb unsalted butter, melted"
+  ],
+  "Steps": [
+   "If using frozen store-bought phyllo, thaw it inside its plastic package. Don’t open it until you’re ready to use it. If you’re in a hurry you can thaw it in its sealed plastic package in warm water.",
+   "Chop the nuts with the powdered cinnamon in a food processor. You want a fine chop, not powder.",
+   "Combine the sugar, honey, water, cinnamon sticks, and lemon juice in a large pot. Stir well and boil until the mixture reaches 220°F (100°C) on a candy thermometer (soft ball stage). Remove it from heat, skim the top, and let cool. Remove the cinnamon sticks. The lemon is an important ingredient in the syrup as it keeps it from crystallizing while cooling.",
+   "Melt the butter in a saucepan while the syrup is boiling. You can clarify the butter but it’s not necessary.",
+   "Preheat your oven to 350°F (180°C).",
+   "Open the phyllo and unfold it. Brush the inside of the baking pan with melted butter. While assembling, cover the unused phyllo with a damp towel to prevent it from drying out. Make sure your butter is very liquid when you start. Put 6 sheets of phyllo in the pan, brushing each sheet with melted butter. Set aside another 6 sheets which will be used for the top layers.",
+   "After the first 6 sheets, sprinkle a handful of the nut mixture over the last sheet. Add another sheet and repeat the process until you get to the last 6 sheets. Place the last 6 sheets on top of the rest, brushing each with butter. With a very sharp knife, cut the pastry into diamond shapes, all the way through. Sprinkle the top with water.",
+   "Put the pastry into the preheated oven and bake for 1 hour or until the tops of the pastry are medium golden brown. When done, remove from the oven and ladle the cool syrup over the hot pastry.",
+   "Let it sit for about 5–15 minutes, then drain off the excess syrup by tilting the pan as much as 45 degrees. Let it cool to near room temperature before eating."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "baklava"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Baklava with Pistachio Nuts",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587363",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "ma-amoul-arabian-filled-pastries",
+  "Name": "Ma'amoul (Arabian Filled Pastries)",
+  "Of": "nut/pistachio",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "½ lb (250 g) finely-chopped pistachios",
+   "¼ lb sugar",
+   "1 tbsp rose water",
+   "½ lb (250 g) finely-chopped walnuts",
+   "¼ lb sugar",
+   "1 tbsp ground cinnamon",
+   "1 lb (500 g) pitted dates, chopped",
+   "½ teacup water",
+   "Butter (optional)",
+   "1 lb (500 g) plain white flour (up to a quarter of the flour may be replaced with fine semolina)",
+   "2 tbsp white sugar",
+   "1 pinch of salt (optional)",
+   "Baking powder (optional)",
+   "½ lb (250 g) unsalted butter (Normandy butter is best)",
+   "1–2 tbsp rose water or orange flower water",
+   "2 tbsp water or milk",
+   "Icing sugar"
+  ],
+  "Steps": [
+   "Mix chopped pistachios with sugar and rose water.",
+   "Mix chopped walnuts with sugar and cinnamon.",
+   "Combine the chopped dates and water in a pot. Bring to a boil, squashing the mixture against the side of the pan with a wooden spoon until approximately uniform in consistency. Mix in the butter if using. Blend with an electric chopper if desired to make a smoother paste. Allow to cool.",
+   "Sift the flour into a mixing bowl. Mix with the white sugar, and a pinch of salt if desired. Some people add a very small quantity of baking powder.",
+   "Work in the butter until the consistency is as uniform as possible; one way is to heat the butter in the microwave first until it is nearly melted, and then mix it with the flour into a sort of crumble. Cover and leave at room temperature for several hours to overnight.",
+   "Break up the dough with your fingers, and add the rose water or orange flower water and 2 tbsp water or milk until it is malleable. Knead the whole into a smooth ball.",
+   "Take a walnut-sized ball of the dough, stick your thumb into it, and hollow out into a cup shape so that the walls are as thin as possible without breaking.",
+   "Insert filling to about three-quarters full, and pinch the aperture closed. Pat gently into a ball, not letting the walls break.",
+   "Decorate the ball on top with tweezers or the prongs of a fork. Alternatively, pat it into a wooden mould and flatten the exposed bottom surface, then bang the mould face down on the work surface to extract the moulded pastry.",
+   "Repeat the assembly steps until all the dough and the filling is used. If at any stage the remaining dough shows signs of drying out, knead in a little more water or milk.",
+   "Place the pastries on an ungreased baking sheet and bake in a preheated oven (180°C / 355°F; 160°C if a fan oven) for 20 minutes: they must not be allowed to become hard or brown. In fact they should look a little moist and underdone when removed from the oven: they will steam off and harden as they cool.",
+   "Leave the pastries to cool, and dust with icing sugar when cold. Keep in a sealed plastic box or biscuit tin."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Ma'amoul (Arabian Filled Pastries)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587208",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "pecan-pie",
+  "Name": "Pecan Pie",
+  "Of": "nut/pecan",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 cups (240 grams) pastry (or all-purpose) flour",
+   "1 teaspoon (6 grams) salt",
+   "2 teaspoons (8 grams) sugar",
+   "½ cup (115 grams) unsalted butter",
+   "¼ cup (50 grams) Crisco vegetable shortening (or lard)",
+   "½ cup (115 milliliters) very cold water",
+   "6 tablespoons (85 grams) unsalted butter",
+   "1 packed cup (200 grams) dark brown sugar",
+   "½ teaspoon (3 grams) salt",
+   "¾ cup (250 grams) light corn syrup",
+   "1 tablespoon (13 grams) vanilla extract",
+   "1 tablespoon (45 milliliters) bourbon whiskey or dark rum",
+   "2 cups (475 milliliters) pecans",
+   "3 large eggs"
+  ],
+  "Steps": [
+   "Spread whole pecans onto a baking sheet and roast in a 350°F (175°C) oven for 10 minutes.",
+   "Allow the pecans to cool, then chop coarsely.",
+   "Dice butter into cubes and place butter and shortening in freezer for 20–30 minutes.",
+   "Combine the flour, sugar, and salt in a food processor and pulse several times to mix.",
+   "Add the butter and shortening, and pulse 8–12 times until the butter is the size of peas.",
+   "Mix the water and vinegar together.",
+   "With the processor running, pour the water/vinegar mixture down the feed tube and pulse until the mixture begins to come together into a dough.",
+   "Dump the dough out onto a board and press it together, forming the dough into a disk.",
+   "Wrap the dough in plastic wrap and refrigerate for approximately 30 minutes.",
+   "Roll out dough on a well-floured board into a circle, rolling from the center out, turning and flouring so the dough does not stick to the board.",
+   "Roll the dough onto the rolling pin and transfer to a 9-inch pie dish.",
+   "Mold the dough into the pie dish, pushing the dough into the corners.",
+   "Dock the bottom of the crust with a fork to help prevent the crust from puffing up when baking.",
+   "Place the pie shell in the freezer for 30 minutes.",
+   "Line the pie shell with parchment paper and fill with pie weights (or dried beans).",
+   "Place the pie dish on a cookie sheet and bake the pie shell for 20 minutes at 375°F (190°C) on the middle oven rack.",
+   "Remove pie weights by lifting out the parchment paper. Continue to bake pie shell for another 10 minutes.",
+   "In a medium saucepan over medium heat, melt the butter.",
+   "Stir in the brown sugar and salt until combined.",
+   "Add the corn syrup, and bring the mixture up to a boil, stirring occasionally so the filling does not burn on the bottom of the saucepan.",
+   "Continue to stir and allow the mixture to boil for 1 minute, then remove from heat.",
+   "Stir in the bourbon, vanilla, and chopped pecans.",
+   "Allow the mixture to cool for 5 minutes, stirring occasionally.",
+   "Beat the eggs and stir them into the cooled mixture a little at a time.",
+   "Reduce oven temperature to 350°F (175°C).",
+   "Pour the filling into the hot pie crust.",
+   "Place the pie dish still on a cookie sheet back into the oven on the lower 3rd over rack; if you have a pie shield, put it in place to prevent the edges of the crust from getting too brown.",
+   "Bake at 350°F (175°C) for 45 minutes, filling should still be slightly jiggly when removed from oven.",
+   "Allow pie to cool on a cooling rack for 2–4 hours. Pie will cool to doneness.",
+   "Serve warm with whipped cream or vanilla ice cream."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Pecan Pie",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4603932",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "pudding-with-pistachios-and-rose-water-muhallebi",
+  "Name": "Pudding with Pistachios and Rose Water (Muhallebi)",
+  "Of": "nut/pistachio",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "¾ cup rice flour",
+   "¼ cup cornstarch",
+   "1 cup water",
+   "7 cups milk",
+   "½–1 cup white granulated sugar (or to taste)",
+   "½ cup rose water or orange flower water (optional)",
+   "½ cup pistachios, chopped"
+  ],
+  "Steps": [
+   "Mix the milk and sugar in a large saucepan and heating slowly, so as not to burn the milk, bring to a simmer.",
+   "Make a slurry by dissolving the rice flour and cornstarch in the water and, stirring constantly, slowly add this mixture to the simmering milk.",
+   "Simmer gently for 30–40 minutes, stirring frequently, until the mixture has thickened sufficiently to coat a spoon. Remove from the heat.",
+   "Stir in the rose water or orange flower water.",
+   "Pour into a 9x13-inch baking pan and refrigerate until chilled and set.",
+   "Cut into pieces about 4 inches square.",
+   "Place the squares on individual dessert plates and garnish with the chopped pistachios."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Pudding with Pistachios and Rose Water (Muhallebi)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525021",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "puff-pastry-with-nuts-and-whipped-cream-om-ali",
+  "Name": "Puff Pastry with Nuts and Whipped Cream (Om Ali)",
+  "Of": "",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 package (17.5 ounces) frozen puff pastry sheets, thawed",
+   "½ cup chopped walnuts",
+   "1 cup chopped pecans",
+   "1 cup chopped hazelnuts",
+   "1 cup raisins",
+   "1 cup flaked coconut",
+   "1¼ cups white sugar, divided",
+   "4 cups milk",
+   "½ cup heavy cream"
+  ],
+  "Steps": [
+   "Preheat oven to 350°F (175°C). Butter a 9x13-inch baking dish.",
+   "Place the pastry sheets in the baking dish and place the dish in the oven. Watch it closely. When the top layer turns crunchy and golden, remove it from the oven. Continue until all the sheets are cooked.",
+   "Preheat the oven broiler.",
+   "In a bowl, combine walnuts, pecans, hazelnuts, raisins, coconut and ¼ cup sugar. Break cooked pastry into pieces and stir into nut mixture. Spread mixture evenly in a 9x13 inch dish.",
+   "Bring milk and ½ cup sugar to a boil in a medium saucepan over medium heat. Pour over nut mixture.",
+   "Whip the heavy cream with the remaining ½ cup sugar until stiff peaks form. Spread evenly over nut mixture in dish.",
+   "Place dessert under oven broiler until top is golden brown, about 10 minutes. Serve hot."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Puff Pastry with Nuts and Whipped Cream (Om Ali)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587217",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "burnt-walnut-bisque-farmer",
+  "Name": "Burnt Walnut Bisque",
+  "Of": "nut/persian-walnut",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "2 cups scalded milk",
+   "Yolks 3 eggs",
+   "1 cup sugar",
+   "⅔ cup chopped walnut meats",
+   "1 cup heavy cream",
+   "¾ tablespoon vanilla",
+   "Few grains salt"
+  ],
+  "Steps": [
+   "Make custard of milk, eggs, one-third of the sugar, and salt. Caramelize remaining sugar, add nut meats, and turn into a slightly buttered pan. Cool, pound, and pass through a purée strainer. Add to custard, cool, then add one cup heavy cream, beaten until stiff, and vanilla. Freeze and mould."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "raw-egg"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "watalappam-sri-lankan-coconut-custard",
+  "Name": "Watalappam (Sri Lankan Coconut Custard)",
+  "Of": "nut/coconut",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 cups thick coconut milk",
+   "½ lb brown sugar (or jaggery)",
+   "4 eggs",
+   "1 pinch of ground cardamom (optional)",
+   "3 cloves (optional)",
+   "12 cashews"
+  ],
+  "Steps": [
+   "Beat the eggs in a mixer. Add the milk, brown sugar, cardamom, and cloves to the beaten eggs. Mix well.",
+   "Transfer the mixture to a pot and steam for 20 minutes. Add the cashews."
+  ],
+  "Printed": [],
+  "Warns": [
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Watalappam (Sri Lankan Coconut Custard)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587428",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tembleque-puerto-rican-coconut-pudding",
+  "Name": "Tembleque (Puerto Rican Coconut Pudding)",
+  "Of": "nut/coconut",
+  "Group": "Pies, pastries and puddings",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 can (16 oz) of coconut milk",
+   "1 can (16 oz) of coconut cream",
+   "½ cup heavy whipping cream",
+   "¼ cup cornstarch or rice flour",
+   "½ tsp orange blossom water (optional)",
+   "¾ cup white granulated sugar",
+   "1 pinch salt",
+   "Ground cinnamon for garnish"
+  ],
+  "Steps": [
+   "Put sugar, coconut milk, coconut cream, and. salt, into a saucepan. Cook until sugar devolves and the milk starts to simmer.",
+   "Mix 3 tablespoons or more of cold heavy whipping cream into the corn starch. Whip until all the cornstarch is diluted but still thick. You want a smooth thick paste with no lumps.",
+   "When milk starts to simmer, add the remaining heavy whipping cream and cornstarch mixture into the saucepan.",
+   "Keep the heat on low and stir constantly until the pudding thickens.",
+   "Pour into pudding cups or small bowls.",
+   "Cool in the fridge for 2 hours.",
+   "To serve, flip the pudding bowls onto a plate to remove the pudding, then sprinkle cinnamon on top."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tembleque (Puerto Rican Coconut Pudding)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587431",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "macaroons-farmer",
+  "Name": "Macaroons",
+  "Of": "nut/almond",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ lb. almond paste",
+   "Whites 3 eggs",
+   "⅜ lb. powdered sugar"
+  ],
+  "Steps": [
+   "Work together almond paste and sugar on a smooth board or marble slab. Then add whites of eggs gradually, and work until mixture is perfectly smooth. Confectioners at first use the hand, afterwards a palette knife, which is not only of use for mixing but for keeping board clean. Shape, using a pastry bag and tube, on a tin sheet covered with buttered paper, one-half inch apart; or drop mixture from tip of spoon in small piles. Macaroon mixture is stiff enough to hold its shape, but in baking spreads. Bake fifteen to twenty minutes in a slow oven. If liked soft, they should be slightly baked. After removing from oven, invert paper, and wet with a cloth wrung out of cold water, when macaroons will easily slip off."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "crescents-farmer",
+  "Name": "Crescents",
+  "Of": "nut/almond",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ lb. almond paste",
+   "2 ozs. confectioners’ sugar",
+   "White 1 small egg",
+   "Almonds, blanched and finely chopped"
+  ],
+  "Steps": [
+   "Mix same as Macaroons. Shape mixture, which is quite soft, in a long roll. Cut pieces from roll three-fourths inch long. Roll each separately in chopped nuts, at the same time shaping to form a crescent. Bake twenty minutes on a buttered tin sheet in a slow oven. Cool, and frost with Confectioners’ Frosting, made thin enough to apply with a brush, and flavored with lemon juice until quite acid. Other nuts may be used in place of almonds."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "cocoanut-cakes-i-farmer",
+  "Name": "Cocoanut Cakes I",
+  "Of": "nut/coconut",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ lb. fresh grated cocoanut",
+   "Whites 1½ eggs",
+   "6 ozs. sugar and glucose, using one mixing-spoon glucose"
+  ],
+  "Steps": [
+   "Cook cocoanut, sugar, and glucose in double boiler until mixture clings to spoon, add whites of eggs, stir vigorously, and cook until mixture feels sticky when tried between the fingers. Spread in a wet pan, cover with wet paper, and chill on ice. Shape in small balls, first dipping hands in cold water. Bake twenty minutes in a slow oven on a tin sheet greased with white wax."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "cocoanut-cakes-ii-farmer",
+  "Name": "Cocoanut Cakes II",
+  "Of": "nut/coconut",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "1 lb. fresh grated cocoanut",
+   "¾ lb. sugar",
+   "Whites 2 eggs"
+  ],
+  "Steps": [
+   "Cook, shape, and bake same as Cocoanut Cakes I."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "almond-icing-for-cakes",
+  "Name": "Almond icing for cakes",
+  "Of": "nut/almond",
+  "Group": "Pastes and confectionery",
+  "Book": "Book of Household Management, 1861",
+  "Old": true,
+  "Amounts": [
+   "To every lb. of finely-pounded loaf sugar allow 1 lb. of sweet almonds, the whites of 4 eggs, a little rose-water."
+  ],
+  "Steps": [
+   "Blanch the almonds, and pound them (a few at a time) in a mortar to a paste, adding a little rose-water to facilitate the operation. Whisk the whites of the eggs to a strong froth; mix them with the pounded almonds, stir in the sugar, and beat altogether. When the cake is sufficiently baked, lay on the almond icing, and put it into the oven to dry. Before laying this preparation on the cake, great care must be taken that it is nice and smooth, which is easily accomplished by well beating the mixture."
+  ],
+  "Printed": [],
+  "Warns": [
+   "raw-egg"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain"
+  },
+  "Year": 1861
+ },
+ {
+  "ID": "peanut-nougat-farmer",
+  "Name": "Peanut Nougat",
+  "Of": "nut/peanut",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "1 lb. sugar",
+   "1 quart peanuts"
+  ],
+  "Steps": [
+   "Shell, remove skins, and finely chop peanuts. Sprinkle with one-fourth teaspoon salt. Put sugar in a perfectly smooth granite saucepan, place on range, and stir constantly until melted to a syrup, taking care to keep sugar from sides of pan. Add nut meat, pour at once into a warm buttered tin, and mark in small squares. If sugar is not removed from range as soon as melted, it will quickly caramelize."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "french-nougat-farmer",
+  "Name": "French Nougat",
+  "Of": "nut/almond",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "½ lb. confectioners’ sugar",
+   "¼ lb. almonds, blanched and finely chopped",
+   "Confectioners’ chocolate"
+  ],
+  "Steps": [
+   "Put sugar in a saucepan, place on range, and stir constantly until melted; add almonds, and pour on an oiled marble. Fold mixture as it spreads with a broad-bladed knife, keeping it constantly in motion. Divide in four parts, and as soon as cool enough to handle shape in long rolls about one-third inch in diameter, keeping rolls in motion until almost cold. When cold, snap in pieces one and one-half inches long. This is done by holding roll at point to be snapped over the sharp edge of a broad-bladed knife and snapping. Melt confectioners’ chocolate over hot water, beat with a fork until light and smooth, and when slightly cooled dip pieces in chocolate and with a two-tined fork or bonbon dipper remove from chocolate to oiled paper, drawing dipper through top of each the entire length, thus leaving a ridge. Chocolate best adapted for dipping bonbons and confections must be bought where confectioners’ supplies are kept."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "nougat-bars-with-almonds-and-hazelnuts"
+  ],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "cocoanut-cream-candy-farmer",
+  "Name": "Cocoanut Cream Candy",
+  "Of": "nut/coconut",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "1½ cups sugar",
+   "½ cup milk",
+   "2 teaspoons butter",
+   "⅓ cup shredded cocoanut",
+   "½ teaspoon vanilla"
+  ],
+  "Steps": [
+   "Put butter into granite saucepan; when melted, add sugar and milk, and stir until sugar is dissolved. Heat to boiling-point, and boil twelve minutes; remove from fire, add cocoanut and vanilla, and beat until creamy and mixture begins to sugar slightly around edge of saucepan. Pour at once into a buttered pan, cool slightly, and mark in squares. One-half cup nut meat, broken in pieces, may be used in place of cocoanut."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "pralines-farmer",
+  "Name": "Pralines",
+  "Of": "nut/pecan",
+  "Group": "Pastes and confectionery",
+  "Book": "Boston Cooking-School Cook Book",
+  "Old": true,
+  "Amounts": [
+   "1⅞ cups powdered sugar",
+   "1 cup maple syrup",
+   "½ cup cream",
+   "2 cups hickory nut or pecan meat, cut in pieces"
+  ],
+  "Steps": [
+   "Boil first three ingredients until, when tried in cold water, a soft ball may be formed. Remove from fire, and beat until of a creamy consistency; add nuts, and drop from tip of spoon in small piles on buttered paper, or mixture may be poured into a buttered tin and cut in squares, using a sharp knife."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "public domain"
+  },
+  "Year": 0
+ },
+ {
+  "ID": "pralin",
+  "Name": "Pralin",
+  "Of": "nut/almond",
+  "Group": "Pastes and confectionery",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "½ cup slivered almonds",
+   "½ cup white sugar",
+   "2 tbsp water"
+  ],
+  "Steps": [
+   "Toast the almonds in a 350°F (180°C) oven for about 10 minutes, stirring frequently until they are light brown.",
+   "Simmer the sugar and water in a small saucepan until the sugar turns golden brown.",
+   "Immediately sir in the almonds.",
+   "Reheat until liquid and pour onto the baking sheet. Let cool for about 10 minutes.",
+   "When cooled, break it into pieces.",
+   "Pulverize in a blender or clean coffee grinder a few pieces at a time."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Pralin",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587147",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "peanut-brittle",
+  "Name": "Peanut Brittle",
+  "Of": "nut/peanut",
+  "Group": "Pastes and confectionery",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 cup granulated white sugar",
+   "½ cup light corn syrup",
+   "¼ teaspoon salt (omit if using salted peanuts)",
+   "¼ cup water",
+   "1 cup shelled peanuts—raw, preferably blanched (skinless)",
+   "2 tablespoons butter, softened",
+   "1 teaspoon vanilla extract (optional)",
+   "1 teaspoon baking soda (optional, see notes, below)."
+  ],
+  "Steps": [
+   "Grease a 9 x 12-inch cookie sheet. Set aside until needed.",
+   "Over medium heat, in a heavy 2-quart saucepan, bring the sugar, corn syrup, salt, and water to a boil.",
+   "Attach a candy thermometer to the saucepan with the tip in the mixture.",
+   "Continue heating, stirring occasionally, until the mixture reaches 250°F (120°C).",
+   "Add raw peanuts to the mixture. Continue heating and stirring gently until temperature reaches 300°F (150°C).",
+   "If you are using roasted peanuts (not recommended), stir these into the mixture now.",
+   "Remove from heat. Add butter and vanilla extract. Stir in quickly.",
+   "Add baking soda and stir very quickly. The volume of the mixture will double as bubbles form throughout. Be sure the soda is evenly mixed in and does not collect in one spot.",
+   "Pour mixture onto cookie sheet.",
+   "Using a fork or wooden spoon, spread the mixture evenly across the entire surface of the prepared cookie sheet.",
+   "Allow to cool to room temperature.",
+   "Break peanut brittle into bite-sized pieces."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns",
+   "small-children"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Peanut Brittle",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517489",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-barfi",
+  "Name": "Coconut Barfi",
+  "Of": "nut/coconut",
+  "Group": "Pastes and confectionery",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "250 g sugar",
+   "150 ml water",
+   "250 g finely-grated coconut",
+   "Ghee",
+   "Ground cardamom (optional)"
+  ],
+  "Steps": [
+   "Combine sugar and water in a pot, and cook to a 2–3 thread (about 235–255°F) sugar syrup.",
+   "Warm the coconut in a heavy saucepan, and pour in the hot syrup. Stir well, and cook until a soft lump forms.",
+   "Press and spread the mixture into a ghee-greased pan or mold, and let cool.",
+   "Sprinkle with cardamom."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Barfi",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4540306",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "yubeshi-japanese-walnut-mochi-confection",
+  "Name": "Yubeshi (Japanese Walnut Mochi Confection)",
+  "Of": "nut/persian-walnut",
+  "Group": "Pastes and confectionery",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "Cornstarch or potato starch, as needed",
+   "80 g kurozato (Japanese black sugar)",
+   "½ tablespoon soy sauce",
+   "200 ml water",
+   "120 g sweet glutinous rice flour (shiratama-ko)",
+   "50 g walnuts, coarsely chopped"
+  ],
+  "Steps": [
+   "Generously dust a cookie sheet with cornstarch.",
+   "Combine the sugar, soy sauce, and water in a saucepan. Simmer until the sugar fully dissolves, stirring so as not to burn.",
+   "Add the rice flour, and stir well to form a cohesive dough.",
+   "Transfer the dough to a microwave-safe container. Heat it in the microwave for 30–40 seconds, then take it out and mix well. Repeat this process until it is thoroughly brown.",
+   "Mix the walnuts into the dough.",
+   "Pat the dough evenly onto the prepared cookie sheet in a layer about 5 cm (2 in) thick. If it's too hot, let it cool a bit first.",
+   "Dust the top of the dough with additional starch. Let cool fully.",
+   "Cut the confection into pieces."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Yubeshi (Japanese Walnut Mochi Confection)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517505",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "buckeyes",
+  "Name": "Buckeyes",
+  "Of": "nut/peanut",
+  "Group": "Pastes and confectionery",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 cup (320 g/11 oz) peanut butter",
+   "2 tablespoons melted butter",
+   "1 teaspoon vanilla",
+   "3 cups (375 g/13.2 oz) powdered sugar",
+   "1 small bag (100 g/3.5 oz) semi-sweet chocolate chips",
+   "25 toothpicks"
+  ],
+  "Steps": [
+   "Mix peanut butter, melted butter, vanilla, and powdered sugar in a bowl.",
+   "Form the mixture into 1-inch balls.",
+   "Place a toothpick into each ball.",
+   "Refrigerate or freeze for an hour.",
+   "Melt the semi-sweet chocolate chips in a double boiler.",
+   "Dip the balls in the melted chocolate, leaving a small exposed circle at the top.",
+   "Place on wax paper and remove toothpick.",
+   "Refrigerate or freeze."
+  ],
+  "Printed": [],
+  "Warns": [],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Buckeyes",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517463",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "almond-milk-i",
+  "Name": "Almond Milk I",
+  "Of": "nut/almond",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 cup (100 g/3.5 oz) almonds",
+   "4 cups (1 l/1.1 US qt) water",
+   "Dates (optional)",
+   "Salt (optional)"
+  ],
+  "Steps": [
+   "Soak the almonds in the water overnight. They should swell and become supple.",
+   "Grind the soaked almonds and water in a blender. Blend in a pinch of salt and a few dates if desired.",
+   "Strain the almond mixture through a fine filter to remove the almond solids. Folded cheesecloth or a nut milk bag work well.",
+   "Use the almond milk immediately or chill."
+  ],
+  "Printed": [],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "home-made-almond-drink-in-a-plain"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Almond Milk I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4512315",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "horchata",
+  "Name": "Horchata",
+  "Of": "nut/almond",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "1 lb uncooked rice",
+   "1 lb almonds, blanched and peeled",
+   "5 ea. cinnamon sticks",
+   "12 cups hot water",
+   "20 cups cold water",
+   "15 slivers lime peel, 2 inches in length",
+   "5 cups white granulated sugar"
+  ],
+  "Steps": [
+   "Thoroughly pulverize the rice in a blender.",
+   "Transfer to a medium size bowl and add the almonds, cinnamon stick, and lime peel.",
+   "Stir in 12 cups of hot water.",
+   "Cover and let stand at least 6 hours or overnight.",
+   "Place the mixture in the blender and blend for 3–4 minutes, until it no longer feels gritty.",
+   "Add 10 cups cold water and blend until combined.",
+   "Strain a little at a time using a chinois or strainer lined with cheesecloth.",
+   "Add 10 cups of cold water and stir in enough sugar to sweeten the drink to taste.",
+   "If the consistency is too thick, add additional water.",
+   "Cover and refrigerate. Stir before pouring."
+  ],
+  "Printed": [],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Horchata",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4513023",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "sharbat-bil-loz",
+  "Name": "Sharbat bil Loz",
+  "Of": "nut/almond",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "4 cups blanched almonds",
+   "4 cups water",
+   "3 cups sugar (optional, it is healthier without sugar)",
+   "¼ cup orange blossom water (or rosewater)"
+  ],
+  "Steps": [
+   "Grind the almonds finely in blender.",
+   "Add the water and continue to grind.",
+   "Strain the liquid through a sieve lined with cheesecloth, reserving the liquid.",
+   "When drained, squeeze the remaining pulp to extract as much liquid as possible. Discard the pulp.",
+   "Pour into a heavy saucepan, then stir in the sugar (optional).",
+   "Boil, stirring constantly, then lower the heat and simmer very gently for 5–10 minutes.",
+   "Turn off the heat, add the orange flower water, and let the syrup cool.",
+   "To serve, pour ¼ cup of syrup into a glass, add ice water, and stir well."
+  ],
+  "Printed": [],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Sharbat bil Loz",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525176",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "potato-almond-milk",
+  "Name": "Potato-Almond Milk",
+  "Of": "nut/almond",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "40 g almonds",
+   "2 large white potatoes, peeled",
+   "½ tsp vanilla",
+   "3 tbsp maple syrup or honey",
+   "½ tsp salt",
+   "600 ml water"
+  ],
+  "Steps": [
+   "Pre-soak your almonds in water for 1 hour and then drain.",
+   "Cut potatoes 5 cm chunks. Place the chunks into saucepan with enough water to fully cover them.",
+   "Bring the saucepan to a simmer over high heat, and simmer for around 15 minutes until tender.",
+   "Drain the potatoes. Transfer to blender with the almonds, vanilla, maple syrup, and salt. Add the water, and blend until smooth on a high speed, adding more water as necessary.",
+   "Stretch the cheesecloth over a large bowl, and pour your mixture into it. Use a fork to agitate as needed, and let the milk drain through.",
+   "When strained, taste the milk. Adjust by adding more water, vanilla, salt, or maple syrup as needed, depending on your taste.",
+   "Chill and serve, shaking the mixture beforehand."
+  ],
+  "Printed": [],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Potato-Almond Milk",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4512362",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "kunun-aduwa-nigerian-tiger-nut-milk",
+  "Name": "Kunun Aduwa (Nigerian Tiger Nut Milk)",
+  "Of": "nut/tiger-nut",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "Old": false,
+  "Amounts": [
+   "2 cups dried or fresh tiger nuts (aduwa)",
+   "1 small piece fresh ginger (optional)",
+   "5–7 dates (dabino), pitted (optional, for extra sweetness)",
+   "Water, as needed"
+  ],
+  "Steps": [
+   "If using dried tiger nuts, soak them in water overnight to soften, then drain and rinse them.",
+   "In a blender, combine the tiger nuts, ginger, and dates. Blend until smooth and creamy, adding water as needed to aid blending.",
+   "Strain the blended mixture using a fine sieve or cheesecloth to separate the milk from the chaff.",
+   "Chill in the refrigerator and serve cold."
+  ],
+  "Printed": [],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [],
+  "From": {
+   "Name": "Wikibooks Cookbook: Kunun Aduwa (Nigerian Tiger Nut Milk)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525403",
+   "Licence": "CC BY-SA 4.0"
+  }
+ }
+]

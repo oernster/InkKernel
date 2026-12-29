@@ -1,0 +1,8 @@
+{
+  "id": "inkkernel",
+  "name": "InkKernel",
+  "description": "A companion to nuts, from shell to seed: which are true nuts, how shells crack, drying, roasting and oil, harvests, orchards, recipes, food tables, allergy lists and look-alikes, history and a small laboratory.",
+  "application": "inkkernel",
+  "qtfb": true,
+  "supportsRotation": true
+}

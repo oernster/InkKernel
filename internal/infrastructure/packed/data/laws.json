@@ -1,0 +1,318 @@
+{
+ "Lists": [
+  {
+   "Where": "Great Britain",
+   "When": "kept in British law: Regulation 1169/2011",
+   "Names": [
+    "almonds",
+    "hazelnuts",
+    "walnuts",
+    "cashews",
+    "pecan nuts",
+    "Brazil nuts",
+    "pistachio nuts",
+    "macadamia or Queensland nuts"
+   ],
+   "Tail": "Peanuts have an entry of their own.",
+   "From": {
+    "Name": "Regulation (EU) No 1169/2011 as kept in British law, Annex II",
+    "Address": "https://www.legislation.gov.uk/eur/2011/1169/annex/II",
+    "Licence": "Open Government Licence v3.0"
+   }
+  },
+  {
+   "Where": "European Union",
+   "When": "Regulation 1169/2011 of 25 October 2011",
+   "Names": [
+    "almonds",
+    "hazelnuts",
+    "walnuts",
+    "cashews",
+    "pecan nuts",
+    "Brazil nuts",
+    "pistachio nuts",
+    "macadamia or Queensland nuts"
+   ],
+   "Tail": "Peanuts have an entry of their own.",
+   "From": {
+    "Name": "Regulation (EU) No 1169/2011, Annex II",
+    "Address": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
+    "Licence": "reuse allowed with the source named"
+   }
+  },
+  {
+   "Where": "United States",
+   "When": "FDA, January 2025: tree nuts",
+   "Names": [
+    "Almond",
+    "Black walnut",
+    "Brazil nut",
+    "California walnut",
+    "Cashew",
+    "Filbert/Hazelnut",
+    "Heartnut/Japanese walnut",
+    "Macadamia nut/Bush nut",
+    "Pecan",
+    "Pine nut/Pinon nut",
+    "Pistachio",
+    "Walnut (English, Persian)"
+   ],
+   "Tail": "Coconut, chestnut, hickory nut and nine others came off then.",
+   "From": {
+    "Name": "US Food and Drug Administration, Food allergen labelling, January 2025",
+    "Address": "https://www.fda.gov/media/117410/download",
+    "Licence": "public domain"
+   }
+  },
+  {
+   "Where": "Australia, New Zealand",
+   "When": "page of 26 November 2025: tree nuts",
+   "Names": [
+    "almond",
+    "Brazil nut",
+    "cashew",
+    "hazelnut",
+    "macadamia",
+    "pecan",
+    "pistachio",
+    "pine nut",
+    "walnut"
+   ],
+   "Tail": "Each is declared by its own name.",
+   "From": {
+    "Name": "Food Standards Australia New Zealand, Allergen labelling",
+    "Address": "https://www.foodstandards.gov.au/consumer/labelling/allergen-labelling",
+    "Licence": "names only"
+   }
+  }
+ ],
+ "Nuts": [
+  {
+   "Name": "",
+   "Nut": "nut/almond",
+   "Names": [
+    "almonds",
+    "almonds",
+    "Almond",
+    "almond"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/hazelnut",
+   "Names": [
+    "hazelnuts",
+    "hazelnuts",
+    "Filbert/Hazelnut",
+    "hazelnut"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/persian-walnut",
+   "Names": [
+    "walnuts",
+    "walnuts",
+    "Walnut (English, Persian)",
+    "walnut"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/cashew",
+   "Names": [
+    "cashews",
+    "cashews",
+    "Cashew",
+    "cashew"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/pecan",
+   "Names": [
+    "pecan nuts",
+    "pecan nuts",
+    "Pecan",
+    "pecan"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/brazil-nut",
+   "Names": [
+    "Brazil nuts",
+    "Brazil nuts",
+    "Brazil nut",
+    "Brazil nut"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/pistachio",
+   "Names": [
+    "pistachio nuts",
+    "pistachio nuts",
+    "Pistachio",
+    "pistachio"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/macadamia",
+   "Names": [
+    "macadamia or Queensland nuts",
+    "macadamia or Queensland nuts",
+    "Macadamia nut/Bush nut",
+    "macadamia"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/black-walnut",
+   "Names": [
+    "",
+    "",
+    "Black walnut",
+    ""
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "California walnut",
+   "Nut": "",
+   "Names": [
+    "",
+    "",
+    "California walnut",
+    ""
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/heartnut",
+   "Names": [
+    "",
+    "",
+    "Heartnut/Japanese walnut",
+    ""
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/stone-pine",
+   "Names": [
+    "",
+    "",
+    "Pine nut/Pinon nut",
+    "pine nut"
+   ],
+   "Note": ""
+  },
+  {
+   "Name": "",
+   "Nut": "nut/coconut",
+   "Names": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "Note": "off the American list since January 2025"
+  },
+  {
+   "Name": "",
+   "Nut": "nut/sweet-chestnut",
+   "Names": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "Note": "off the American list since January 2025"
+  }
+ ],
+ "Limits": [
+  {
+   "Name": "Almond, pistachio",
+   "B1": 8.0,
+   "All": 10.0
+  },
+  {
+   "Name": "Hazelnut, Brazil nut",
+   "B1": 5.0,
+   "All": 10.0
+  },
+  {
+   "Name": "Other tree nuts",
+   "B1": 2.0,
+   "All": 4.0
+  },
+  {
+   "Name": "Peanuts",
+   "B1": 2.0,
+   "All": 4.0
+  }
+ ],
+ "LimitsFrom": {
+  "Name": "Regulation (EC) No 1881/2006 as kept in British law, Annex, section 2.1",
+  "Address": "https://www.legislation.gov.uk/eur/2006/1881/annex",
+  "Licence": "Open Government Licence v3.0"
+ },
+ "Standards": [
+  {
+   "Name": "Peanut butter",
+   "Words": [
+    "Peanut butter is the food prepared by grinding one of the shelled and roasted peanut ingredients provided for by paragraph (b) of this section, to which may be added safe and suitable seasoning and stabilizing ingredients provided for by paragraph (c) of this section, but such seasoning and stabilizing ingredients do not in the aggregate exceed 10 percent of the weight of the finished food.",
+    "The fat content of the finished food shall not exceed 55 percent"
+   ],
+   "Facts": [
+    [
+     "Peanuts",
+     "at least 90 in 100 of the weight"
+    ],
+    [
+     "Fat",
+     "at most 55 in 100"
+    ]
+   ],
+   "From": {
+    "Name": "US Code of Federal Regulations, 21 CFR 164.150, edition of 1 April 2025",
+    "Address": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xml/CFR-2025-title21-vol2-sec164-150.xml",
+    "Licence": "public domain"
+   }
+  },
+  {
+   "Name": "Mixed nuts",
+   "Words": [
+    "Mixed nuts is the food consisting of a mixture of four or more of the optional shelled tree nut ingredients, with or without one or more of the optional shelled peanut ingredients,",
+    "Each such kind of nut ingredient when used shall be present in a quantity not less than 2 percent and not more than 80 percent by weight of the finished food."
+   ],
+   "Facts": [
+    [
+     "Kinds of tree nut",
+     "four or more; three in small clear packs"
+    ],
+    [
+     "Of each kind",
+     "2 to 80 in 100 of the weight"
+    ]
+   ],
+   "From": {
+    "Name": "US Code of Federal Regulations, 21 CFR 164.110, edition of 1 April 2025",
+    "Address": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xml/CFR-2025-title21-vol2-sec164-110.xml",
+    "Licence": "public domain"
+   }
+  }
+ ]
+}

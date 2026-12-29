@@ -1,0 +1,157 @@
+[
+ {
+  "Name": "Brazil nuts",
+  "Table": "Norway 2026",
+  "Percent": 51.0
+ },
+ {
+  "Name": "Chestnuts, roasted",
+  "Table": "Norway 2026",
+  "Percent": 63.0
+ },
+ {
+  "Name": "Coconut, raw",
+  "Table": "Norway 2026",
+  "Percent": 52.0
+ },
+ {
+  "Name": "Hazelnuts",
+  "Table": "Norway 2026",
+  "Percent": 41.0
+ },
+ {
+  "Name": "Macadamia nuts, raw",
+  "Table": "Norway 2026",
+  "Percent": 31.0
+ },
+ {
+  "Name": "Peanuts, raw",
+  "Table": "Norway 2026",
+  "Percent": 69.0
+ },
+ {
+  "Name": "Pecan nuts",
+  "Table": "Norway 2026",
+  "Percent": 53.0
+ },
+ {
+  "Name": "Pistachio nuts",
+  "Table": "Norway 2026",
+  "Percent": 53.0
+ },
+ {
+  "Name": "Pistachio nuts, roasted, with salt",
+  "Table": "Norway 2026",
+  "Percent": 53.0
+ },
+ {
+  "Name": "Walnuts",
+  "Table": "Norway 2026",
+  "Percent": 45.0
+ },
+ {
+  "Name": "Water chestnut, raw",
+  "Table": "Norway 2026",
+  "Percent": 73.0
+ },
+ {
+  "Name": "Water chestnuts, chinese, canned, drained",
+  "Table": "Norway 2026",
+  "Percent": 63.0
+ },
+ {
+  "Name": "Almonds, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 37.0
+ },
+ {
+  "Name": "Barcelona nuts, kernel only, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 62.0
+ },
+ {
+  "Name": "Brazil nuts, kernel only, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 46.0
+ },
+ {
+  "Name": "Chestnuts, kernel only, raw, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 83.0
+ },
+ {
+  "Name": "Coconut, flesh only, fresh",
+  "Table": "UK CoFID 2021",
+  "Percent": 70.0
+ },
+ {
+  "Name": "Hazelnuts, kernel only, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 38.0
+ },
+ {
+  "Name": "Peanuts, kernel only, plain, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 69.0
+ },
+ {
+  "Name": "Pecan nuts, kernel only, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 49.0
+ },
+ {
+  "Name": "Pistachio nuts, kernel only, roasted and salted, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 55.0
+ },
+ {
+  "Name": "Walnuts, kernel only, weighed with shells",
+  "Table": "UK CoFID 2021",
+  "Percent": 43.0
+ },
+ {
+  "Name": "Water chestnuts, raw",
+  "Table": "UK CoFID 2021",
+  "Percent": 73.0
+ },
+ {
+  "Name": "Almonds, whole",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 39.6
+ },
+ {
+  "Name": "Brazil nuts, whole",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 47.9
+ },
+ {
+  "Name": "Coconut, shredded",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 52.1
+ },
+ {
+  "Name": "Filberts, whole",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 45.8
+ },
+ {
+  "Name": "Peanuts, roasted",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 72.9
+ },
+ {
+  "Name": "Pecans, halves",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 53.1
+ },
+ {
+  "Name": "Walnuts, English, halves",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 45.3
+ },
+ {
+  "Name": "Walnuts, black, chopped",
+  "Table": "USDA Home and Garden Bulletin 176, 1970 (reprint of 1978)",
+  "Percent": 21.9
+ }
+]

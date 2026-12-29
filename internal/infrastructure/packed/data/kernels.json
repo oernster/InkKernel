@@ -1,0 +1,57 @@
+[
+ {
+  "Name": "Macadamia",
+  "Food": "usda-170178",
+  "Nut": "nut/macadamia"
+ },
+ {
+  "Name": "Pecan",
+  "Food": "usda-170182",
+  "Nut": "nut/pecan"
+ },
+ {
+  "Name": "Pine nut",
+  "Food": "usda-170591",
+  "Nut": "nut/stone-pine"
+ },
+ {
+  "Name": "Brazil nut",
+  "Food": "usda-170569",
+  "Nut": "nut/brazil-nut"
+ },
+ {
+  "Name": "Walnut",
+  "Food": "usda-170187",
+  "Nut": "nut/persian-walnut"
+ },
+ {
+  "Name": "Hazelnut",
+  "Food": "usda-170581",
+  "Nut": "nut/hazelnut"
+ },
+ {
+  "Name": "Almond",
+  "Food": "usda-170567",
+  "Nut": "nut/almond"
+ },
+ {
+  "Name": "Pistachio",
+  "Food": "usda-170184",
+  "Nut": "nut/pistachio"
+ },
+ {
+  "Name": "Cashew",
+  "Food": "usda-170162",
+  "Nut": "nut/cashew"
+ },
+ {
+  "Name": "Coconut",
+  "Food": "usda-170169",
+  "Nut": "nut/coconut"
+ },
+ {
+  "Name": "Chestnut",
+  "Food": "usda-170575",
+  "Nut": "nut/sweet-chestnut"
+ }
+]
