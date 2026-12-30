@@ -80,7 +80,7 @@ Nobody has read a recipe of your own, not even one copied from a recipe held her
 
 ### What leaves the tablet
 
-It asks for no account and uses no AI on the tablet. Nothing leaves it but the
+It asks for no account and has no active AI in the software. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and
 its public page, as Wikipedia asks.
 
